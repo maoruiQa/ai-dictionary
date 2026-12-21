@@ -40,6 +40,10 @@ class AppContainer(val context: Context) {
     val ai = AiManager(context, settings, secrets, probe)
     val speaker = Speaker(context)
 
+    init {
+        scope.launch { ai.migrateLegacyCloudSettings() }
+    }
+
     private suspend fun deviceId(): String {
         val kv = db.kv()
         kv.get("device_id")?.let { return it }
@@ -60,7 +64,12 @@ class AppContainer(val context: Context) {
         scope.launch {
             when (kind) {
                 PackManager.KIND -> packs.reload()
-                AiManager.KIND -> ai.refresh()
+                AiManager.KIND -> {
+                    ai.refresh()
+                    // 还没选 AI 引擎时，下载好的本地模型直接启用
+                    val id = ai.catalog.models.firstOrNull { ai.fileOf(it).path == file.path }?.id
+                    if (id != null && settings.current.aiEngine == "none") settings.update { it.copy(aiEngine = "local:$id") }
+                }
             }
         }
     }

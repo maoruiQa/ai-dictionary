@@ -1,8 +1,5 @@
 package dev.aidict.app.ui.settings
 
-import dev.aidict.app.ui.common.rememberLocalNetworkRequest
-import dev.aidict.model.LocalAddress
-import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxSize
@@ -13,12 +10,9 @@ import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.Button
 import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
-import androidx.compose.material3.DropdownMenu
-import androidx.compose.material3.DropdownMenuItem
 import androidx.compose.material3.LinearProgressIndicator
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedButton
-import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.RadioButton
 import androidx.compose.material3.Switch
 import androidx.compose.material3.Text
@@ -34,20 +28,17 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.stringResource
-import androidx.compose.ui.text.input.PasswordVisualTransformation
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import dev.aidict.ai.ChatMessage
 import dev.aidict.ai.GenerateEvent
 import dev.aidict.ai.GenerateRequest
 import dev.aidict.ai.ModelOption
-import dev.aidict.ai.OpenAiProvider
 import dev.aidict.ai.Reason
 import dev.aidict.ai.Role
 import dev.aidict.app.R
 import dev.aidict.app.ai.DeviceProfiler
 import dev.aidict.app.container
-import dev.aidict.app.data.SecretStore
 import dev.aidict.app.ui.common.SectionTitle
 import dev.aidict.app.ui.common.formatBytes
 import kotlinx.coroutines.launch
@@ -82,7 +73,6 @@ fun AiScreen(onBack: () -> Unit) {
     val profile = remember { DeviceProfiler.profile(ctx) }
     val rec = remember(s.learningLangs, s.nativeLang) { c.ai.recommender.recommend(profile, (s.learningLangs + s.nativeLang).distinct()) }
     var testOut by remember { mutableStateOf<String?>(null) }
-    val requestLocal = rememberLocalNetworkRequest()
 
     fun use(engine: String) = scope.launch { c.settings.update { it.copy(aiEngine = engine) } }
 
@@ -113,42 +103,8 @@ fun AiScreen(onBack: () -> Unit) {
                 }
             }
 
-            // ---- 云端
-            SectionTitle(stringResource(R.string.cloud_ai))
-            Text(stringResource(R.string.cloud_ai_desc), style = MaterialTheme.typography.bodySmall)
-            EngineRadio(s.aiEngine == "claude", "Claude (Anthropic)") { use("claude") }
-            if (s.aiEngine == "claude") {
-                var key by remember { mutableStateOf(c.secrets.get(SecretStore.CLAUDE).orEmpty()) }
-                SecretField(stringResource(R.string.api_key), key) { key = it; c.secrets.put(SecretStore.CLAUDE, it) }
-                Row(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
-                    listOf("claude-opus-5-5" to "Opus 5.5", "claude-sonnet-5-5" to "Sonnet 5.5", "claude-haiku-5-5" to "Haiku 5.5").forEach { (id, label) ->
-                        androidx.compose.material3.FilterChip(s.claudeModel == id, onClick = { scope.launch { c.settings.update { it.copy(claudeModel = id) } } }, label = { Text(label) })
-                    }
-                }
-                Text(stringResource(R.string.claude_fallback_note), style = MaterialTheme.typography.bodySmall)
-            }
-            EngineRadio(s.aiEngine == "openai", stringResource(R.string.cloud_openai_compat)) { use("openai") }
-            if (s.aiEngine == "openai") {
-                val provider = runCatching { OpenAiProvider.valueOf(s.openAiProvider) }.getOrDefault(OpenAiProvider.DEEPSEEK)
-                var menu by remember { mutableStateOf(false) }
-                OutlinedButton(onClick = { menu = true }) { Text(provider.displayName) }
-                DropdownMenu(menu, onDismissRequest = { menu = false }) {
-                    OpenAiProvider.entries.forEach { p ->
-                        DropdownMenuItem(text = { Text(p.displayName) }, onClick = { menu = false; scope.launch { c.settings.update { it.copy(openAiProvider = p.name, openAiBaseUrl = "", openAiModel = "") } } })
-                    }
-                }
-                var key by remember(provider) { mutableStateOf(c.secrets.get(SecretStore.OPENAI_PREFIX + provider.name).orEmpty()) }
-                SecretField(stringResource(R.string.api_key), key) { key = it; c.secrets.put(SecretStore.OPENAI_PREFIX + provider.name, it) }
-                var base by remember(provider) { mutableStateOf(s.openAiBaseUrl.ifBlank { provider.baseUrl }) }
-                var model by remember(provider) { mutableStateOf(s.openAiModel.ifBlank { provider.defaultModel }) }
-                OutlinedTextField(base, { base = it }, label = { Text("Base URL") }, singleLine = true, modifier = Modifier.fillMaxWidth())
-                OutlinedTextField(model, { model = it }, label = { Text(stringResource(R.string.model_name)) }, singleLine = true, modifier = Modifier.fillMaxWidth())
-                TextButton(onClick = {
-                    scope.launch { c.settings.update { it.copy(openAiBaseUrl = base.trim(), openAiModel = model.trim()) } }
-                    requestLocal(listOf(base.trim())) {}  // 局域网 Ollama / LM Studio：Android 17+ 需要本地网络授权
-                }) { Text(stringResource(R.string.save)) }
-                if (LocalAddress.isLanUrl(base)) Text(stringResource(R.string.local_network_needed), style = MaterialTheme.typography.bodySmall)
-            }
+            // ---- 云端：用户自建的 API 配置（任意协议 / 地址 / Key / 模型）
+            CloudSection(s) { use(it) }
 
             SectionTitle(stringResource(R.string.ai_behaviour))
             Row(verticalAlignment = Alignment.CenterVertically) {
@@ -181,11 +137,6 @@ private fun EngineRadio(selected: Boolean, label: String, onClick: () -> Unit) {
         RadioButton(selected, onClick = onClick)
         Text(label)
     }
-}
-
-@Composable
-private fun SecretField(label: String, value: String, onChange: (String) -> Unit) {
-    OutlinedTextField(value, onChange, label = { Text(label) }, singleLine = true, visualTransformation = PasswordVisualTransformation(), modifier = Modifier.fillMaxWidth())
 }
 
 @Composable

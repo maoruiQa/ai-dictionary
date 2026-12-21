@@ -3,13 +3,15 @@ package dev.aidict.app.ai
 import android.content.Context
 import androidx.work.WorkInfo
 import androidx.work.WorkManager
+import dev.aidict.ai.ApiProtocol
 import dev.aidict.ai.ClaudeEngine
+import dev.aidict.ai.CloudEngines
+import dev.aidict.ai.CloudPresets
+import dev.aidict.ai.CloudProfile
 import dev.aidict.ai.LlmEngine
 import dev.aidict.ai.LocalModelSpec
 import dev.aidict.ai.ModelCatalog
 import dev.aidict.ai.ModelRecommender
-import dev.aidict.ai.OpenAiCompatEngine
-import dev.aidict.ai.OpenAiProvider
 import dev.aidict.app.data.DownloadWorker
 import dev.aidict.app.data.SecretStore
 import dev.aidict.app.data.SettingsRepository
@@ -81,13 +83,10 @@ class AiManager(
         cached?.let { (k, e) -> if (k == key) return e }
         release()
         val e: LlmEngine? = when {
-            s.aiEngine == "claude" -> secrets.get(SecretStore.CLAUDE)?.let { ClaudeEngine(it, s.claudeModel) }
-            s.aiEngine == "openai" -> {
-                val p = runCatching { OpenAiProvider.valueOf(s.openAiProvider) }.getOrDefault(OpenAiProvider.CUSTOM)
-                val base = s.openAiBaseUrl.ifBlank { p.baseUrl }
-                val model = s.openAiModel.ifBlank { p.defaultModel }
-                if (base.isBlank() || model.isBlank()) null
-                else OpenAiCompatEngine(base, secrets.get(SecretStore.OPENAI_PREFIX + p.name), model, p.displayName)
+            s.aiEngine.startsWith("cloud:") -> {
+                val p = s.cloudProfiles.firstOrNull { it.id == s.aiEngine.removePrefix("cloud:") }
+                if (p == null || p.baseUrl.isBlank() || p.model.isBlank()) null
+                else CloudEngines.create(p, secrets.get(SecretStore.cloudKey(p.id)))
             }
             s.aiEngine.startsWith("local:") -> {
                 val spec = catalog.models.firstOrNull { it.id == s.aiEngine.removePrefix("local:") }
@@ -102,8 +101,38 @@ class AiManager(
 
     private fun engineKey(): String {
         val s = settings.current
-        return listOf(s.aiEngine, s.claudeModel, s.openAiProvider, s.openAiBaseUrl, s.openAiModel,
-            secrets.get(SecretStore.CLAUDE)?.hashCode(), secrets.get(SecretStore.OPENAI_PREFIX + s.openAiProvider)?.hashCode()).joinToString("|")
+        val p = s.cloudProfiles.firstOrNull { "cloud:${it.id}" == s.aiEngine }
+        return listOf(s.aiEngine, p?.hashCode(), p?.let { secrets.get(SecretStore.cloudKey(it.id))?.hashCode() }).joinToString("|")
+    }
+
+    /** 保存（新增或修改）一个云端配置；key 为 null 表示不改动已保存的 Key。 */
+    suspend fun saveProfile(p: CloudProfile, key: String?) {
+        if (key != null) secrets.put(SecretStore.cloudKey(p.id), key)
+        settings.update { s -> s.copy(cloudProfiles = s.cloudProfiles.filterNot { it.id == p.id } + p) }
+    }
+
+    suspend fun deleteProfile(id: String) {
+        secrets.put(SecretStore.cloudKey(id), null)
+        settings.update { s ->
+            s.copy(cloudProfiles = s.cloudProfiles.filterNot { it.id == id }, aiEngine = if (s.aiEngine == "cloud:$id") "none" else s.aiEngine)
+        }
+    }
+
+    /** 旧版只有「Claude」「OpenAI 兼容」两个固定选项：转换成可编辑的云端配置（只做一次）。 */
+    suspend fun migrateLegacyCloudSettings() {
+        val s = settings.current
+        if (s.aiEngine != "claude" && s.aiEngine != "openai") return
+        val p = if (s.aiEngine == "claude") {
+            val preset = CloudPresets.byId("anthropic")!!
+            CloudProfile("legacy-claude", preset.name, ApiProtocol.ANTHROPIC, preset.baseUrl, s.claudeModel.ifBlank { ClaudeEngine.DEFAULT_MODEL }, presetId = preset.id)
+                .also { secrets.get(SecretStore.CLAUDE)?.let { k -> secrets.put(SecretStore.cloudKey(it.id), k) } }
+        } else {
+            val legacyProvider = s.openAiProvider.ifBlank { "DEEPSEEK" }  // 旧版默认值不会写进存储
+            val preset = CloudPresets.byId(legacyProvider.lowercase()) ?: CloudPresets.byId("custom")!!
+            CloudProfile("legacy-openai", preset.name, ApiProtocol.OPENAI_CHAT, s.openAiBaseUrl.ifBlank { preset.baseUrl }, s.openAiModel.ifBlank { preset.defaultModel }, presetId = preset.id)
+                .also { secrets.get(SecretStore.OPENAI_PREFIX + legacyProvider)?.let { k -> secrets.put(SecretStore.cloudKey(it.id), k) } }
+        }
+        settings.update { it.copy(cloudProfiles = it.cloudProfiles.filterNot { x -> x.id == p.id } + p, aiEngine = "cloud:${p.id}") }
     }
 
     /** 释放本地模型占用的内存（onTrimMemory 时调用）。 */

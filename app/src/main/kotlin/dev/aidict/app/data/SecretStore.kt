@@ -45,11 +45,16 @@ class SecretStore(context: Context) {
     fun has(name: String) = prefs.contains(name)
 
     companion object {
+        /** 旧版设置，仅用于迁移到 [cloudKey]。 */
         const val CLAUDE = "claude_api_key"
         const val OPENAI_PREFIX = "openai_key_"
         const val DEEPL = "deepl_key"
         const val BAIDU_APPID = "baidu_appid"
         const val BAIDU_SECRET = "baidu_secret"
         const val GITHUB_TOKEN = "github_token"
+        const val TTS_API_KEY = "tts_api_key"
+
+        /** 每个云端 AI 配置各自的 Key。 */
+        fun cloudKey(profileId: String) = "cloud_key_$profileId"
     }
 }

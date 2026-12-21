@@ -51,7 +51,7 @@ fun MeScreen(modifier: Modifier, open: (Route) -> Unit) {
     Column(modifier.fillMaxSize().verticalScroll(rememberScrollState())) {
         Item(Icons.Default.Language, R.string.settings_languages, langName(s.nativeLang) + " · " + s.learningLangs.joinToString { langName(it) }) { open(Route.Languages) }
         Item(Icons.AutoMirrored.Filled.LibraryBooks, R.string.settings_packs, stringResource(R.string.packs_installed_count, installed.size)) { open(Route.Packs) }
-        Item(Icons.Default.Memory, R.string.settings_ai, aiSummary(s.aiEngine)) { open(Route.Ai) }
+        Item(Icons.Default.Memory, R.string.settings_ai, aiSummary(s)) { open(Route.Ai) }
         Item(Icons.Default.Translate, R.string.settings_translators, null) { open(Route.Translators) }
         Item(Icons.Default.Sync, R.string.settings_sync, if (s.syncEnabled) "${s.syncOwner}/${s.syncRepo}" else stringResource(R.string.off)) { open(Route.Sync) }
         ListItem(
@@ -80,10 +80,9 @@ fun MeScreen(modifier: Modifier, open: (Route) -> Unit) {
 }
 
 @Composable
-private fun aiSummary(engine: String) = when {
-    engine == "claude" -> "Claude"
-    engine == "openai" -> stringResource(R.string.cloud_openai_compat)
-    engine.startsWith("local:") -> engine.removePrefix("local:")
+private fun aiSummary(s: dev.aidict.app.data.AppSettings) = when {
+    s.aiEngine.startsWith("cloud:") -> s.cloudProfiles.firstOrNull { "cloud:${it.id}" == s.aiEngine }?.let { "${it.name} · ${it.model}" } ?: stringResource(R.string.off)
+    s.aiEngine.startsWith("local:") -> s.aiEngine.removePrefix("local:")
     else -> stringResource(R.string.off)
 }
 

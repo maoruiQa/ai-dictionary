@@ -23,19 +23,6 @@ import okhttp3.Response
 import okhttp3.sse.EventSource
 import okhttp3.sse.EventSourceListener
 import okhttp3.sse.EventSources
-import java.util.concurrent.TimeUnit
-
-/** 预置的 OpenAI 兼容服务（用户只需填 Key；也可自定义 base URL）。 */
-enum class OpenAiProvider(val displayName: String, val baseUrl: String, val defaultModel: String) {
-    DEEPSEEK("DeepSeek", "https://api.deepseek.com/v1", "deepseek-chat"),
-    QWEN("通义千问 (DashScope)", "https://dashscope.aliyuncs.com/compatible-mode/v1", "qwen-plus"),
-    KIMI("Kimi (Moonshot)", "https://api.moonshot.cn/v1", "kimi-latest"),
-    ZHIPU("智谱 GLM", "https://open.bigmodel.cn/api/paas/v4", "glm-4-flash"),
-    OPENAI("OpenAI", "https://api.openai.com/v1", "gpt-4o-mini"),
-    OPENROUTER("OpenRouter", "https://openrouter.ai/api/v1", "openrouter/auto"),
-    OLLAMA("Ollama / LM Studio (局域网)", "http://192.168.1.2:11434/v1", "qwen3"),
-    CUSTOM("自定义", "", ""),
-}
 
 /** 任意 OpenAI Chat Completions 兼容接口，SSE 流式。 */
 class OpenAiCompatEngine(
@@ -43,7 +30,9 @@ class OpenAiCompatEngine(
     private val apiKey: String?,
     val model: String,
     private val name: String = "OpenAI-compatible",
-    private val http: OkHttpClient = defaultClient,
+    private val http: OkHttpClient = CloudHttp.client,
+    private val authHeader: String = "Authorization",
+    private val extraHeaders: Map<String, String> = emptyMap(),
 ) : LlmEngine {
     override val id = "openai:$baseUrl#$model"
     override val displayName = "$name ($model)"
@@ -64,12 +53,14 @@ class OpenAiCompatEngine(
                 }
             }
         }
-        val req = Request.Builder()
-            .url(baseUrl.trimEnd('/') + "/chat/completions")
-            .post(body.toString().toRequestBody("application/json".toMediaType()))
-            .header("Accept", "text/event-stream")
-            .apply { if (!apiKey.isNullOrBlank()) header("Authorization", "Bearer $apiKey") }
-            .build()
+        val req = with(CloudHttp) {
+            Request.Builder()
+                .url(join(baseUrl, "chat/completions"))
+                .post(body.toString().toRequestBody("application/json".toMediaType()))
+                .header("Accept", "text/event-stream")
+                .applyAuth(authHeader, apiKey, extraHeaders)
+                .build()
+        }
         val filter = ThinkFilter()
         var finished = false
         val listener = object : EventSourceListener() {
@@ -125,20 +116,5 @@ class OpenAiCompatEngine(
         }
         val source = EventSources.createFactory(http).newEventSource(req, listener)
         awaitClose { source.cancel() }
-    }
-
-    companion object {
-        val defaultClient: OkHttpClient = OkHttpClient.Builder()
-            // API Key 不能明文发到公网：http 只允许局域网（Ollama / LM Studio）
-            .addInterceptor { chain ->
-                val url = chain.request().url
-                if (!url.isHttps && !dev.aidict.model.LocalAddress.isLocalOrLoopback(url.host)) {
-                    throw java.io.IOException("Plain http is only allowed on the local network; use https for ${url.host}")
-                }
-                chain.proceed(chain.request())
-            }
-            .connectTimeout(20, TimeUnit.SECONDS)
-            .readTimeout(120, TimeUnit.SECONDS)
-            .build()
     }
 }

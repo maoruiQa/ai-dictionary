@@ -31,7 +31,6 @@
     <string name="clear">清除</string>
     <string name="cloud_ai">云端 AI（自带 Key）</string>
     <string name="cloud_ai_desc">请求从手机直接发给服务商。Key 在本机加密保存，不会同步。</string>
-    <string name="cloud_openai_compat">OpenAI 兼容接口（DeepSeek、通义、Kimi、Ollama 等）</string>
     <string name="copy">复制</string>
     <string name="correct">正确！</string>
     <string name="create_token">在 GitHub 上创建细粒度 Token</string>
@@ -186,4 +185,23 @@
     <string name="inflection_copied">已复制</string>
     <string name="local_network_needed">访问局域网地址（自建镜像、NAS、Ollama / LM Studio）在 Android 17 及以上需要「附近的设备」权限。</string>
     <string name="local_network_allow">允许访问局域网</string>
+    <string name="cloud_add">添加云端 API</string>
+    <string name="cloud_edit">云端 API</string>
+    <string name="cloud_preset">模板（预填下面的字段）</string>
+    <string name="cloud_custom">自定义</string>
+    <string name="cloud_name">名称</string>
+    <string name="cloud_protocol">API 协议</string>
+    <string name="protocol_openai">OpenAI Chat Completions（兼容）</string>
+    <string name="protocol_anthropic">Anthropic Messages</string>
+    <string name="protocol_gemini">Google Gemini</string>
+    <string name="cloud_base_url">API 地址</string>
+    <string name="cloud_fetch_models">获取模型列表</string>
+    <string name="cloud_fetch_hint">点 ⟳ 获取这个 API 提供的模型。</string>
+    <string name="cloud_models_found">共 %1$d 个模型</string>
+    <string name="cloud_advanced">高级：鉴权请求头、额外请求头</string>
+    <string name="cloud_auth_header">鉴权请求头（默认 %1$s）</string>
+    <string name="cloud_extra_headers">额外请求头，每行一个（Name: value）</string>
+    <string name="cloud_get_key">申请 Key：%1$s</string>
+    <string name="cloud_required">API 地址和模型不能为空。</string>
+    <string name="cloud_test">测试</string>
 </resources>

@@ -31,7 +31,6 @@
     <string name="clear">Clear</string>
     <string name="cloud_ai">Cloud AI (your own key)</string>
     <string name="cloud_ai_desc">Requests go directly from your phone to the provider. Keys are encrypted on this device and never synced.</string>
-    <string name="cloud_openai_compat">OpenAI-compatible (DeepSeek, Qwen, Kimi, Ollama…)</string>
     <string name="copy">Copy</string>
     <string name="correct">Correct!</string>
     <string name="create_token">Create a fine-grained token on GitHub</string>
@@ -186,4 +185,23 @@
     <string name="inflection_copied">Copied</string>
     <string name="local_network_needed">Addresses on your local network (your own mirror, a NAS, Ollama / LM Studio) need the “Nearby devices” permission on Android 17 and later.</string>
     <string name="local_network_allow">Allow local network access</string>
+    <string name="cloud_add">Add cloud API</string>
+    <string name="cloud_edit">Cloud API</string>
+    <string name="cloud_preset">Template (fills in the fields below)</string>
+    <string name="cloud_custom">Custom</string>
+    <string name="cloud_name">Name</string>
+    <string name="cloud_protocol">API protocol</string>
+    <string name="protocol_openai">OpenAI Chat Completions (compatible)</string>
+    <string name="protocol_anthropic">Anthropic Messages</string>
+    <string name="protocol_gemini">Google Gemini</string>
+    <string name="cloud_base_url">API base URL</string>
+    <string name="cloud_fetch_models">Fetch model list</string>
+    <string name="cloud_fetch_hint">Tap ⟳ to load the models this API offers.</string>
+    <string name="cloud_models_found">%1$d models available</string>
+    <string name="cloud_advanced">Advanced: auth header, extra headers</string>
+    <string name="cloud_auth_header">Auth header (default: %1$s)</string>
+    <string name="cloud_extra_headers">Extra headers, one per line (Name: value)</string>
+    <string name="cloud_get_key">Get a key: %1$s</string>
+    <string name="cloud_required">API base URL and model are required.</string>
+    <string name="cloud_test">Test</string>
 </resources>

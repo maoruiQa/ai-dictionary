@@ -4,6 +4,7 @@ import android.content.Context
 import androidx.datastore.preferences.core.edit
 import androidx.datastore.preferences.core.stringPreferencesKey
 import androidx.datastore.preferences.preferencesDataStore
+import dev.aidict.ai.CloudProfile
 import dev.aidict.model.AppJson
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.flow.SharingStarted
@@ -25,11 +26,14 @@ data class AppSettings(
     /** 查词的目标语言（译词显示成哪种语言）。 */
     val targetLang: String = "zh",
     val onlineEnabled: Boolean = true,
-    /** none | local:<modelId> | claude | openai */
+    /** none | local:<modelId> | cloud:<profileId>（旧版的 claude | openai 会被迁移成 cloud:…） */
     val aiEngine: String = "none",
     val autoAiExplain: Boolean = false,
-    val claudeModel: String = "claude-opus-5-5",
-    val openAiProvider: String = "DEEPSEEK",
+    /** 用户自己配置的云端 API（协议、地址、模型；Key 加密另存）。 */
+    val cloudProfiles: List<CloudProfile> = emptyList(),
+    // 旧版字段，仅用于迁移
+    val claudeModel: String = "",
+    val openAiProvider: String = "",
     val openAiBaseUrl: String = "",
     val openAiModel: String = "",
     /** mymemory | deepl | baidu | ai */
