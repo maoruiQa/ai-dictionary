@@ -37,6 +37,7 @@ import dev.aidict.app.ui.settings.LanguagesScreen
 import dev.aidict.app.ui.settings.MeScreen
 import dev.aidict.app.ui.settings.PacksScreen
 import dev.aidict.app.ui.settings.SyncScreen
+import dev.aidict.app.ui.settings.SpeechScreen
 import dev.aidict.app.ui.settings.TranslatorsScreen
 import dev.aidict.app.ui.translate.TranslateScreen
 import kotlinx.serialization.Serializable
@@ -48,6 +49,7 @@ sealed interface Route {
     @Serializable data class Review(val book: String? = null) : Route
     @Serializable data object Packs : Route
     @Serializable data object Ai : Route
+    @Serializable data object Speech : Route
     @Serializable data object Languages : Route
     @Serializable data object Translators : Route
     @Serializable data object Sync : Route
@@ -73,6 +75,7 @@ fun AppNav(onboarded: Boolean, initialLookup: String?, nav: NavHostController = 
         composable<Route.Review> { back -> ReviewScreen(back.toRoute<Route.Review>().book, onBack = { nav.popBackStack() }) }
         composable<Route.Packs> { PacksScreen(onBack = { nav.popBackStack() }) }
         composable<Route.Ai> { AiScreen(onBack = { nav.popBackStack() }) }
+        composable<Route.Speech> { SpeechScreen(onBack = { nav.popBackStack() }) }
         composable<Route.Languages> { LanguagesScreen(onBack = { nav.popBackStack() }) }
         composable<Route.Translators> { TranslatorsScreen(onBack = { nav.popBackStack() }) }
         composable<Route.Sync> { SyncScreen(onBack = { nav.popBackStack() }) }

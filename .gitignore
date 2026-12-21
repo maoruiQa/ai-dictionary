@@ -15,4 +15,8 @@ __pycache__/
 *.jks
 /tools/packbuilder/.venv/
 /build-*.log
+/build-*.err
 /tools/packbuilder/*.log
+
+# 手动下载的第三方二进制（见 settings.gradle.kts）
+/third_party/

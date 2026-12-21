@@ -40,6 +40,8 @@ android {
         // llama.cpp 的 CPU 后端按指令集分成多个 libggml-cpu-*.so，运行时由 ggml_backend_load_all_from_path(nativeLibraryDir)
         // 扫描目录、挑最合适的变体加载；不解压的话该目录是空的（"no backends are loaded"）。llama.cpp 官方 Android 示例同样解压。
         jniLibs.useLegacyPackaging = true
+        // 32 位手机算力不够跑离线语音模型（推荐器会提示改用系统 TTS / 在线 API），不打包这部分以减小 APK
+        jniLibs.excludes += "lib/armeabi-v7a/libsherpa-onnx-jni.so"
     }
     testOptions { unitTests.isIncludeAndroidResources = true }
 }
@@ -53,6 +55,9 @@ dependencies {
     implementation(project(":core:sync"))
     implementation(project(":core:database"))
     implementation(project(":core:llama"))
+    implementation(project(":core:speech"))
+    // 离线 TTS：onnxruntime 静态链接进 libsherpa-onnx-jni.so（每个 ABI 一个 so），16 KB 对齐
+    implementation(libs.sherpa.onnx) { artifact { type = "aar" } }
 
     implementation(libs.androidx.core.ktx)
     implementation(libs.androidx.activity.compose)

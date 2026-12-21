@@ -1,0 +1,473 @@
+{
+ "schemaVersion": 1,
+ "updated": "2026-12-21",
+ "sherpaOnnx": "2.0.4",
+ "assets": [
+  {
+   "id": "lexicon-en-us",
+   "file": "lexicon-en-us.txt",
+   "sizeBytes": 6305773,
+   "sha256": "8b67ae549a465eee78f92ecb74644ad90c3c58ce65f19c68baf85878a10ef73a",
+   "url": "https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/lexicon-en-us.txt"
+  }
+ ],
+ "voices": [
+  {
+   "id": "supertonic-3-int8",
+   "name": "Supertonic 3",
+   "type": "supertonic",
+   "langs": [
+    "en",
+    "ko",
+    "ja",
+    "ar",
+    "bg",
+    "cs",
+    "da",
+    "de",
+    "el",
+    "es",
+    "et",
+    "fi",
+    "fr",
+    "hi",
+    "hr",
+    "hu",
+    "id",
+    "it",
+    "lt",
+    "lv",
+    "nl",
+    "pl",
+    "pt",
+    "ro",
+    "ru",
+    "sk",
+    "sl",
+    "sv",
+    "tr",
+    "uk",
+    "vi"
+   ],
+   "url": "https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/sherpa-onnx-supertonic-3-tts-int8-2026-05-11.tar.bz2",
+   "sizeBytes": 128774318,
+   "sha256": "82fa96f91c4ef8abaae3a14a3f4153facf88bed821d1f7331cec2700f432c427",
+   "topDir": "sherpa-onnx-supertonic-3-tts-int8-2026-05-11",
+   "files": {
+    "durationPredictor": "duration_predictor.int8.onnx",
+    "textEncoder": "text_encoder.int8.onnx",
+    "vectorEstimator": "vector_estimator.int8.onnx",
+    "vocoder": "vocoder.int8.onnx",
+    "ttsJson": "tts.json",
+    "unicodeIndexer": "unicode_indexer.bin",
+    "voiceStyle": "voice.bin"
+   },
+   "sampleRate": 44100,
+   "numSpeakers": 10,
+   "defaultSpeaker": {
+    "en": 0,
+    "ko": 0,
+    "ja": 0,
+    "ar": 0,
+    "bg": 0,
+    "cs": 0,
+    "da": 0,
+    "de": 0,
+    "el": 0,
+    "es": 0,
+    "et": 0,
+    "fi": 0,
+    "fr": 0,
+    "hi": 0,
+    "hr": 0,
+    "hu": 0,
+    "id": 0,
+    "it": 0,
+    "lt": 0,
+    "lv": 0,
+    "nl": 0,
+    "pl": 0,
+    "pt": 0,
+    "ro": 0,
+    "ru": 0,
+    "sk": 0,
+    "sl": 0,
+    "sv": 0,
+    "tr": 0,
+    "uk": 0,
+    "vi": 0
+   },
+   "quality": 5,
+   "relCost": 4,
+   "license": "OpenRAIL-M (Supertone; commercial use allowed, with use restrictions)",
+   "nonCommercial": false
+  },
+  {
+   "id": "kokoro-int8-multi-lang-v1_0",
+   "name": "Kokoro 1.0 中文+English",
+   "type": "kokoro",
+   "langs": [
+    "zh",
+    "en"
+   ],
+   "url": "https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/kokoro-int8-multi-lang-v1_0.tar.bz2",
+   "sizeBytes": 132353410,
+   "sha256": "72c347230107ef8a31098ec4d468a605244beef5f1ed00db97efa13518800653",
+   "topDir": "kokoro-int8-multi-lang-v1_0",
+   "files": {
+    "model": "model.int8.onnx",
+    "tokens": "tokens.txt",
+    "voices": "voices.bin",
+    "lexicon": "lexicon-us-en.txt,lexicon-zh.txt",
+    "ruleFsts": "date-zh.fst,number-zh.fst,phone-zh.fst"
+   },
+   "sampleRate": 24000,
+   "numSpeakers": 53,
+   "defaultSpeaker": {
+    "zh": 47,
+    "en": 3
+   },
+   "quality": 5,
+   "relCost": 18,
+   "license": "Apache-2.0 (hexgrad/Kokoro-82M)",
+   "nonCommercial": false,
+   "speakers": [
+    {
+     "sid": 3,
+     "name": "af_heart",
+     "lang": "en"
+    },
+    {
+     "sid": 2,
+     "name": "af_bella",
+     "lang": "en"
+    },
+    {
+     "sid": 11,
+     "name": "am_adam",
+     "lang": "en"
+    },
+    {
+     "sid": 20,
+     "name": "bf_alice",
+     "lang": "en"
+    },
+    {
+     "sid": 47,
+     "name": "zf_xiaoxiao",
+     "lang": "zh"
+    },
+    {
+     "sid": 45,
+     "name": "zf_xiaobei",
+     "lang": "zh"
+    },
+    {
+     "sid": 46,
+     "name": "zf_xiaoni",
+     "lang": "zh"
+    },
+    {
+     "sid": 48,
+     "name": "zf_xiaoyi",
+     "lang": "zh"
+    },
+    {
+     "sid": 49,
+     "name": "zm_yunjian",
+     "lang": "zh"
+    },
+    {
+     "sid": 50,
+     "name": "zm_yunxi",
+     "lang": "zh"
+    },
+    {
+     "sid": 51,
+     "name": "zm_yunxia",
+     "lang": "zh"
+    },
+    {
+     "sid": 52,
+     "name": "zm_yunyang",
+     "lang": "zh"
+    }
+   ]
+  },
+  {
+   "id": "kokoro-int8-multi-lang-v1_1",
+   "name": "Kokoro 1.1 中文+English",
+   "type": "kokoro",
+   "langs": [
+    "zh",
+    "en"
+   ],
+   "url": "https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/kokoro-int8-multi-lang-v1_1.tar.bz2",
+   "sizeBytes": 147052523,
+   "sha256": "259c9c8bc906d6078e4e0570421885dabb68b539c2f970fcbb890a58eeaf3e9c",
+   "topDir": "kokoro-int8-multi-lang-v1_1",
+   "files": {
+    "model": "model.int8.onnx",
+    "tokens": "tokens.txt",
+    "voices": "voices.bin",
+    "lexicon": "lexicon-us-en.txt,lexicon-zh.txt",
+    "ruleFsts": "date-zh.fst,number-zh.fst,phone-zh.fst"
+   },
+   "sampleRate": 24000,
+   "numSpeakers": 103,
+   "defaultSpeaker": {
+    "zh": 3,
+    "en": 0
+   },
+   "quality": 5,
+   "relCost": 18,
+   "license": "Apache-2.0 (hexgrad/Kokoro-82M-v1.1-zh)",
+   "nonCommercial": false,
+   "langQuality": {
+    "en": 3
+   },
+   "speakers": [
+    {
+     "sid": 0,
+     "name": "af_maple",
+     "lang": "en"
+    },
+    {
+     "sid": 1,
+     "name": "af_sol",
+     "lang": "en"
+    },
+    {
+     "sid": 2,
+     "name": "bf_vale",
+     "lang": "en"
+    },
+    {
+     "sid": 3,
+     "name": "zf_001",
+     "lang": "zh"
+    },
+    {
+     "sid": 58,
+     "name": "zm_009",
+     "lang": "zh"
+    }
+   ]
+  },
+  {
+   "id": "kokoro-int8-en-v0_19",
+   "name": "Kokoro 0.19 English",
+   "type": "kokoro",
+   "langs": [
+    "en"
+   ],
+   "url": "https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/kokoro-int8-en-v0_19.tar.bz2",
+   "sizeBytes": 103248205,
+   "sha256": "c9f0dd393615805b0bab050c340834d5e684e732aec91c0e860cd30e982c08bd",
+   "topDir": "kokoro-int8-en-v0_19",
+   "files": {
+    "model": "model.int8.onnx",
+    "tokens": "tokens.txt",
+    "voices": "voices.bin"
+   },
+   "sampleRate": 24000,
+   "numSpeakers": 11,
+   "defaultSpeaker": {
+    "en": 1
+   },
+   "quality": 5,
+   "relCost": 18,
+   "license": "Apache-2.0",
+   "nonCommercial": false,
+   "assets": {
+    "lexicon": "lexicon-en-us"
+   },
+   "speakers": [
+    {
+     "sid": 1,
+     "name": "af_bella",
+     "lang": "en"
+    },
+    {
+     "sid": 0,
+     "name": "af",
+     "lang": "en"
+    },
+    {
+     "sid": 2,
+     "name": "af_nicole",
+     "lang": "en"
+    },
+    {
+     "sid": 3,
+     "name": "af_sarah",
+     "lang": "en"
+    },
+    {
+     "sid": 4,
+     "name": "af_sky",
+     "lang": "en"
+    },
+    {
+     "sid": 5,
+     "name": "am_adam",
+     "lang": "en"
+    },
+    {
+     "sid": 6,
+     "name": "am_michael",
+     "lang": "en"
+    },
+    {
+     "sid": 7,
+     "name": "bf_emma",
+     "lang": "en"
+    },
+    {
+     "sid": 8,
+     "name": "bf_isabella",
+     "lang": "en"
+    },
+    {
+     "sid": 9,
+     "name": "bm_george",
+     "lang": "en"
+    },
+    {
+     "sid": 10,
+     "name": "bm_lewis",
+     "lang": "en"
+    }
+   ]
+  },
+  {
+   "id": "kitten-nano-en-v0_8-int8",
+   "name": "KittenTTS nano",
+   "type": "kitten",
+   "langs": [
+    "en"
+   ],
+   "url": "https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/kitten-nano-en-v0_8-int8.tar.bz2",
+   "sizeBytes": 31220690,
+   "sha256": "6fa5be852612ce761094ba74ee6123b4fc4acfefa79bf64dc63acae4a83af2fd",
+   "topDir": "kitten-nano-en-v0_8-int8",
+   "files": {
+    "model": "model.int8.onnx",
+    "tokens": "tokens.txt",
+    "voices": "voices.bin"
+   },
+   "sampleRate": 24000,
+   "numSpeakers": 8,
+   "defaultSpeaker": {
+    "en": 0
+   },
+   "quality": 3,
+   "relCost": 3,
+   "license": "Apache-2.0 (KittenML)",
+   "nonCommercial": false,
+   "assets": {
+    "lexicon": "lexicon-en-us"
+   }
+  },
+  {
+   "id": "piper-en_US-lessac-medium-int8",
+   "name": "Piper Lessac (en-US)",
+   "type": "vits",
+   "langs": [
+    "en"
+   ],
+   "url": "https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/vits-piper-en_US-lessac-medium-int8.tar.bz2",
+   "sizeBytes": 20969179,
+   "sha256": "f1c6d0295cf16087b05f80fdca5b44daca5cd78e2c425d419a42ba34929805f9",
+   "topDir": "vits-piper-en_US-lessac-medium-int8",
+   "files": {
+    "model": "en_US-lessac-medium.onnx",
+    "tokens": "tokens.txt"
+   },
+   "sampleRate": 22050,
+   "numSpeakers": 1,
+   "defaultSpeaker": {},
+   "quality": 3,
+   "relCost": 2,
+   "license": "Blizzard 2013 Lessac dataset licence - non-commercial research use only",
+   "nonCommercial": true,
+   "assets": {
+    "lexicon": "lexicon-en-us"
+   }
+  },
+  {
+   "id": "piper-en_US-amy-low-int8",
+   "name": "Piper Amy low (en-US)",
+   "type": "vits",
+   "langs": [
+    "en"
+   ],
+   "url": "https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/vits-piper-en_US-amy-low-int8.tar.bz2",
+   "sizeBytes": 21099246,
+   "sha256": "93070ac9fadf512e56c46bdd0c5d2ce96b424fdc4e683d560167410bd2c4df7d",
+   "topDir": "vits-piper-en_US-amy-low-int8",
+   "files": {
+    "model": "en_US-amy-low.onnx",
+    "tokens": "tokens.txt"
+   },
+   "sampleRate": 16000,
+   "numSpeakers": 1,
+   "defaultSpeaker": {},
+   "quality": 2,
+   "relCost": 1,
+   "license": "Mycroft mimic3-voices dataset, licence not stated upstream - personal / non-commercial use only",
+   "nonCommercial": true,
+   "assets": {
+    "lexicon": "lexicon-en-us"
+   }
+  },
+  {
+   "id": "piper-zh_CN-xiao_ya-medium-int8",
+   "name": "Piper 小雅 (zh-CN)",
+   "type": "vits",
+   "langs": [
+    "zh"
+   ],
+   "url": "https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/vits-piper-zh_CN-xiao_ya-medium-int8.tar.bz2",
+   "sizeBytes": 14016124,
+   "sha256": "eab027e194e70289233cf12308373611fa4e2e96ef2d97354ef433ab663d831f",
+   "topDir": "vits-piper-zh_CN-xiao_ya-medium-int8",
+   "files": {
+    "model": "zh_CN-xiao_ya-medium.onnx",
+    "tokens": "tokens.txt",
+    "lexicon": "lexicon.txt",
+    "ruleFsts": "phone.fst,date.fst,number.fst"
+   },
+   "sampleRate": 22050,
+   "numSpeakers": 1,
+   "defaultSpeaker": {},
+   "quality": 3,
+   "relCost": 2,
+   "license": "NON-COMMERCIAL (BZNSYP / Data-Baker corpus)",
+   "nonCommercial": true
+  },
+  {
+   "id": "mms-tha",
+   "name": "MMS Thai",
+   "type": "vits",
+   "langs": [
+    "th"
+   ],
+   "url": "https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/vits-mms-tha.tar.bz2",
+   "sizeBytes": 107763751,
+   "sha256": "e774f69a873806d5be445f107e72c9b3bd828188e1d5002f8ece8886d5528fa5",
+   "topDir": "vits-mms-tha",
+   "files": {
+    "model": "model.onnx",
+    "tokens": "tokens.txt"
+   },
+   "sampleRate": 16000,
+   "numSpeakers": 1,
+   "defaultSpeaker": {},
+   "quality": 2,
+   "relCost": 4,
+   "license": "CC-BY-NC-4.0 (facebook/mms-tts) - NON-COMMERCIAL",
+   "nonCommercial": true
+  }
+ ]
+}

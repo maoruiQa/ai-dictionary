@@ -75,7 +75,16 @@ class DownloadWorker(context: Context, params: WorkerParameters) : CoroutineWork
                     if (!part.renameTo(tmp)) { part.copyTo(tmp, overwrite = true); part.delete() }
                 }
                 if (!tmp.renameTo(dest)) { tmp.copyTo(dest, overwrite = true); tmp.delete() }
-                (applicationContext as AiDictApp).container.onDownloadFinished(inputData.getString(KEY_KIND), dest)
+                val container = (applicationContext as AiDictApp).container
+                try {
+                    container.postProcessDownload(inputData.getString(KEY_KIND), dest)
+                } catch (e: Exception) {
+                    // 校验过的文件解压失败多半是存储空间不足：换镜像重下没有意义
+                    Log.w(LOG, "$title: post-processing failed", e)
+                    dest.delete()
+                    return@withContext Result.failure(workDataOf(KEY_ERROR to "${e.javaClass.simpleName}: ${e.message}"))
+                }
+                container.onDownloadFinished(inputData.getString(KEY_KIND), dest)
                 return@withContext Result.success(workDataOf(KEY_DEST to dest.path))
             } catch (e: IOException) {
                 lastError = "${e.javaClass.simpleName}: ${e.message} ($url)"

@@ -7,6 +7,7 @@ import dev.aidict.app.data.SecretStore
 import dev.aidict.app.data.SettingsRepository
 import dev.aidict.app.data.SyncStoreImpl
 import dev.aidict.app.data.UserData
+import dev.aidict.app.speech.OfflineVoices
 import dev.aidict.app.speech.Speaker
 import dev.aidict.data.AppDatabase
 import dev.aidict.dict.LookupEngine
@@ -38,7 +39,8 @@ class AppContainer(val context: Context) {
     val user: UserData = UserData(db, runBlocking { deviceId() })
 
     val ai = AiManager(context, settings, secrets, probe)
-    val speaker = Speaker(context)
+    val voices = OfflineVoices(context, settings, probe)
+    val speaker = Speaker(context, settings, secrets, voices)
 
     init {
         scope.launch { ai.migrateLegacyCloudSettings() }
@@ -59,11 +61,17 @@ class AppContainer(val context: Context) {
         return GitHubSync(GitHubRepoConfig(s.syncOwner, s.syncRepo, token), SyncStoreImpl(user), user.hlc)
     }
 
+    /** 在下载任务里同步执行的后处理（如解压语音模型）；抛异常算这次下载失败。 */
+    fun postProcessDownload(kind: String?, file: File) {
+        if (kind == OfflineVoices.KIND) voices.postProcess(file)
+    }
+
     /** DownloadWorker 完成后回调：刷新词库或模型列表。 */
     fun onDownloadFinished(kind: String?, file: File) {
         scope.launch {
             when (kind) {
                 PackManager.KIND -> packs.reload()
+                OfflineVoices.KIND, OfflineVoices.KIND_ASSET -> voices.refresh()
                 AiManager.KIND -> {
                     ai.refresh()
                     // 还没选 AI 引擎时，下载好的本地模型直接启用

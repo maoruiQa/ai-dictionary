@@ -4,11 +4,15 @@ so the app's resume path behaves as it does against GitHub Releases / Hugging Fa
     python serve.py --dir ..\\packbuilder\\out --bind 127.0.0.1 --port 8765
 
 The emulator reaches it at http://10.0.2.2:8765/.
+
+With --flat, every request is answered with the file of the same *basename*, so the server can act as a
+download mirror template such as http://10.0.2.2:8765/{url} (the app appends the full GitHub URL).
 """
 import argparse
 import os
 import re
 import shutil
+import urllib.parse
 from functools import partial
 from http import HTTPStatus
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
@@ -18,6 +22,13 @@ RANGE = re.compile(r"bytes=(\d*)-(\d*)$")
 
 class RangeHandler(SimpleHTTPRequestHandler):
     protocol_version = "HTTP/1.1"
+    flat = False
+
+    def translate_path(self, path):
+        if self.flat:
+            name = os.path.basename(urllib.parse.unquote(urllib.parse.urlsplit(path).path.rstrip("/")))
+            return os.path.join(self.directory, name) if name else self.directory
+        return super().translate_path(path)
 
     def send_head(self):
         self._range = None
@@ -73,7 +84,9 @@ def main():
     ap.add_argument("--dir", default=".")
     ap.add_argument("--bind", default="127.0.0.1")
     ap.add_argument("--port", type=int, default=8765)
+    ap.add_argument("--flat", action="store_true", help="serve files by basename (mirror-template mode)")
     a = ap.parse_args()
+    RangeHandler.flat = a.flat
     handler = partial(RangeHandler, directory=os.path.abspath(a.dir))
     with ThreadingHTTPServer((a.bind, a.port), handler) as httpd:
         print(f"serving {os.path.abspath(a.dir)} on http://{a.bind}:{a.port}/ (Range supported)", flush=True)

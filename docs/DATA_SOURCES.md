@@ -39,6 +39,25 @@ Packs are reproducibly built from the raw data by `tools/packbuilder`: `python -
 | Qwen3.5 0.8B / 2B / 4B / 9B (GGUF Q4_0) | Apache-2.0 | Qwen team; GGUF by ggml-org / unsloth |
 | Gemma 4 E2B / E4B (GGUF Q4_0) | Apache-2.0 | Google DeepMind; GGUF by ggml-org / unsloth |
 
+## 离线语音模型 / Offline TTS voices (`core/speech/.../tts-voices.json`)
+
+运行时 / runtime: [sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx) 2.0.4 (Apache-2.0). 模型下载自 sherpa-onnx 的 `tts-models` Release。
+
+| 模型 Model | 语言 Languages | 许可证 Licence |
+|---|---|---|
+| Supertonic 3 (int8) | 31 languages (en de fr es it ru pt nl pl tr ja ko ar vi …) | OpenRAIL-M (model, use-based restrictions) / MIT (code) — Supertone |
+| Kokoro 1.0 / 1.1 multi-lang, Kokoro 0.19 English (int8) | zh, en | Apache-2.0 (hexgrad/Kokoro-82M) |
+| KittenTTS nano 0.8 (int8) | en | Apache-2.0 |
+| Piper en_US lessac | en | **non-commercial** (Blizzard 2013 Lessac dataset licence) |
+| Piper en_US amy | en | **non-commercial** assumed (mimic3-voices dataset, licence not stated upstream) |
+| Piper zh_CN xiao_ya | zh | **non-commercial** (Data-Baker corpus) |
+| MMS-TTS Thai | th | **CC-BY-NC-4.0** (facebook/mms-tts) |
+| `lexicon-en-us.txt` | en | from sherpa-onnx `tts-models` |
+
+界面上每个音色都显示许可证，仅限非商业使用的会单独标注。
+
+The licence of each voice is shown in the app; voices whose data is non-commercial only are flagged.
+
 每个文件都有 sha256，下载后校验，任何镜像都无法替换内容。
 
 Every file has a SHA-256 that is checked after download, so no mirror can substitute content.

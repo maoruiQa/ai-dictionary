@@ -16,11 +16,18 @@ An Android multilingual dictionary: look up words between **any pair of language
 ## AI 模型 · AI models
 
 - **本地**（llama.cpp，离线）：根据手机内存、CPU（dotprod / i8mm）、存储自动推荐 Qwen3.5 0.8B–9B 或 Gemma 4 E2B/E4B（均为 Apache-2.0），国内自动走 hf-mirror / ModelScope 下载，sha256 校验。
-- **云端**（自带 Key）：Claude（Opus 5.5 / Sonnet 5.5 / Haiku 5.5，启用服务端回退），以及任意 OpenAI 兼容接口（DeepSeek、通义千问、Kimi、智谱、OpenRouter、Ollama…）。Key 用 Android Keystore 加密保存在本机。
+- **云端**（自带 Key，可添加任意多个）：每个配置自由选择 **API 协议**（OpenAI Chat Completions 兼容 / Anthropic Messages / Google Gemini）、**API 地址**、**Key**、**模型**（可从接口获取模型列表），以及自定义鉴权头和额外请求头（如 Azure OpenAI）。内置 OpenAI、Anthropic、Gemini、DeepSeek、通义千问、Kimi、智谱、硅基流动、OpenRouter、Mistral、Ollama、LM Studio 等模板，模板只用来预填字段。Anthropic 官方接口上的 Claude 模型自动启用 effort 和服务端回退，兼容接口只发标准 Messages 请求。Key 用 Android Keystore 加密保存在本机，明文 http 只允许发往局域网 / 本机。
+
+## 发音与朗读 · Speech
+
+- **真人录音**优先（维基共享资源）。
+- **离线 TTS**（[sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx)，Apache-2.0）：按手机内存、CPU 算力和学习语言推荐并下载音色模型——Supertonic 3（31 种语言，一个模型覆盖英德法西意俄葡荷波土日韩阿越等）、Kokoro（中文 + 英语）、KittenTTS / Piper（小体积英语）、Piper 中文、MMS 泰语。每种语言可选音色和说话人，下载经 sha256 校验，支持镜像前缀。
+- **系统 TTS**，以及**在线 TTS API**（自带 Key）：OpenAI `/audio/speech` 及兼容服务（如硅基流动）、Azure AI Speech、Google Cloud TTS、ElevenLabs，或任意返回音频的自定义 URL 模板（局域网自建服务也可）；结果缓存在本机。
+- 朗读顺序可选：自动（离线 → 系统 → API）/ 优先系统 / 优先 API，某个引擎读不了时自动换下一个。
 
 ## 功能 · Features
 
-查词（联想、模糊纠错、通配符、全文反查、词形还原）、词形变化表、例句、发音（真人录音 / TTS）、整句翻译（MyMemory / DeepL / 百度 / AI）+ 逐词查词典、系统划词菜单与分享入口、生词本（星级、导出 CSV）、FSRS-6 背单词（卡片 / 拼写）、复习统计、GitHub 私有仓库同步（HLC + LWW 合并、Git Data API 原子提交）、深色模式、中英文界面。支持 **Android 10–17**（API 29–37），原生库按 16KB 页对齐。
+查词（联想、模糊纠错、通配符、全文反查、词形还原）、词形变化表、例句、发音（真人录音 / 离线 TTS / 系统 TTS / 在线 TTS API）、整句翻译（MyMemory / DeepL / 百度 / AI）+ 逐词查词典、系统划词菜单与分享入口、生词本（星级、导出 CSV）、FSRS-6 背单词（卡片 / 拼写）、复习统计、GitHub 私有仓库同步（HLC + LWW 合并、Git Data API 原子提交）、深色模式、中英文界面。支持 **Android 10–17**（API 29–37），原生库按 16KB 页对齐。
 
 开发进度与计划见下文「状态」。
 
@@ -29,6 +36,7 @@ An Android multilingual dictionary: look up words between **any pair of language
 ```bash
 git clone --recurse-submodules <repo>
 # JDK 21+, Android SDK platform 37.2, NDK 28.2.13676358, CMake 3.31.6
+# sherpa-onnx 的 AAR 从 GitHub Releases 下载；网络慢时可先手动放到 third_party/sherpa-onnx/v2.0.4/
 ./gradlew :app:assembleDebug
 scripts/check_16kb.sh app/build/outputs/apk/debug/app-debug.apk
 ```
@@ -47,7 +55,8 @@ cd tools/packbuilder && python3 -m venv .venv && .venv/bin/pip install -r requir
 |---|---|
 | `core:model` | 统一数据模型（Entry、Sense、Translation、语言表） |
 | `core:dict` | 词库包读取（SQLite + FTS5 trigram）、查词引擎、中转译词 |
-| `core:ai` | 模型目录、设备推荐、Claude / OpenAI 兼容引擎、Grounding、GBNF、输出校验 |
+| `core:ai` | 模型目录、设备推荐、云端 API 配置（OpenAI 兼容 / Anthropic / Gemini 引擎）、Grounding、GBNF、输出校验 |
+| `core:speech` | 离线语音模型目录与推荐、模型包解压、在线 TTS API 客户端 |
 | `core:llama` | llama.cpp（子模块）+ JNI 桥接 |
 | `core:online` | 在线词典、例句、翻译、LanguageTool、网络探测 |
 | `core:srs` | FSRS-6 调度 |

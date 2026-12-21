@@ -6,6 +6,7 @@ import androidx.datastore.preferences.core.stringPreferencesKey
 import androidx.datastore.preferences.preferencesDataStore
 import dev.aidict.ai.CloudProfile
 import dev.aidict.model.AppJson
+import dev.aidict.speech.TtsApiConfig
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.flow.SharingStarted
 import kotlinx.coroutines.flow.StateFlow
@@ -52,6 +53,15 @@ data class AppSettings(
     val theme: String = "system",
     val fontScale: Float = 1f,
     val defaultWordbook: String = "",
+    /** 朗读引擎的优先顺序：auto（离线音色 → 系统 → 在线 API）| offline | system | api。真人录音始终优先。 */
+    val ttsEngine: String = "auto",
+    val ttsSpeed: Float = 1f,
+    /** 每种语言选用的离线音色：语言 → 音色 id（没选时用已安装的推荐音色）。 */
+    val ttsVoices: Map<String, String> = emptyMap(),
+    /** 多说话人音色选用的说话人编号："音色 id:语言" → sid。 */
+    val ttsSpeakers: Map<String, Int> = emptyMap(),
+    /** 外部 TTS 服务（Key 在 SecretStore.TTS_API_KEY）。 */
+    val ttsApi: TtsApiConfig? = null,
 ) {
     companion object {
         /** 词库目录 packs.json 的地址（项目仓库建好后填入 Releases 地址；用户可在设置里改）。 */

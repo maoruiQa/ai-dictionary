@@ -16,3 +16,5 @@
 -dontwarn org.openjsse.**
 # JNI bridge for llama.cpp
 -keep class dev.aidict.llama.** { *; }
+# sherpa-onnx JNI reads Kotlin config classes/fields by name
+-keep class com.k2fsa.sherpa.onnx.** { *; }

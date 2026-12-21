@@ -15,6 +15,7 @@ import androidx.compose.material.icons.filled.Language
 import androidx.compose.material.icons.automirrored.filled.LibraryBooks
 import androidx.compose.material.icons.filled.Memory
 import androidx.compose.material.icons.filled.Palette
+import androidx.compose.material.icons.filled.RecordVoiceOver
 import androidx.compose.material.icons.filled.Sync
 import androidx.compose.material.icons.filled.Translate
 import androidx.compose.material3.ExperimentalMaterial3Api
@@ -47,11 +48,13 @@ fun MeScreen(modifier: Modifier, open: (Route) -> Unit) {
     val c = LocalContext.current.container
     val s by c.settings.flow.collectAsStateWithLifecycle()
     val installed by c.packs.installed.collectAsStateWithLifecycle()
+    val voiceCount = c.voices.installed.collectAsStateWithLifecycle().value.size
     val scope = rememberCoroutineScope()
     Column(modifier.fillMaxSize().verticalScroll(rememberScrollState())) {
         Item(Icons.Default.Language, R.string.settings_languages, langName(s.nativeLang) + " · " + s.learningLangs.joinToString { langName(it) }) { open(Route.Languages) }
         Item(Icons.AutoMirrored.Filled.LibraryBooks, R.string.settings_packs, stringResource(R.string.packs_installed_count, installed.size)) { open(Route.Packs) }
         Item(Icons.Default.Memory, R.string.settings_ai, aiSummary(s)) { open(Route.Ai) }
+        Item(Icons.Default.RecordVoiceOver, R.string.settings_speech, speechSummary(s, voiceCount)) { open(Route.Speech) }
         Item(Icons.Default.Translate, R.string.settings_translators, null) { open(Route.Translators) }
         Item(Icons.Default.Sync, R.string.settings_sync, if (s.syncEnabled) "${s.syncOwner}/${s.syncRepo}" else stringResource(R.string.off)) { open(Route.Sync) }
         ListItem(
@@ -78,6 +81,15 @@ fun MeScreen(modifier: Modifier, open: (Route) -> Unit) {
         Item(Icons.Default.Info, R.string.settings_about, null) { open(Route.About) }
     }
 }
+
+@Composable
+private fun speechSummary(s: dev.aidict.app.data.AppSettings, voices: Int) = stringResource(
+    when (s.ttsEngine) {
+        "system" -> R.string.tts_order_system
+        "api" -> R.string.tts_order_api
+        else -> R.string.tts_auto_short
+    },
+) + " · " + stringResource(R.string.tts_voices_installed, voices)
 
 @Composable
 private fun aiSummary(s: dev.aidict.app.data.AppSettings) = when {
