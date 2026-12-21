@@ -1,0 +1,542 @@
+{
+ "headword": "aller",
+ "lang": "fr",
+ "glossLang": "en",
+ "pos": "verb",
+ "tags": [
+  "aux:être"
+ ],
+ "forms": [
+  {
+   "form": "aller",
+   "tags": [
+    "infinitive"
+   ]
+  },
+  {
+   "form": "être + past participle",
+   "tags": [
+    "infinitive",
+    "multiword-construction"
+   ]
+  },
+  {
+   "form": "allant",
+   "tags": [
+    "gerund",
+    "participle",
+    "present"
+   ]
+  },
+  {
+   "form": "étant + past participle",
+   "tags": [
+    "gerund",
+    "multiword-construction",
+    "participle",
+    "present"
+   ]
+  },
+  {
+   "form": "allé",
+   "tags": [
+    "participle",
+    "past"
+   ]
+  },
+  {
+   "form": "vais",
+   "tags": [
+    "first-person",
+    "indicative",
+    "present",
+    "singular"
+   ]
+  },
+  {
+   "form": "vas",
+   "tags": [
+    "indicative",
+    "present",
+    "second-person",
+    "singular"
+   ]
+  },
+  {
+   "form": "va",
+   "tags": [
+    "indicative",
+    "present",
+    "singular",
+    "third-person"
+   ]
+  },
+  {
+   "form": "allons",
+   "tags": [
+    "first-person",
+    "indicative",
+    "plural",
+    "present"
+   ]
+  },
+  {
+   "form": "allez",
+   "tags": [
+    "indicative",
+    "plural",
+    "present",
+    "second-person"
+   ]
+  },
+  {
+   "form": "vont",
+   "tags": [
+    "indicative",
+    "plural",
+    "present",
+    "third-person"
+   ]
+  },
+  {
+   "form": "allais",
+   "tags": [
+    "first-person",
+    "imperfect",
+    "indicative",
+    "singular"
+   ]
+  },
+  {
+   "form": "allais",
+   "tags": [
+    "imperfect",
+    "indicative",
+    "second-person",
+    "singular"
+   ]
+  },
+  {
+   "form": "allait",
+   "tags": [
+    "imperfect",
+    "indicative",
+    "singular",
+    "third-person"
+   ]
+  },
+  {
+   "form": "allions",
+   "tags": [
+    "first-person",
+    "imperfect",
+    "indicative",
+    "plural"
+   ]
+  },
+  {
+   "form": "alliez",
+   "tags": [
+    "imperfect",
+    "indicative",
+    "plural",
+    "second-person"
+   ]
+  },
+  {
+   "form": "allaient",
+   "tags": [
+    "imperfect",
+    "indicative",
+    "plural",
+    "third-person"
+   ]
+  },
+  {
+   "form": "allai",
+   "tags": [
+    "first-person",
+    "historic",
+    "indicative",
+    "past",
+    "singular"
+   ]
+  },
+  {
+   "form": "allas",
+   "tags": [
+    "historic",
+    "indicative",
+    "past",
+    "second-person",
+    "singular"
+   ]
+  },
+  {
+   "form": "alla",
+   "tags": [
+    "historic",
+    "indicative",
+    "past",
+    "singular",
+    "third-person"
+   ]
+  },
+  {
+   "form": "allâmes",
+   "tags": [
+    "first-person",
+    "historic",
+    "indicative",
+    "past",
+    "plural"
+   ]
+  },
+  {
+   "form": "allâtes",
+   "tags": [
+    "historic",
+    "indicative",
+    "past",
+    "plural",
+    "second-person"
+   ]
+  },
+  {
+   "form": "allèrent",
+   "tags": [
+    "historic",
+    "indicative",
+    "past",
+    "plural",
+    "third-person"
+   ]
+  },
+  {
+   "form": "irai",
+   "tags": [
+    "first-person",
+    "future",
+    "indicative",
+    "singular"
+   ]
+  },
+  {
+   "form": "iras",
+   "tags": [
+    "future",
+    "indicative",
+    "second-person",
+    "singular"
+   ]
+  },
+  {
+   "form": "ira",
+   "tags": [
+    "future",
+    "indicative",
+    "singular",
+    "third-person"
+   ]
+  },
+  {
+   "form": "irons",
+   "tags": [
+    "first-person",
+    "future",
+    "indicative",
+    "plural"
+   ]
+  },
+  {
+   "form": "irez",
+   "tags": [
+    "future",
+    "indicative",
+    "plural",
+    "second-person"
+   ]
+  },
+  {
+   "form": "iront",
+   "tags": [
+    "future",
+    "indicative",
+    "plural",
+    "third-person"
+   ]
+  },
+  {
+   "form": "irais",
+   "tags": [
+    "conditional",
+    "first-person",
+    "singular"
+   ]
+  },
+  {
+   "form": "irais",
+   "tags": [
+    "conditional",
+    "second-person",
+    "singular"
+   ]
+  },
+  {
+   "form": "irait",
+   "tags": [
+    "conditional",
+    "singular",
+    "third-person"
+   ]
+  },
+  {
+   "form": "irions",
+   "tags": [
+    "conditional",
+    "first-person",
+    "plural"
+   ]
+  },
+  {
+   "form": "iriez",
+   "tags": [
+    "conditional",
+    "plural",
+    "second-person"
+   ]
+  },
+  {
+   "form": "iraient",
+   "tags": [
+    "conditional",
+    "plural",
+    "third-person"
+   ]
+  },
+  {
+   "form": "present indicative of être + past participle",
+   "tags": [
+    "indicative",
+    "multiword-construction",
+    "perfect",
+    "present"
+   ]
+  },
+  {
+   "form": "imperfect indicative of être + past participle",
+   "tags": [
+    "indicative",
+    "multiword-construction",
+    "pluperfect"
+   ]
+  },
+  {
+   "form": "past historic of être + past participle",
+   "tags": [
+    "anterior",
+    "indicative",
+    "multiword-construction",
+    "past"
+   ]
+  },
+  {
+   "form": "future of être + past participle",
+   "tags": [
+    "future",
+    "indicative",
+    "multiword-construction",
+    "perfect"
+   ]
+  },
+  {
+   "form": "conditional of être + past participle",
+   "tags": [
+    "conditional",
+    "multiword-construction",
+    "perfect"
+   ]
+  },
+  {
+   "form": "aille",
+   "tags": [
+    "first-person",
+    "present",
+    "singular",
+    "subjunctive"
+   ]
+  },
+  {
+   "form": "ailles",
+   "tags": [
+    "present",
+    "second-person",
+    "singular",
+    "subjunctive"
+   ]
+  },
+  {
+   "form": "aille",
+   "tags": [
+    "present",
+    "singular",
+    "subjunctive",
+    "third-person"
+   ]
+  },
+  {
+   "form": "allions",
+   "tags": [
+    "first-person",
+    "plural",
+    "present",
+    "subjunctive"
+   ]
+  },
+  {
+   "form": "alliez",
+   "tags": [
+    "plural",
+    "present",
+    "second-person",
+    "subjunctive"
+   ]
+  },
+  {
+   "form": "aillent",
+   "tags": [
+    "plural",
+    "present",
+    "subjunctive",
+    "third-person"
+   ]
+  },
+  {
+   "form": "allasse",
+   "tags": [
+    "first-person",
+    "imperfect",
+    "singular",
+    "subjunctive"
+   ]
+  },
+  {
+   "form": "allasses",
+   "tags": [
+    "imperfect",
+    "second-person",
+    "singular",
+    "subjunctive"
+   ]
+  },
+  {
+   "form": "allât",
+   "tags": [
+    "imperfect",
+    "singular",
+    "subjunctive",
+    "third-person"
+   ]
+  },
+  {
+   "form": "allassions",
+   "tags": [
+    "first-person",
+    "imperfect",
+    "plural",
+    "subjunctive"
+   ]
+  },
+  {
+   "form": "allassiez",
+   "tags": [
+    "imperfect",
+    "plural",
+    "second-person",
+    "subjunctive"
+   ]
+  },
+  {
+   "form": "allassent",
+   "tags": [
+    "imperfect",
+    "plural",
+    "subjunctive",
+    "third-person"
+   ]
+  },
+  {
+   "form": "present subjunctive of être + past participle",
+   "tags": [
+    "multiword-construction",
+    "past",
+    "subjunctive"
+   ]
+  },
+  {
+   "form": "imperfect subjunctive of être + past participle",
+   "tags": [
+    "multiword-construction",
+    "pluperfect",
+    "subjunctive"
+   ]
+  },
+  {
+   "form": "va",
+   "tags": [
+    "imperative",
+    "second-person",
+    "singular"
+   ]
+  },
+  {
+   "form": "allons",
+   "tags": [
+    "first-person",
+    "imperative",
+    "plural"
+   ]
+  },
+  {
+   "form": "allez",
+   "tags": [
+    "imperative",
+    "plural",
+    "second-person"
+   ]
+  },
+  {
+   "form": "simple imperative of être + past participle",
+   "tags": [
+    "imperative",
+    "multiword-construction",
+    "second-person",
+    "singular"
+   ]
+  },
+  {
+   "form": "simple imperative of être + past participle",
+   "tags": [
+    "first-person",
+    "imperative",
+    "multiword-construction",
+    "plural"
+   ]
+  },
+  {
+   "form": "simple imperative of être + past participle",
+   "tags": [
+    "imperative",
+    "multiword-construction",
+    "plural",
+    "second-person"
+   ]
+  },
+  {
+   "form": "vader",
+   "tags": [
+    "alternative"
+   ]
+  }
+ ]
+}

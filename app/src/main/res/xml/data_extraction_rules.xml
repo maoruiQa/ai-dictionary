@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Android 12+ 的云备份与设备迁移规则 -->
+<data-extraction-rules>
+    <cloud-backup>
+        <exclude domain="sharedpref" path="secrets.xml" />
+        <exclude domain="sharedpref" path="aidict_keyset_prefs.xml" />
+        <exclude domain="file" path="packs/" />
+        <exclude domain="file" path="models/" />
+    </cloud-backup>
+    <device-transfer>
+        <exclude domain="sharedpref" path="secrets.xml" />
+        <exclude domain="sharedpref" path="aidict_keyset_prefs.xml" />
+        <exclude domain="file" path="models/" />
+    </device-transfer>
+</data-extraction-rules>

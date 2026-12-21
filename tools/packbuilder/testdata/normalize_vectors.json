@@ -1,0 +1,15 @@
+[
+  {"in": "Haus", "norm": "haus", "fold": "haus"},
+  {"in": "Straße", "norm": "straße", "fold": "strasse"},
+  {"in": "  Häuser  ", "norm": "häuser", "fold": "hauser"},
+  {"in": "Œuvre", "norm": "œuvre", "fold": "oeuvre"},
+  {"in": "café", "norm": "café", "fold": "cafe"},
+  {"in": "ＡＢＣ", "norm": "abc", "fold": "abc"},
+  {"in": "房子", "norm": "房子", "fold": "房子"},
+  {"in": "ありがとう", "norm": "ありがとう", "fold": "ありがとう"},
+  {"in": "Ёлка", "norm": "ёлка", "fold": "елка"},
+  {"in": "rock  'n'  roll", "norm": "rock 'n' roll", "fold": "rock 'n' roll"},
+  {"in": "l’homme", "norm": "l’homme", "fold": "l'homme"},
+  {"in": "Łódź", "norm": "łódź", "fold": "lodz"},
+  {"in": "한국어", "norm": "한국어", "fold": "한국어"}
+]

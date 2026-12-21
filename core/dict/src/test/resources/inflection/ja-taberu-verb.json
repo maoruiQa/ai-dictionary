@@ -1,0 +1,878 @@
+{
+ "headword": "食べる",
+ "lang": "ja",
+ "glossLang": "en",
+ "pos": "verb",
+ "forms": [
+  {
+   "form": "食べる",
+   "tags": [
+    "canonical"
+   ]
+  },
+  {
+   "form": "食べ",
+   "tags": [
+    "stem"
+   ]
+  },
+  {
+   "form": "食べた",
+   "tags": [
+    "past"
+   ]
+  },
+  {
+   "form": "食べ",
+   "tags": [
+    "imperfective"
+   ]
+  },
+  {
+   "form": "たべ",
+   "tags": [
+    "imperfective"
+   ]
+  },
+  {
+   "form": "食べ",
+   "tags": [
+    "continuative"
+   ]
+  },
+  {
+   "form": "たべ",
+   "tags": [
+    "continuative"
+   ]
+  },
+  {
+   "form": "食べる",
+   "tags": [
+    "terminative"
+   ]
+  },
+  {
+   "form": "たべる",
+   "tags": [
+    "terminative"
+   ]
+  },
+  {
+   "form": "食べる",
+   "tags": [
+    "attributive"
+   ]
+  },
+  {
+   "form": "たべる",
+   "tags": [
+    "attributive"
+   ]
+  },
+  {
+   "form": "食べれ",
+   "tags": [
+    "hypothetical"
+   ]
+  },
+  {
+   "form": "たべれ",
+   "tags": [
+    "hypothetical"
+   ]
+  },
+  {
+   "form": "食べよ",
+   "tags": [
+    "imperative",
+    "literary"
+   ]
+  },
+  {
+   "form": "食べろ",
+   "tags": [
+    "colloquial",
+    "imperative"
+   ]
+  },
+  {
+   "form": "たべよ",
+   "tags": [
+    "imperative",
+    "literary"
+   ]
+  },
+  {
+   "form": "たべろ",
+   "tags": [
+    "colloquial",
+    "imperative"
+   ]
+  },
+  {
+   "form": "食べられる",
+   "tags": [
+    "passive"
+   ]
+  },
+  {
+   "form": "たべられる",
+   "tags": [
+    "passive"
+   ]
+  },
+  {
+   "form": "食べさせる",
+   "tags": [
+    "causative"
+   ]
+  },
+  {
+   "form": "食べさす",
+   "tags": [
+    "causative"
+   ]
+  },
+  {
+   "form": "たべさせる",
+   "tags": [
+    "causative"
+   ]
+  },
+  {
+   "form": "たべさす",
+   "tags": [
+    "causative"
+   ]
+  },
+  {
+   "form": "食べられる",
+   "tags": [
+    "potential"
+   ]
+  },
+  {
+   "form": "食べれる",
+   "tags": [
+    "colloquial",
+    "potential"
+   ]
+  },
+  {
+   "form": "たべられる",
+   "tags": [
+    "potential"
+   ]
+  },
+  {
+   "form": "たべれる",
+   "tags": [
+    "colloquial",
+    "potential"
+   ]
+  },
+  {
+   "form": "食べよう",
+   "tags": [
+    "volitional"
+   ]
+  },
+  {
+   "form": "たべよう",
+   "tags": [
+    "volitional"
+   ]
+  },
+  {
+   "form": "食べない",
+   "tags": [
+    "negative"
+   ]
+  },
+  {
+   "form": "食べぬ",
+   "tags": [
+    "negative"
+   ]
+  },
+  {
+   "form": "食べん",
+   "tags": [
+    "negative"
+   ]
+  },
+  {
+   "form": "たべない",
+   "tags": [
+    "negative"
+   ]
+  },
+  {
+   "form": "たべぬ",
+   "tags": [
+    "negative"
+   ]
+  },
+  {
+   "form": "たべん",
+   "tags": [
+    "negative"
+   ]
+  },
+  {
+   "form": "食べず",
+   "tags": [
+    "continuative",
+    "negative"
+   ]
+  },
+  {
+   "form": "たべず",
+   "tags": [
+    "continuative",
+    "negative"
+   ]
+  },
+  {
+   "form": "食べます",
+   "tags": [
+    "formal"
+   ]
+  },
+  {
+   "form": "たべます",
+   "tags": [
+    "formal"
+   ]
+  },
+  {
+   "form": "食べた",
+   "tags": [
+    "perfective"
+   ]
+  },
+  {
+   "form": "たべた",
+   "tags": [
+    "perfective"
+   ]
+  },
+  {
+   "form": "食べて",
+   "tags": [
+    "conjunctive"
+   ]
+  },
+  {
+   "form": "たべて",
+   "tags": [
+    "conjunctive"
+   ]
+  },
+  {
+   "form": "食べれば",
+   "tags": [
+    "conditional",
+    "hypothetical"
+   ]
+  },
+  {
+   "form": "たべれば",
+   "tags": [
+    "conditional",
+    "hypothetical"
+   ]
+  },
+  {
+   "form": "食べないで",
+   "tags": [
+    "conjunctive",
+    "negative"
+   ]
+  },
+  {
+   "form": "食べなくて",
+   "tags": [
+    "conjunctive",
+    "negative"
+   ]
+  },
+  {
+   "form": "食べる",
+   "tags": []
+  },
+  {
+   "form": "食べます",
+   "tags": [
+    "polite"
+   ]
+  },
+  {
+   "form": "食べません",
+   "tags": [
+    "negative",
+    "polite"
+   ]
+  },
+  {
+   "form": "食べた",
+   "tags": []
+  },
+  {
+   "form": "食べなかった",
+   "tags": [
+    "negative"
+   ]
+  },
+  {
+   "form": "食べました",
+   "tags": [
+    "polite"
+   ]
+  },
+  {
+   "form": "食べませんでした",
+   "tags": [
+    "negative",
+    "polite"
+   ]
+  },
+  {
+   "form": "食べられ",
+   "tags": [
+    "passive",
+    "stem"
+   ]
+  },
+  {
+   "form": "食べられない",
+   "tags": [
+    "negative",
+    "passive"
+   ]
+  },
+  {
+   "form": "食べられます",
+   "tags": [
+    "passive",
+    "polite"
+   ]
+  },
+  {
+   "form": "食べられません",
+   "tags": [
+    "negative",
+    "passive",
+    "polite"
+   ]
+  },
+  {
+   "form": "食べられた",
+   "tags": [
+    "passive",
+    "past"
+   ]
+  },
+  {
+   "form": "食べられなかった",
+   "tags": [
+    "negative",
+    "passive",
+    "past"
+   ]
+  },
+  {
+   "form": "食べさせ",
+   "tags": [
+    "causative",
+    "stem"
+   ]
+  },
+  {
+   "form": "食べさす",
+   "tags": [
+    "causative",
+    "short-form"
+   ]
+  },
+  {
+   "form": "食べさせない",
+   "tags": [
+    "causative",
+    "negative"
+   ]
+  },
+  {
+   "form": "食べさせます",
+   "tags": [
+    "causative",
+    "polite"
+   ]
+  },
+  {
+   "form": "食べさせません",
+   "tags": [
+    "causative",
+    "negative",
+    "polite"
+   ]
+  },
+  {
+   "form": "食べさせた",
+   "tags": [
+    "causative",
+    "past"
+   ]
+  },
+  {
+   "form": "食べさせなかった",
+   "tags": [
+    "causative",
+    "negative",
+    "past"
+   ]
+  },
+  {
+   "form": "食べられ",
+   "tags": [
+    "potential",
+    "stem"
+   ]
+  },
+  {
+   "form": "食べられない",
+   "tags": [
+    "negative",
+    "potential"
+   ]
+  },
+  {
+   "form": "食べられます",
+   "tags": [
+    "polite",
+    "potential"
+   ]
+  },
+  {
+   "form": "食べられません",
+   "tags": [
+    "negative",
+    "polite",
+    "potential"
+   ]
+  },
+  {
+   "form": "食べられた",
+   "tags": [
+    "past",
+    "potential"
+   ]
+  },
+  {
+   "form": "食べられなかった",
+   "tags": [
+    "negative",
+    "past",
+    "potential"
+   ]
+  },
+  {
+   "form": "食べれ",
+   "tags": [
+    "potential",
+    "stem"
+   ]
+  },
+  {
+   "form": "食べれる",
+   "tags": [
+    "potential"
+   ]
+  },
+  {
+   "form": "食べれない",
+   "tags": [
+    "negative",
+    "potential"
+   ]
+  },
+  {
+   "form": "食べれます",
+   "tags": [
+    "polite",
+    "potential"
+   ]
+  },
+  {
+   "form": "食べれません",
+   "tags": [
+    "negative",
+    "polite",
+    "potential"
+   ]
+  },
+  {
+   "form": "食べれた",
+   "tags": [
+    "past",
+    "potential"
+   ]
+  },
+  {
+   "form": "食べれなかった",
+   "tags": [
+    "negative",
+    "past",
+    "potential"
+   ]
+  },
+  {
+   "form": "食べよう",
+   "tags": [
+    "imperative"
+   ]
+  },
+  {
+   "form": "食べましょう",
+   "tags": [
+    "imperative",
+    "polite"
+   ]
+  },
+  {
+   "form": "食べさせられ",
+   "tags": [
+    "causative",
+    "passive",
+    "stem"
+   ]
+  },
+  {
+   "form": "食べさせられる",
+   "tags": [
+    "causative",
+    "passive"
+   ]
+  },
+  {
+   "form": "食べさせられない",
+   "tags": [
+    "causative",
+    "negative",
+    "passive"
+   ]
+  },
+  {
+   "form": "食べさせられます",
+   "tags": [
+    "causative",
+    "passive",
+    "polite"
+   ]
+  },
+  {
+   "form": "食べさせられません",
+   "tags": [
+    "causative",
+    "negative",
+    "passive",
+    "polite"
+   ]
+  },
+  {
+   "form": "食べさせられた",
+   "tags": [
+    "causative",
+    "passive",
+    "past"
+   ]
+  },
+  {
+   "form": "食べさせられなかった",
+   "tags": [
+    "causative",
+    "negative",
+    "passive",
+    "past"
+   ]
+  },
+  {
+   "form": "食べたい",
+   "tags": [
+    "desiderative"
+   ]
+  },
+  {
+   "form": "食べたくない",
+   "tags": [
+    "desiderative",
+    "negative"
+   ]
+  },
+  {
+   "form": "食べている",
+   "tags": [
+    "desiderative"
+   ]
+  },
+  {
+   "form": "食べてる",
+   "tags": [
+    "contraction",
+    "desiderative"
+   ]
+  },
+  {
+   "form": "食べていない",
+   "tags": [
+    "desiderative",
+    "negative"
+   ]
+  },
+  {
+   "form": "食べてない",
+   "tags": [
+    "contraction",
+    "desiderative",
+    "negative"
+   ]
+  },
+  {
+   "form": "食べています",
+   "tags": [
+    "desiderative",
+    "polite"
+   ]
+  },
+  {
+   "form": "食べていません",
+   "tags": [
+    "desiderative",
+    "negative",
+    "polite"
+   ]
+  },
+  {
+   "form": "食べていた",
+   "tags": [
+    "desiderative",
+    "past"
+   ]
+  },
+  {
+   "form": "食べていなかった",
+   "tags": [
+    "desiderative",
+    "negative",
+    "past"
+   ]
+  },
+  {
+   "form": "食べ",
+   "tags": [
+    "irrealis",
+    "stem"
+   ]
+  },
+  {
+   "form": "たべ",
+   "tags": [
+    "irrealis",
+    "stem"
+   ]
+  },
+  {
+   "form": "食べ",
+   "tags": [
+    "continuative",
+    "stem"
+   ]
+  },
+  {
+   "form": "たべ",
+   "tags": [
+    "continuative",
+    "stem"
+   ]
+  },
+  {
+   "form": "食ぶ",
+   "tags": [
+    "stem",
+    "terminative"
+   ]
+  },
+  {
+   "form": "たぶ",
+   "tags": [
+    "stem",
+    "terminative"
+   ]
+  },
+  {
+   "form": "食ぶる",
+   "tags": [
+    "attributive",
+    "stem"
+   ]
+  },
+  {
+   "form": "たぶる",
+   "tags": [
+    "attributive",
+    "stem"
+   ]
+  },
+  {
+   "form": "食ぶれ",
+   "tags": [
+    "realis",
+    "stem"
+   ]
+  },
+  {
+   "form": "たぶれ",
+   "tags": [
+    "realis",
+    "stem"
+   ]
+  },
+  {
+   "form": "食べよ",
+   "tags": [
+    "imperative",
+    "stem"
+   ]
+  },
+  {
+   "form": "たべよ",
+   "tags": [
+    "imperative",
+    "stem"
+   ]
+  },
+  {
+   "form": "食べず",
+   "tags": [
+    "negative"
+   ]
+  },
+  {
+   "form": "たべず",
+   "tags": [
+    "negative"
+   ]
+  },
+  {
+   "form": "食ぶれど",
+   "tags": [
+    "contrastive"
+   ]
+  },
+  {
+   "form": "たぶれど",
+   "tags": [
+    "contrastive"
+   ]
+  },
+  {
+   "form": "食ぶれば",
+   "tags": [
+    "causative"
+   ]
+  },
+  {
+   "form": "たぶれば",
+   "tags": [
+    "causative"
+   ]
+  },
+  {
+   "form": "食べば",
+   "tags": [
+    "conditional"
+   ]
+  },
+  {
+   "form": "たべば",
+   "tags": [
+    "conditional"
+   ]
+  },
+  {
+   "form": "食べき",
+   "tags": [
+    "past"
+   ]
+  },
+  {
+   "form": "たべき",
+   "tags": [
+    "past"
+   ]
+  },
+  {
+   "form": "食べけり",
+   "tags": [
+    "past"
+   ]
+  },
+  {
+   "form": "たべけり",
+   "tags": [
+    "past"
+   ]
+  },
+  {
+   "form": "食べつ",
+   "tags": [
+    "perfect"
+   ]
+  },
+  {
+   "form": "たべつ",
+   "tags": [
+    "perfect"
+   ]
+  },
+  {
+   "form": "食べぬ",
+   "tags": [
+    "perfect"
+   ]
+  },
+  {
+   "form": "たべぬ",
+   "tags": [
+    "perfect"
+   ]
+  },
+  {
+   "form": "食べたり",
+   "tags": [
+    "continuative",
+    "perfect"
+   ]
+  },
+  {
+   "form": "たべたり",
+   "tags": [
+    "continuative",
+    "perfect"
+   ]
+  },
+  {
+   "form": "食べむ",
+   "tags": [
+    "volitional"
+   ]
+  },
+  {
+   "form": "たべむ",
+   "tags": [
+    "volitional"
+   ]
+  }
+ ]
+}

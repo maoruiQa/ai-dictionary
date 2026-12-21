@@ -1,0 +1,279 @@
+{
+ "headword": "高い",
+ "lang": "ja",
+ "glossLang": "en",
+ "pos": "adj",
+ "forms": [
+  {
+   "form": "高い",
+   "tags": [
+    "canonical"
+   ]
+  },
+  {
+   "form": "高く",
+   "tags": [
+    "adverbial"
+   ]
+  },
+  {
+   "form": "高かろ",
+   "tags": [
+    "imperfective",
+    "stem"
+   ]
+  },
+  {
+   "form": "たかかろ",
+   "tags": [
+    "imperfective",
+    "stem"
+   ]
+  },
+  {
+   "form": "高く",
+   "tags": [
+    "continuative",
+    "stem"
+   ]
+  },
+  {
+   "form": "たかく",
+   "tags": [
+    "continuative",
+    "stem"
+   ]
+  },
+  {
+   "form": "高い",
+   "tags": [
+    "stem",
+    "terminative"
+   ]
+  },
+  {
+   "form": "たかい",
+   "tags": [
+    "stem",
+    "terminative"
+   ]
+  },
+  {
+   "form": "高い",
+   "tags": [
+    "attributive",
+    "stem"
+   ]
+  },
+  {
+   "form": "たかい",
+   "tags": [
+    "attributive",
+    "stem"
+   ]
+  },
+  {
+   "form": "高けれ",
+   "tags": [
+    "hypothetical",
+    "stem"
+   ]
+  },
+  {
+   "form": "たかけれ",
+   "tags": [
+    "hypothetical",
+    "stem"
+   ]
+  },
+  {
+   "form": "高かれ",
+   "tags": [
+    "imperative",
+    "stem"
+   ]
+  },
+  {
+   "form": "たかかれ",
+   "tags": [
+    "imperative",
+    "stem"
+   ]
+  },
+  {
+   "form": "高くない",
+   "tags": [
+    "informal",
+    "negative"
+   ]
+  },
+  {
+   "form": "たかくない",
+   "tags": [
+    "informal",
+    "negative"
+   ]
+  },
+  {
+   "form": "高かった",
+   "tags": [
+    "informal",
+    "past"
+   ]
+  },
+  {
+   "form": "たかかった",
+   "tags": [
+    "informal",
+    "past"
+   ]
+  },
+  {
+   "form": "高くなかった",
+   "tags": [
+    "informal",
+    "negative",
+    "past"
+   ]
+  },
+  {
+   "form": "たかくなかった",
+   "tags": [
+    "informal",
+    "negative",
+    "past"
+   ]
+  },
+  {
+   "form": "高いです",
+   "tags": [
+    "formal"
+   ]
+  },
+  {
+   "form": "たかいです",
+   "tags": [
+    "formal"
+   ]
+  },
+  {
+   "form": "高くないです",
+   "tags": [
+    "formal",
+    "negative"
+   ]
+  },
+  {
+   "form": "たかくないです",
+   "tags": [
+    "formal",
+    "negative"
+   ]
+  },
+  {
+   "form": "高かったです",
+   "tags": [
+    "formal",
+    "past"
+   ]
+  },
+  {
+   "form": "たかかったです",
+   "tags": [
+    "formal",
+    "past"
+   ]
+  },
+  {
+   "form": "高くなかったです",
+   "tags": [
+    "formal",
+    "negative",
+    "past"
+   ]
+  },
+  {
+   "form": "たかくなかったです",
+   "tags": [
+    "formal",
+    "negative",
+    "past"
+   ]
+  },
+  {
+   "form": "高くて",
+   "tags": [
+    "conjunctive"
+   ]
+  },
+  {
+   "form": "たかくて",
+   "tags": [
+    "conjunctive"
+   ]
+  },
+  {
+   "form": "高ければ",
+   "tags": [
+    "conditional"
+   ]
+  },
+  {
+   "form": "たかければ",
+   "tags": [
+    "conditional"
+   ]
+  },
+  {
+   "form": "高かったら",
+   "tags": [
+    "conditional",
+    "past"
+   ]
+  },
+  {
+   "form": "たかかったら",
+   "tags": [
+    "conditional",
+    "past"
+   ]
+  },
+  {
+   "form": "高かろう",
+   "tags": [
+    "volitional"
+   ]
+  },
+  {
+   "form": "たかかろう",
+   "tags": [
+    "volitional"
+   ]
+  },
+  {
+   "form": "たかく",
+   "tags": [
+    "adverbial"
+   ]
+  },
+  {
+   "form": "高さ",
+   "tags": [
+    "noun-from-adj"
+   ]
+  },
+  {
+   "form": "たかさ",
+   "tags": [
+    "noun-from-adj"
+   ]
+  },
+  {
+   "form": "高価い",
+   "tags": [
+    "alternative",
+    "kanji"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "headword": "go",
+ "lang": "en",
+ "glossLang": "en",
+ "pos": "noun",
+ "forms": [
+  {
+   "form": "goes",
+   "tags": [
+    "plural"
+   ]
+  },
+  {
+   "form": "gan",
+   "tags": [
+    "alternative",
+    "Northumbria"
+   ]
+  }
+ ]
+}

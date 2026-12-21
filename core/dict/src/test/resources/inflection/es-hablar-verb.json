@@ -1,0 +1,1523 @@
+{
+ "headword": "hablar",
+ "lang": "es",
+ "glossLang": "en",
+ "pos": "verb",
+ "forms": [
+  {
+   "form": "hablo",
+   "tags": [
+    "first-person",
+    "present",
+    "singular"
+   ]
+  },
+  {
+   "form": "hablé",
+   "tags": [
+    "first-person",
+    "preterite",
+    "singular"
+   ]
+  },
+  {
+   "form": "hablado",
+   "tags": [
+    "participle",
+    "past"
+   ]
+  },
+  {
+   "form": "hablar",
+   "tags": [
+    "infinitive"
+   ]
+  },
+  {
+   "form": "hablando",
+   "tags": [
+    "gerund"
+   ]
+  },
+  {
+   "form": "hablado",
+   "tags": [
+    "masculine",
+    "participle",
+    "past",
+    "singular"
+   ]
+  },
+  {
+   "form": "hablada",
+   "tags": [
+    "feminine",
+    "participle",
+    "past",
+    "singular"
+   ]
+  },
+  {
+   "form": "hablados",
+   "tags": [
+    "masculine",
+    "participle",
+    "past",
+    "plural"
+   ]
+  },
+  {
+   "form": "habladas",
+   "tags": [
+    "feminine",
+    "participle",
+    "past",
+    "plural"
+   ]
+  },
+  {
+   "form": "hablo",
+   "tags": [
+    "first-person",
+    "indicative",
+    "present",
+    "singular"
+   ]
+  },
+  {
+   "form": "hablas",
+   "tags": [
+    "indicative",
+    "informal",
+    "present",
+    "second-person",
+    "singular"
+   ]
+  },
+  {
+   "form": "hablás",
+   "tags": [
+    "indicative",
+    "informal",
+    "present",
+    "second-person",
+    "singular",
+    "vos-form"
+   ]
+  },
+  {
+   "form": "habla",
+   "tags": [
+    "indicative",
+    "present",
+    "singular",
+    "third-person"
+   ]
+  },
+  {
+   "form": "hablamos",
+   "tags": [
+    "first-person",
+    "indicative",
+    "plural",
+    "present"
+   ]
+  },
+  {
+   "form": "habláis",
+   "tags": [
+    "indicative",
+    "plural",
+    "present",
+    "second-person"
+   ]
+  },
+  {
+   "form": "hablan",
+   "tags": [
+    "indicative",
+    "plural",
+    "present",
+    "third-person"
+   ]
+  },
+  {
+   "form": "hablaba",
+   "tags": [
+    "first-person",
+    "imperfect",
+    "indicative",
+    "singular"
+   ]
+  },
+  {
+   "form": "hablabas",
+   "tags": [
+    "imperfect",
+    "indicative",
+    "second-person",
+    "singular"
+   ]
+  },
+  {
+   "form": "hablaba",
+   "tags": [
+    "imperfect",
+    "indicative",
+    "singular",
+    "third-person"
+   ]
+  },
+  {
+   "form": "hablábamos",
+   "tags": [
+    "first-person",
+    "imperfect",
+    "indicative",
+    "plural"
+   ]
+  },
+  {
+   "form": "hablabais",
+   "tags": [
+    "imperfect",
+    "indicative",
+    "plural",
+    "second-person"
+   ]
+  },
+  {
+   "form": "hablaban",
+   "tags": [
+    "imperfect",
+    "indicative",
+    "plural",
+    "third-person"
+   ]
+  },
+  {
+   "form": "hablé",
+   "tags": [
+    "first-person",
+    "indicative",
+    "preterite",
+    "singular"
+   ]
+  },
+  {
+   "form": "hablaste",
+   "tags": [
+    "indicative",
+    "preterite",
+    "second-person",
+    "singular"
+   ]
+  },
+  {
+   "form": "habló",
+   "tags": [
+    "indicative",
+    "preterite",
+    "singular",
+    "third-person"
+   ]
+  },
+  {
+   "form": "hablamos",
+   "tags": [
+    "first-person",
+    "indicative",
+    "plural",
+    "preterite"
+   ]
+  },
+  {
+   "form": "hablasteis",
+   "tags": [
+    "indicative",
+    "plural",
+    "preterite",
+    "second-person"
+   ]
+  },
+  {
+   "form": "hablaron",
+   "tags": [
+    "indicative",
+    "plural",
+    "preterite",
+    "third-person"
+   ]
+  },
+  {
+   "form": "hablaré",
+   "tags": [
+    "first-person",
+    "future",
+    "indicative",
+    "singular"
+   ]
+  },
+  {
+   "form": "hablarás",
+   "tags": [
+    "future",
+    "indicative",
+    "second-person",
+    "singular"
+   ]
+  },
+  {
+   "form": "hablará",
+   "tags": [
+    "future",
+    "indicative",
+    "singular",
+    "third-person"
+   ]
+  },
+  {
+   "form": "hablaremos",
+   "tags": [
+    "first-person",
+    "future",
+    "indicative",
+    "plural"
+   ]
+  },
+  {
+   "form": "hablaréis",
+   "tags": [
+    "future",
+    "indicative",
+    "plural",
+    "second-person"
+   ]
+  },
+  {
+   "form": "hablarán",
+   "tags": [
+    "future",
+    "indicative",
+    "plural",
+    "third-person"
+   ]
+  },
+  {
+   "form": "hablaría",
+   "tags": [
+    "conditional",
+    "first-person",
+    "indicative",
+    "singular"
+   ]
+  },
+  {
+   "form": "hablarías",
+   "tags": [
+    "conditional",
+    "indicative",
+    "second-person",
+    "singular"
+   ]
+  },
+  {
+   "form": "hablaría",
+   "tags": [
+    "conditional",
+    "indicative",
+    "singular",
+    "third-person"
+   ]
+  },
+  {
+   "form": "hablaríamos",
+   "tags": [
+    "conditional",
+    "first-person",
+    "indicative",
+    "plural"
+   ]
+  },
+  {
+   "form": "hablaríais",
+   "tags": [
+    "conditional",
+    "indicative",
+    "plural",
+    "second-person"
+   ]
+  },
+  {
+   "form": "hablarían",
+   "tags": [
+    "conditional",
+    "indicative",
+    "plural",
+    "third-person"
+   ]
+  },
+  {
+   "form": "hable",
+   "tags": [
+    "first-person",
+    "present",
+    "singular",
+    "subjunctive"
+   ]
+  },
+  {
+   "form": "hables",
+   "tags": [
+    "informal",
+    "present",
+    "second-person",
+    "singular",
+    "subjunctive"
+   ]
+  },
+  {
+   "form": "hablés",
+   "tags": [
+    "informal",
+    "present",
+    "second-person",
+    "singular",
+    "subjunctive",
+    "vos-form"
+   ]
+  },
+  {
+   "form": "hable",
+   "tags": [
+    "present",
+    "singular",
+    "subjunctive",
+    "third-person"
+   ]
+  },
+  {
+   "form": "hablemos",
+   "tags": [
+    "first-person",
+    "plural",
+    "present",
+    "subjunctive"
+   ]
+  },
+  {
+   "form": "habléis",
+   "tags": [
+    "plural",
+    "present",
+    "second-person",
+    "subjunctive"
+   ]
+  },
+  {
+   "form": "hablen",
+   "tags": [
+    "plural",
+    "present",
+    "subjunctive",
+    "third-person"
+   ]
+  },
+  {
+   "form": "hablara",
+   "tags": [
+    "first-person",
+    "imperfect",
+    "singular",
+    "subjunctive"
+   ]
+  },
+  {
+   "form": "hablaras",
+   "tags": [
+    "imperfect",
+    "second-person",
+    "singular",
+    "subjunctive"
+   ]
+  },
+  {
+   "form": "hablara",
+   "tags": [
+    "imperfect",
+    "singular",
+    "subjunctive",
+    "third-person"
+   ]
+  },
+  {
+   "form": "habláramos",
+   "tags": [
+    "first-person",
+    "imperfect",
+    "plural",
+    "subjunctive"
+   ]
+  },
+  {
+   "form": "hablarais",
+   "tags": [
+    "imperfect",
+    "plural",
+    "second-person",
+    "subjunctive"
+   ]
+  },
+  {
+   "form": "hablaran",
+   "tags": [
+    "imperfect",
+    "plural",
+    "subjunctive",
+    "third-person"
+   ]
+  },
+  {
+   "form": "hablase",
+   "tags": [
+    "first-person",
+    "imperfect",
+    "imperfect-se",
+    "singular",
+    "subjunctive"
+   ]
+  },
+  {
+   "form": "hablases",
+   "tags": [
+    "imperfect",
+    "imperfect-se",
+    "second-person",
+    "singular",
+    "subjunctive"
+   ]
+  },
+  {
+   "form": "hablase",
+   "tags": [
+    "imperfect",
+    "imperfect-se",
+    "singular",
+    "subjunctive",
+    "third-person"
+   ]
+  },
+  {
+   "form": "hablásemos",
+   "tags": [
+    "first-person",
+    "imperfect",
+    "imperfect-se",
+    "plural",
+    "subjunctive"
+   ]
+  },
+  {
+   "form": "hablaseis",
+   "tags": [
+    "imperfect",
+    "imperfect-se",
+    "plural",
+    "second-person",
+    "subjunctive"
+   ]
+  },
+  {
+   "form": "hablasen",
+   "tags": [
+    "imperfect",
+    "imperfect-se",
+    "plural",
+    "subjunctive",
+    "third-person"
+   ]
+  },
+  {
+   "form": "hablare",
+   "tags": [
+    "first-person",
+    "future",
+    "singular",
+    "subjunctive"
+   ]
+  },
+  {
+   "form": "hablares",
+   "tags": [
+    "future",
+    "second-person",
+    "singular",
+    "subjunctive"
+   ]
+  },
+  {
+   "form": "hablare",
+   "tags": [
+    "future",
+    "singular",
+    "subjunctive",
+    "third-person"
+   ]
+  },
+  {
+   "form": "habláremos",
+   "tags": [
+    "first-person",
+    "future",
+    "plural",
+    "subjunctive"
+   ]
+  },
+  {
+   "form": "hablareis",
+   "tags": [
+    "future",
+    "plural",
+    "second-person",
+    "subjunctive"
+   ]
+  },
+  {
+   "form": "hablaren",
+   "tags": [
+    "future",
+    "plural",
+    "subjunctive",
+    "third-person"
+   ]
+  },
+  {
+   "form": "habla",
+   "tags": [
+    "imperative",
+    "informal",
+    "second-person",
+    "singular"
+   ]
+  },
+  {
+   "form": "hablá",
+   "tags": [
+    "imperative",
+    "informal",
+    "second-person",
+    "singular",
+    "vos-form"
+   ]
+  },
+  {
+   "form": "hable",
+   "tags": [
+    "formal",
+    "imperative",
+    "second-person-semantically",
+    "singular",
+    "third-person"
+   ]
+  },
+  {
+   "form": "hable",
+   "tags": [
+    "imperative",
+    "singular",
+    "third-person"
+   ]
+  },
+  {
+   "form": "hablemos",
+   "tags": [
+    "first-person",
+    "imperative",
+    "plural"
+   ]
+  },
+  {
+   "form": "hablad",
+   "tags": [
+    "imperative",
+    "plural",
+    "second-person"
+   ]
+  },
+  {
+   "form": "hablen",
+   "tags": [
+    "formal",
+    "imperative",
+    "plural",
+    "second-person-semantically",
+    "third-person"
+   ]
+  },
+  {
+   "form": "hablen",
+   "tags": [
+    "imperative",
+    "plural",
+    "third-person"
+   ]
+  },
+  {
+   "form": "hables",
+   "tags": [
+    "imperative",
+    "negative",
+    "second-person",
+    "singular"
+   ]
+  },
+  {
+   "form": "hable",
+   "tags": [
+    "formal",
+    "imperative",
+    "negative",
+    "second-person-semantically",
+    "singular",
+    "third-person"
+   ]
+  },
+  {
+   "form": "hable",
+   "tags": [
+    "imperative",
+    "negative",
+    "singular",
+    "third-person"
+   ]
+  },
+  {
+   "form": "hablemos",
+   "tags": [
+    "first-person",
+    "imperative",
+    "negative",
+    "plural"
+   ]
+  },
+  {
+   "form": "habléis",
+   "tags": [
+    "imperative",
+    "negative",
+    "plural",
+    "second-person"
+   ]
+  },
+  {
+   "form": "hablen",
+   "tags": [
+    "formal",
+    "imperative",
+    "negative",
+    "plural",
+    "second-person-semantically",
+    "third-person"
+   ]
+  },
+  {
+   "form": "hablen",
+   "tags": [
+    "imperative",
+    "negative",
+    "plural",
+    "third-person"
+   ]
+  },
+  {
+   "form": "hablarse",
+   "tags": [
+    "infinitive"
+   ]
+  },
+  {
+   "form": "hablándose",
+   "tags": [
+    "gerund"
+   ]
+  },
+  {
+   "form": "hablarme",
+   "tags": [
+    "first-person",
+    "infinitive",
+    "singular"
+   ]
+  },
+  {
+   "form": "hablarte",
+   "tags": [
+    "infinitive",
+    "second-person",
+    "singular"
+   ]
+  },
+  {
+   "form": "hablarse",
+   "tags": [
+    "infinitive",
+    "singular",
+    "third-person"
+   ]
+  },
+  {
+   "form": "hablarnos",
+   "tags": [
+    "first-person",
+    "infinitive",
+    "plural"
+   ]
+  },
+  {
+   "form": "hablaros",
+   "tags": [
+    "infinitive",
+    "plural",
+    "second-person"
+   ]
+  },
+  {
+   "form": "hablarse",
+   "tags": [
+    "infinitive",
+    "plural",
+    "third-person"
+   ]
+  },
+  {
+   "form": "hablándome",
+   "tags": [
+    "first-person",
+    "gerund",
+    "singular"
+   ]
+  },
+  {
+   "form": "hablándote",
+   "tags": [
+    "gerund",
+    "second-person",
+    "singular"
+   ]
+  },
+  {
+   "form": "hablándose",
+   "tags": [
+    "gerund",
+    "singular",
+    "third-person"
+   ]
+  },
+  {
+   "form": "hablándonos",
+   "tags": [
+    "first-person",
+    "gerund",
+    "plural"
+   ]
+  },
+  {
+   "form": "hablándoos",
+   "tags": [
+    "gerund",
+    "plural",
+    "second-person"
+   ]
+  },
+  {
+   "form": "hablándose",
+   "tags": [
+    "gerund",
+    "plural",
+    "third-person"
+   ]
+  },
+  {
+   "form": "me hablo",
+   "tags": [
+    "first-person",
+    "indicative",
+    "present",
+    "singular"
+   ]
+  },
+  {
+   "form": "te hablas",
+   "tags": [
+    "indicative",
+    "informal",
+    "present",
+    "second-person",
+    "singular"
+   ]
+  },
+  {
+   "form": "te hablás",
+   "tags": [
+    "indicative",
+    "informal",
+    "present",
+    "second-person",
+    "singular",
+    "vos-form"
+   ]
+  },
+  {
+   "form": "se habla",
+   "tags": [
+    "indicative",
+    "present",
+    "singular",
+    "third-person"
+   ]
+  },
+  {
+   "form": "nos hablamos",
+   "tags": [
+    "first-person",
+    "indicative",
+    "plural",
+    "present"
+   ]
+  },
+  {
+   "form": "os habláis",
+   "tags": [
+    "indicative",
+    "plural",
+    "present",
+    "second-person"
+   ]
+  },
+  {
+   "form": "se hablan",
+   "tags": [
+    "indicative",
+    "plural",
+    "present",
+    "third-person"
+   ]
+  },
+  {
+   "form": "me hablaba",
+   "tags": [
+    "first-person",
+    "imperfect",
+    "indicative",
+    "singular"
+   ]
+  },
+  {
+   "form": "te hablabas",
+   "tags": [
+    "imperfect",
+    "indicative",
+    "second-person",
+    "singular"
+   ]
+  },
+  {
+   "form": "se hablaba",
+   "tags": [
+    "imperfect",
+    "indicative",
+    "singular",
+    "third-person"
+   ]
+  },
+  {
+   "form": "nos hablábamos",
+   "tags": [
+    "first-person",
+    "imperfect",
+    "indicative",
+    "plural"
+   ]
+  },
+  {
+   "form": "os hablabais",
+   "tags": [
+    "imperfect",
+    "indicative",
+    "plural",
+    "second-person"
+   ]
+  },
+  {
+   "form": "se hablaban",
+   "tags": [
+    "imperfect",
+    "indicative",
+    "plural",
+    "third-person"
+   ]
+  },
+  {
+   "form": "me hablé",
+   "tags": [
+    "first-person",
+    "indicative",
+    "preterite",
+    "singular"
+   ]
+  },
+  {
+   "form": "te hablaste",
+   "tags": [
+    "indicative",
+    "preterite",
+    "second-person",
+    "singular"
+   ]
+  },
+  {
+   "form": "se habló",
+   "tags": [
+    "indicative",
+    "preterite",
+    "singular",
+    "third-person"
+   ]
+  },
+  {
+   "form": "nos hablamos",
+   "tags": [
+    "first-person",
+    "indicative",
+    "plural",
+    "preterite"
+   ]
+  },
+  {
+   "form": "os hablasteis",
+   "tags": [
+    "indicative",
+    "plural",
+    "preterite",
+    "second-person"
+   ]
+  },
+  {
+   "form": "se hablaron",
+   "tags": [
+    "indicative",
+    "plural",
+    "preterite",
+    "third-person"
+   ]
+  },
+  {
+   "form": "me hablaré",
+   "tags": [
+    "first-person",
+    "future",
+    "indicative",
+    "singular"
+   ]
+  },
+  {
+   "form": "te hablarás",
+   "tags": [
+    "future",
+    "indicative",
+    "second-person",
+    "singular"
+   ]
+  },
+  {
+   "form": "se hablará",
+   "tags": [
+    "future",
+    "indicative",
+    "singular",
+    "third-person"
+   ]
+  },
+  {
+   "form": "nos hablaremos",
+   "tags": [
+    "first-person",
+    "future",
+    "indicative",
+    "plural"
+   ]
+  },
+  {
+   "form": "os hablaréis",
+   "tags": [
+    "future",
+    "indicative",
+    "plural",
+    "second-person"
+   ]
+  },
+  {
+   "form": "se hablarán",
+   "tags": [
+    "future",
+    "indicative",
+    "plural",
+    "third-person"
+   ]
+  },
+  {
+   "form": "me hablaría",
+   "tags": [
+    "conditional",
+    "first-person",
+    "indicative",
+    "singular"
+   ]
+  },
+  {
+   "form": "te hablarías",
+   "tags": [
+    "conditional",
+    "indicative",
+    "second-person",
+    "singular"
+   ]
+  },
+  {
+   "form": "se hablaría",
+   "tags": [
+    "conditional",
+    "indicative",
+    "singular",
+    "third-person"
+   ]
+  },
+  {
+   "form": "nos hablaríamos",
+   "tags": [
+    "conditional",
+    "first-person",
+    "indicative",
+    "plural"
+   ]
+  },
+  {
+   "form": "os hablaríais",
+   "tags": [
+    "conditional",
+    "indicative",
+    "plural",
+    "second-person"
+   ]
+  },
+  {
+   "form": "se hablarían",
+   "tags": [
+    "conditional",
+    "indicative",
+    "plural",
+    "third-person"
+   ]
+  },
+  {
+   "form": "me hable",
+   "tags": [
+    "first-person",
+    "present",
+    "singular",
+    "subjunctive"
+   ]
+  },
+  {
+   "form": "te hables",
+   "tags": [
+    "informal",
+    "present",
+    "second-person",
+    "singular",
+    "subjunctive"
+   ]
+  },
+  {
+   "form": "te hablés",
+   "tags": [
+    "informal",
+    "present",
+    "second-person",
+    "singular",
+    "subjunctive",
+    "vos-form"
+   ]
+  },
+  {
+   "form": "se hable",
+   "tags": [
+    "present",
+    "singular",
+    "subjunctive",
+    "third-person"
+   ]
+  },
+  {
+   "form": "nos hablemos",
+   "tags": [
+    "first-person",
+    "plural",
+    "present",
+    "subjunctive"
+   ]
+  },
+  {
+   "form": "os habléis",
+   "tags": [
+    "plural",
+    "present",
+    "second-person",
+    "subjunctive"
+   ]
+  },
+  {
+   "form": "se hablen",
+   "tags": [
+    "plural",
+    "present",
+    "subjunctive",
+    "third-person"
+   ]
+  },
+  {
+   "form": "me hablara",
+   "tags": [
+    "first-person",
+    "imperfect",
+    "singular",
+    "subjunctive"
+   ]
+  },
+  {
+   "form": "te hablaras",
+   "tags": [
+    "imperfect",
+    "second-person",
+    "singular",
+    "subjunctive"
+   ]
+  },
+  {
+   "form": "se hablara",
+   "tags": [
+    "imperfect",
+    "singular",
+    "subjunctive",
+    "third-person"
+   ]
+  },
+  {
+   "form": "nos habláramos",
+   "tags": [
+    "first-person",
+    "imperfect",
+    "plural",
+    "subjunctive"
+   ]
+  },
+  {
+   "form": "os hablarais",
+   "tags": [
+    "imperfect",
+    "plural",
+    "second-person",
+    "subjunctive"
+   ]
+  },
+  {
+   "form": "se hablaran",
+   "tags": [
+    "imperfect",
+    "plural",
+    "subjunctive",
+    "third-person"
+   ]
+  },
+  {
+   "form": "me hablase",
+   "tags": [
+    "first-person",
+    "imperfect",
+    "imperfect-se",
+    "singular",
+    "subjunctive"
+   ]
+  },
+  {
+   "form": "te hablases",
+   "tags": [
+    "imperfect",
+    "imperfect-se",
+    "second-person",
+    "singular",
+    "subjunctive"
+   ]
+  },
+  {
+   "form": "se hablase",
+   "tags": [
+    "imperfect",
+    "imperfect-se",
+    "singular",
+    "subjunctive",
+    "third-person"
+   ]
+  },
+  {
+   "form": "nos hablásemos",
+   "tags": [
+    "first-person",
+    "imperfect",
+    "imperfect-se",
+    "plural",
+    "subjunctive"
+   ]
+  },
+  {
+   "form": "os hablaseis",
+   "tags": [
+    "imperfect",
+    "imperfect-se",
+    "plural",
+    "second-person",
+    "subjunctive"
+   ]
+  },
+  {
+   "form": "se hablasen",
+   "tags": [
+    "imperfect",
+    "imperfect-se",
+    "plural",
+    "subjunctive",
+    "third-person"
+   ]
+  },
+  {
+   "form": "me hablare",
+   "tags": [
+    "first-person",
+    "future",
+    "singular",
+    "subjunctive"
+   ]
+  },
+  {
+   "form": "te hablares",
+   "tags": [
+    "future",
+    "second-person",
+    "singular",
+    "subjunctive"
+   ]
+  },
+  {
+   "form": "se hablare",
+   "tags": [
+    "future",
+    "singular",
+    "subjunctive",
+    "third-person"
+   ]
+  },
+  {
+   "form": "nos habláremos",
+   "tags": [
+    "first-person",
+    "future",
+    "plural",
+    "subjunctive"
+   ]
+  },
+  {
+   "form": "os hablareis",
+   "tags": [
+    "future",
+    "plural",
+    "second-person",
+    "subjunctive"
+   ]
+  },
+  {
+   "form": "se hablaren",
+   "tags": [
+    "future",
+    "plural",
+    "subjunctive",
+    "third-person"
+   ]
+  },
+  {
+   "form": "háblate",
+   "tags": [
+    "imperative",
+    "informal",
+    "second-person",
+    "singular"
+   ]
+  },
+  {
+   "form": "hablate",
+   "tags": [
+    "imperative",
+    "informal",
+    "second-person",
+    "singular",
+    "vos-form"
+   ]
+  },
+  {
+   "form": "háblese",
+   "tags": [
+    "formal",
+    "imperative",
+    "second-person-semantically",
+    "singular",
+    "third-person"
+   ]
+  },
+  {
+   "form": "háblese",
+   "tags": [
+    "imperative",
+    "singular",
+    "third-person"
+   ]
+  },
+  {
+   "form": "hablémonos",
+   "tags": [
+    "first-person",
+    "imperative",
+    "plural"
+   ]
+  },
+  {
+   "form": "hablaos",
+   "tags": [
+    "imperative",
+    "plural",
+    "second-person"
+   ]
+  },
+  {
+   "form": "háblense",
+   "tags": [
+    "formal",
+    "imperative",
+    "plural",
+    "second-person-semantically",
+    "third-person"
+   ]
+  },
+  {
+   "form": "háblense",
+   "tags": [
+    "imperative",
+    "plural",
+    "third-person"
+   ]
+  },
+  {
+   "form": "te hables",
+   "tags": [
+    "imperative",
+    "negative",
+    "second-person",
+    "singular"
+   ]
+  },
+  {
+   "form": "se hable",
+   "tags": [
+    "formal",
+    "imperative",
+    "negative",
+    "second-person-semantically",
+    "singular",
+    "third-person"
+   ]
+  },
+  {
+   "form": "se hable",
+   "tags": [
+    "imperative",
+    "negative",
+    "singular",
+    "third-person"
+   ]
+  },
+  {
+   "form": "nos hablemos",
+   "tags": [
+    "first-person",
+    "imperative",
+    "negative",
+    "plural"
+   ]
+  },
+  {
+   "form": "os habléis",
+   "tags": [
+    "imperative",
+    "negative",
+    "plural",
+    "second-person"
+   ]
+  },
+  {
+   "form": "se hablen",
+   "tags": [
+    "formal",
+    "imperative",
+    "negative",
+    "plural",
+    "second-person-semantically",
+    "third-person"
+   ]
+  },
+  {
+   "form": "se hablen",
+   "tags": [
+    "imperative",
+    "negative",
+    "plural",
+    "third-person"
+   ]
+  },
+  {
+   "form": "fablar",
+   "tags": [
+    "alternative",
+    "obsolete"
+   ]
+  },
+  {
+   "form": "fabular",
+   "tags": [
+    "alternative",
+    "obsolete"
+   ]
+  },
+  {
+   "form": "faular",
+   "tags": [
+    "alternative",
+    "obsolete"
+   ]
+  },
+  {
+   "form": "haular",
+   "tags": [
+    "alternative",
+    "dialectal"
+   ]
+  }
+ ]
+}

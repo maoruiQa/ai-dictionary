@@ -1,0 +1,28 @@
+{
+ "headword": "Haus",
+ "lang": "de",
+ "glossLang": "en",
+ "pos": "name",
+ "gender": "n",
+ "forms": [
+  {
+   "form": "Haus'",
+   "tags": [
+    "genitive"
+   ]
+  },
+  {
+   "form": "Haus",
+   "tags": [
+    "genitive"
+   ]
+  },
+  {
+   "form": "Hauß",
+   "tags": [
+    "alternative",
+    "obsolete"
+   ]
+  }
+ ]
+}

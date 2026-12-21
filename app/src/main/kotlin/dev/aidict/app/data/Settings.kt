@@ -1,0 +1,75 @@
+package dev.aidict.app.data
+
+import android.content.Context
+import androidx.datastore.preferences.core.edit
+import androidx.datastore.preferences.core.stringPreferencesKey
+import androidx.datastore.preferences.preferencesDataStore
+import dev.aidict.model.AppJson
+import kotlinx.coroutines.CoroutineScope
+import kotlinx.coroutines.flow.SharingStarted
+import kotlinx.coroutines.flow.StateFlow
+import kotlinx.coroutines.flow.first
+import kotlinx.coroutines.flow.map
+import kotlinx.coroutines.flow.stateIn
+import kotlinx.coroutines.runBlocking
+import kotlinx.serialization.Serializable
+
+/** 用户设置（不含密钥；密钥见 [SecretStore]）。整体以 JSON 存在 DataStore 里。 */
+@Serializable
+data class AppSettings(
+    val onboarded: Boolean = false,
+    /** 母语：释义优先语言、AI 讲解语言。 */
+    val nativeLang: String = "zh",
+    /** 正在学的语言，按优先级排序（源语言识别时用）。 */
+    val learningLangs: List<String> = listOf("en", "de"),
+    /** 查词的目标语言（译词显示成哪种语言）。 */
+    val targetLang: String = "zh",
+    val onlineEnabled: Boolean = true,
+    /** none | local:<modelId> | claude | openai */
+    val aiEngine: String = "none",
+    val autoAiExplain: Boolean = false,
+    val claudeModel: String = "claude-opus-5-5",
+    val openAiProvider: String = "DEEPSEEK",
+    val openAiBaseUrl: String = "",
+    val openAiModel: String = "",
+    /** mymemory | deepl | baidu | ai */
+    val translator: String = "mymemory",
+    val catalogUrls: List<String> = DEFAULT_CATALOG_URLS,
+    /** 额外的下载镜像：含 {url} 的为前缀代理模板，否则视为基础地址。 */
+    val extraMirrors: List<String> = DEFAULT_MIRRORS,
+    val disabledPacks: Set<String> = emptySet(),
+    val packOrder: List<String> = emptyList(),
+    val syncOwner: String = "",
+    val syncRepo: String = "",
+    val syncEnabled: Boolean = false,
+    val dailyNewWords: Int = 20,
+    val desiredRetention: Double = 0.9,
+    /** system | light | dark */
+    val theme: String = "system",
+    val fontScale: Float = 1f,
+    val defaultWordbook: String = "",
+) {
+    companion object {
+        /** 词库目录 packs.json 的地址（项目仓库建好后填入 Releases 地址；用户可在设置里改）。 */
+        val DEFAULT_CATALOG_URLS = listOf<String>()
+        val DEFAULT_MIRRORS = listOf<String>()
+    }
+}
+
+private val Context.store by preferencesDataStore("settings")
+private val KEY = stringPreferencesKey("settings_json")
+
+class SettingsRepository(private val context: Context, scope: CoroutineScope) {
+    private fun decode(s: String?) = s?.let { runCatching { AppJson.decodeFromString(AppSettings.serializer(), it) }.getOrNull() } ?: AppSettings()
+
+    val flow: StateFlow<AppSettings> = context.store.data.map { decode(it[KEY]) }
+        .stateIn(scope, SharingStarted.Eagerly, runBlocking { decode(context.store.data.first()[KEY]) })
+
+    val current: AppSettings get() = flow.value
+
+    suspend fun update(transform: (AppSettings) -> AppSettings) {
+        context.store.edit { prefs ->
+            prefs[KEY] = AppJson.encodeToString(AppSettings.serializer(), transform(decode(prefs[KEY])))
+        }
+    }
+}

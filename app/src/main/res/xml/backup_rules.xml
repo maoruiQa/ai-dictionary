@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Android 11 及以下的自动备份：不备份加密密钥（Keystore 主密钥无法迁移，恢复后也无法解密）和大文件 -->
+<full-backup-content>
+    <exclude domain="sharedpref" path="secrets.xml" />
+    <exclude domain="sharedpref" path="aidict_keyset_prefs.xml" />
+    <exclude domain="file" path="packs/" />
+    <exclude domain="file" path="models/" />
+</full-backup-content>

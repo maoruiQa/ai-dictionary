@@ -1,0 +1,978 @@
+{
+ "headword": "行く",
+ "lang": "ja",
+ "glossLang": "en",
+ "pos": "verb",
+ "tags": [
+  "conj:irregular"
+ ],
+ "forms": [
+  {
+   "form": "行く",
+   "tags": [
+    "canonical"
+   ]
+  },
+  {
+   "form": "行き",
+   "tags": [
+    "stem"
+   ]
+  },
+  {
+   "form": "行った",
+   "tags": [
+    "past"
+   ]
+  },
+  {
+   "form": "行か",
+   "tags": [
+    "imperfective"
+   ]
+  },
+  {
+   "form": "いか",
+   "tags": [
+    "imperfective"
+   ]
+  },
+  {
+   "form": "ゆか",
+   "tags": [
+    "imperfective"
+   ]
+  },
+  {
+   "form": "行き",
+   "tags": [
+    "continuative"
+   ]
+  },
+  {
+   "form": "いき",
+   "tags": [
+    "continuative"
+   ]
+  },
+  {
+   "form": "ゆき",
+   "tags": [
+    "continuative"
+   ]
+  },
+  {
+   "form": "行く",
+   "tags": [
+    "terminative"
+   ]
+  },
+  {
+   "form": "いく",
+   "tags": [
+    "terminative"
+   ]
+  },
+  {
+   "form": "ゆく",
+   "tags": [
+    "terminative"
+   ]
+  },
+  {
+   "form": "行く",
+   "tags": [
+    "attributive"
+   ]
+  },
+  {
+   "form": "いく",
+   "tags": [
+    "attributive"
+   ]
+  },
+  {
+   "form": "ゆく",
+   "tags": [
+    "attributive"
+   ]
+  },
+  {
+   "form": "行け",
+   "tags": [
+    "hypothetical"
+   ]
+  },
+  {
+   "form": "いけ",
+   "tags": [
+    "hypothetical"
+   ]
+  },
+  {
+   "form": "ゆけ",
+   "tags": [
+    "hypothetical"
+   ]
+  },
+  {
+   "form": "行け",
+   "tags": [
+    "imperative"
+   ]
+  },
+  {
+   "form": "いけ",
+   "tags": [
+    "imperative"
+   ]
+  },
+  {
+   "form": "ゆけ",
+   "tags": [
+    "imperative"
+   ]
+  },
+  {
+   "form": "行かれる",
+   "tags": [
+    "passive"
+   ]
+  },
+  {
+   "form": "いかれる",
+   "tags": [
+    "passive"
+   ]
+  },
+  {
+   "form": "ゆかれる",
+   "tags": [
+    "passive"
+   ]
+  },
+  {
+   "form": "行かせる",
+   "tags": [
+    "causative"
+   ]
+  },
+  {
+   "form": "行かす",
+   "tags": [
+    "causative"
+   ]
+  },
+  {
+   "form": "いかせる",
+   "tags": [
+    "causative"
+   ]
+  },
+  {
+   "form": "ゆかせる",
+   "tags": [
+    "causative"
+   ]
+  },
+  {
+   "form": "いかす",
+   "tags": [
+    "causative"
+   ]
+  },
+  {
+   "form": "ゆかす",
+   "tags": [
+    "causative"
+   ]
+  },
+  {
+   "form": "行ける",
+   "tags": [
+    "potential"
+   ]
+  },
+  {
+   "form": "いける",
+   "tags": [
+    "potential"
+   ]
+  },
+  {
+   "form": "ゆける",
+   "tags": [
+    "potential"
+   ]
+  },
+  {
+   "form": "行こう",
+   "tags": [
+    "volitional"
+   ]
+  },
+  {
+   "form": "いこう",
+   "tags": [
+    "volitional"
+   ]
+  },
+  {
+   "form": "ゆこう",
+   "tags": [
+    "volitional"
+   ]
+  },
+  {
+   "form": "行かない",
+   "tags": [
+    "negative"
+   ]
+  },
+  {
+   "form": "いかない",
+   "tags": [
+    "negative"
+   ]
+  },
+  {
+   "form": "ゆかない",
+   "tags": [
+    "negative"
+   ]
+  },
+  {
+   "form": "行かず",
+   "tags": [
+    "continuative",
+    "negative"
+   ]
+  },
+  {
+   "form": "いかず",
+   "tags": [
+    "continuative",
+    "negative"
+   ]
+  },
+  {
+   "form": "ゆかず",
+   "tags": [
+    "continuative",
+    "negative"
+   ]
+  },
+  {
+   "form": "行きます",
+   "tags": [
+    "formal"
+   ]
+  },
+  {
+   "form": "いきます",
+   "tags": [
+    "formal"
+   ]
+  },
+  {
+   "form": "ゆきます",
+   "tags": [
+    "formal"
+   ]
+  },
+  {
+   "form": "行った",
+   "tags": [
+    "perfective"
+   ]
+  },
+  {
+   "form": "いった",
+   "tags": [
+    "perfective"
+   ]
+  },
+  {
+   "form": "行って",
+   "tags": [
+    "conjunctive"
+   ]
+  },
+  {
+   "form": "いって",
+   "tags": [
+    "conjunctive"
+   ]
+  },
+  {
+   "form": "行けば",
+   "tags": [
+    "conditional",
+    "hypothetical"
+   ]
+  },
+  {
+   "form": "いけば",
+   "tags": [
+    "conditional",
+    "hypothetical"
+   ]
+  },
+  {
+   "form": "ゆけば",
+   "tags": [
+    "conditional",
+    "hypothetical"
+   ]
+  },
+  {
+   "form": "行か",
+   "tags": [
+    "irrealis",
+    "stem"
+   ]
+  },
+  {
+   "form": "ゆか",
+   "tags": [
+    "irrealis",
+    "stem"
+   ]
+  },
+  {
+   "form": "行き",
+   "tags": [
+    "continuative",
+    "stem"
+   ]
+  },
+  {
+   "form": "ゆき",
+   "tags": [
+    "continuative",
+    "stem"
+   ]
+  },
+  {
+   "form": "行く",
+   "tags": [
+    "stem",
+    "terminative"
+   ]
+  },
+  {
+   "form": "ゆく",
+   "tags": [
+    "stem",
+    "terminative"
+   ]
+  },
+  {
+   "form": "行く",
+   "tags": [
+    "attributive",
+    "stem"
+   ]
+  },
+  {
+   "form": "ゆく",
+   "tags": [
+    "attributive",
+    "stem"
+   ]
+  },
+  {
+   "form": "行け",
+   "tags": [
+    "realis",
+    "stem"
+   ]
+  },
+  {
+   "form": "ゆけ",
+   "tags": [
+    "realis",
+    "stem"
+   ]
+  },
+  {
+   "form": "行け",
+   "tags": [
+    "imperative",
+    "stem"
+   ]
+  },
+  {
+   "form": "ゆけ",
+   "tags": [
+    "imperative",
+    "stem"
+   ]
+  },
+  {
+   "form": "行かず",
+   "tags": [
+    "negative"
+   ]
+  },
+  {
+   "form": "ゆかず",
+   "tags": [
+    "negative"
+   ]
+  },
+  {
+   "form": "行けど",
+   "tags": [
+    "contrastive"
+   ]
+  },
+  {
+   "form": "ゆけど",
+   "tags": [
+    "contrastive"
+   ]
+  },
+  {
+   "form": "行けば",
+   "tags": [
+    "causative"
+   ]
+  },
+  {
+   "form": "ゆけば",
+   "tags": [
+    "causative"
+   ]
+  },
+  {
+   "form": "行かば",
+   "tags": [
+    "conditional"
+   ]
+  },
+  {
+   "form": "ゆかば",
+   "tags": [
+    "conditional"
+   ]
+  },
+  {
+   "form": "行きき",
+   "tags": [
+    "past"
+   ]
+  },
+  {
+   "form": "ゆきき",
+   "tags": [
+    "past"
+   ]
+  },
+  {
+   "form": "行きけり",
+   "tags": [
+    "past"
+   ]
+  },
+  {
+   "form": "ゆきけり",
+   "tags": [
+    "past"
+   ]
+  },
+  {
+   "form": "行きつ",
+   "tags": [
+    "perfect"
+   ]
+  },
+  {
+   "form": "ゆきつ",
+   "tags": [
+    "perfect"
+   ]
+  },
+  {
+   "form": "行きぬ",
+   "tags": [
+    "perfect"
+   ]
+  },
+  {
+   "form": "ゆきぬ",
+   "tags": [
+    "perfect"
+   ]
+  },
+  {
+   "form": "行けり",
+   "tags": [
+    "continuative",
+    "perfect"
+   ]
+  },
+  {
+   "form": "行きたり",
+   "tags": [
+    "continuative",
+    "perfect"
+   ]
+  },
+  {
+   "form": "ゆけり",
+   "tags": [
+    "continuative",
+    "perfect"
+   ]
+  },
+  {
+   "form": "ゆきたり",
+   "tags": [
+    "continuative",
+    "perfect"
+   ]
+  },
+  {
+   "form": "行かむ",
+   "tags": [
+    "volitional"
+   ]
+  },
+  {
+   "form": "ゆかむ",
+   "tags": [
+    "volitional"
+   ]
+  },
+  {
+   "form": "行かないで",
+   "tags": [
+    "conjunctive",
+    "negative"
+   ]
+  },
+  {
+   "form": "行かなくて",
+   "tags": [
+    "conjunctive",
+    "negative"
+   ]
+  },
+  {
+   "form": "行く",
+   "tags": []
+  },
+  {
+   "form": "行きます",
+   "tags": [
+    "polite"
+   ]
+  },
+  {
+   "form": "行きません",
+   "tags": [
+    "negative",
+    "polite"
+   ]
+  },
+  {
+   "form": "行った",
+   "tags": []
+  },
+  {
+   "form": "行かなかった",
+   "tags": [
+    "negative"
+   ]
+  },
+  {
+   "form": "行きました",
+   "tags": [
+    "polite"
+   ]
+  },
+  {
+   "form": "行きませんでした",
+   "tags": [
+    "negative",
+    "polite"
+   ]
+  },
+  {
+   "form": "行かれ",
+   "tags": [
+    "passive",
+    "stem"
+   ]
+  },
+  {
+   "form": "行かれない",
+   "tags": [
+    "negative",
+    "passive"
+   ]
+  },
+  {
+   "form": "行かれます",
+   "tags": [
+    "passive",
+    "polite"
+   ]
+  },
+  {
+   "form": "行かれません",
+   "tags": [
+    "negative",
+    "passive",
+    "polite"
+   ]
+  },
+  {
+   "form": "行かれた",
+   "tags": [
+    "passive",
+    "past"
+   ]
+  },
+  {
+   "form": "行かれなかった",
+   "tags": [
+    "negative",
+    "passive",
+    "past"
+   ]
+  },
+  {
+   "form": "行かせ",
+   "tags": [
+    "causative",
+    "stem"
+   ]
+  },
+  {
+   "form": "行かす",
+   "tags": [
+    "causative",
+    "short-form"
+   ]
+  },
+  {
+   "form": "行かせない",
+   "tags": [
+    "causative",
+    "negative"
+   ]
+  },
+  {
+   "form": "行かせます",
+   "tags": [
+    "causative",
+    "polite"
+   ]
+  },
+  {
+   "form": "行かせません",
+   "tags": [
+    "causative",
+    "negative",
+    "polite"
+   ]
+  },
+  {
+   "form": "行かせた",
+   "tags": [
+    "causative",
+    "past"
+   ]
+  },
+  {
+   "form": "行かせなかった",
+   "tags": [
+    "causative",
+    "negative",
+    "past"
+   ]
+  },
+  {
+   "form": "行け",
+   "tags": [
+    "potential",
+    "stem"
+   ]
+  },
+  {
+   "form": "行けない",
+   "tags": [
+    "negative",
+    "potential"
+   ]
+  },
+  {
+   "form": "行けます",
+   "tags": [
+    "polite",
+    "potential"
+   ]
+  },
+  {
+   "form": "行けません",
+   "tags": [
+    "negative",
+    "polite",
+    "potential"
+   ]
+  },
+  {
+   "form": "行けた",
+   "tags": [
+    "past",
+    "potential"
+   ]
+  },
+  {
+   "form": "行けなかった",
+   "tags": [
+    "negative",
+    "past",
+    "potential"
+   ]
+  },
+  {
+   "form": "行こう",
+   "tags": [
+    "imperative"
+   ]
+  },
+  {
+   "form": "行きましょう",
+   "tags": [
+    "imperative",
+    "polite"
+   ]
+  },
+  {
+   "form": "行かせられ",
+   "tags": [
+    "causative",
+    "passive",
+    "standard",
+    "stem"
+   ]
+  },
+  {
+   "form": "行かされ",
+   "tags": [
+    "causative",
+    "colloquial",
+    "passive",
+    "stem"
+   ]
+  },
+  {
+   "form": "行かせられる",
+   "tags": [
+    "causative",
+    "passive"
+   ]
+  },
+  {
+   "form": "行かされる",
+   "tags": [
+    "causative",
+    "passive"
+   ]
+  },
+  {
+   "form": "行かせられない",
+   "tags": [
+    "causative",
+    "negative",
+    "passive"
+   ]
+  },
+  {
+   "form": "行かされない",
+   "tags": [
+    "causative",
+    "negative",
+    "passive"
+   ]
+  },
+  {
+   "form": "行かせられます",
+   "tags": [
+    "causative",
+    "passive",
+    "polite"
+   ]
+  },
+  {
+   "form": "行かされます",
+   "tags": [
+    "causative",
+    "passive",
+    "polite"
+   ]
+  },
+  {
+   "form": "行かせられません",
+   "tags": [
+    "causative",
+    "negative",
+    "passive",
+    "polite"
+   ]
+  },
+  {
+   "form": "行かされません",
+   "tags": [
+    "causative",
+    "negative",
+    "passive",
+    "polite"
+   ]
+  },
+  {
+   "form": "行かせられた",
+   "tags": [
+    "causative",
+    "passive",
+    "past"
+   ]
+  },
+  {
+   "form": "行かされた",
+   "tags": [
+    "causative",
+    "passive",
+    "past"
+   ]
+  },
+  {
+   "form": "行かせられなかった",
+   "tags": [
+    "causative",
+    "negative",
+    "passive",
+    "past"
+   ]
+  },
+  {
+   "form": "行かされなかった",
+   "tags": [
+    "causative",
+    "negative",
+    "passive",
+    "past"
+   ]
+  },
+  {
+   "form": "行きたい",
+   "tags": [
+    "desiderative"
+   ]
+  },
+  {
+   "form": "行きたくない",
+   "tags": [
+    "desiderative",
+    "negative"
+   ]
+  },
+  {
+   "form": "行っている",
+   "tags": [
+    "desiderative"
+   ]
+  },
+  {
+   "form": "行ってる",
+   "tags": [
+    "contraction",
+    "desiderative"
+   ]
+  },
+  {
+   "form": "行っていない",
+   "tags": [
+    "desiderative",
+    "negative"
+   ]
+  },
+  {
+   "form": "行ってない",
+   "tags": [
+    "contraction",
+    "desiderative",
+    "negative"
+   ]
+  },
+  {
+   "form": "行っています",
+   "tags": [
+    "desiderative",
+    "polite"
+   ]
+  },
+  {
+   "form": "行っていません",
+   "tags": [
+    "desiderative",
+    "negative",
+    "polite"
+   ]
+  },
+  {
+   "form": "行っていた",
+   "tags": [
+    "desiderative",
+    "past"
+   ]
+  },
+  {
+   "form": "行っていなかった",
+   "tags": [
+    "desiderative",
+    "negative",
+    "past"
+   ]
+  },
+  {
+   "form": "往く",
+   "tags": [
+    "alternative",
+    "kanji"
+   ]
+  },
+  {
+   "form": "逝く",
+   "tags": [
+    "alternative",
+    "kanji",
+    "rare"
+   ]
+  },
+  {
+   "form": "適く",
+   "tags": [
+    "alternative",
+    "kanji"
+   ]
+  },
+  {
+   "form": "之く",
+   "tags": [
+    "alternative",
+    "kanji"
+   ]
+  },
+  {
+   "form": "征く",
+   "tags": [
+    "alternative",
+    "kanji"
+   ]
+  }
+ ]
+}

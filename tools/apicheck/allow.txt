@@ -1,0 +1,4 @@
+# Reviewed references that apicheck flags but that are guarded by a Build.VERSION.SDK_INT check.
+# Format: owner#member   (same spelling apicheck prints, with slashes)
+android/os/Build#SOC_MODEL          # DeviceProfiler: SDK_INT >= S, falls back to Build.HARDWARE
+android/os/Build#SOC_MANUFACTURER   # DeviceProfiler: SDK_INT >= S

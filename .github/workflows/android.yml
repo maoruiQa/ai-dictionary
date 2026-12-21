@@ -1,0 +1,40 @@
+name: Android
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test-and-build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          submodules: recursive
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 21
+      - uses: android-actions/setup-android@v3
+      - name: Install SDK packages
+        run: sdkmanager "platforms;android-37.2" "build-tools;37.0.0" "ndk;28.2.13676358" "cmake;3.31.6"
+      - uses: gradle/actions/setup-gradle@v4
+      - name: Python tests (packbuilder)
+        working-directory: tools/packbuilder
+        run: |
+          python3 -m pip install -r requirements.txt
+          python3 -m unittest discover -s tests
+      - name: JVM unit tests
+        run: ./gradlew test
+      - name: Build debug APK
+        run: ./gradlew :app:assembleDebug
+      - name: Android API level check (minSdk 29)
+        run: tools/apicheck/run.sh
+      - name: 16KB page-size check
+        run: scripts/check_16kb.sh app/build/outputs/apk/debug/app-debug.apk
+      - uses: actions/upload-artifact@v4
+        with:
+          name: app-debug
+          path: app/build/outputs/apk/debug/app-debug.apk

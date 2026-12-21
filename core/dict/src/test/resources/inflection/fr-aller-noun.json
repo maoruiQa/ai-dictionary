@@ -1,0 +1,21 @@
+{
+ "headword": "aller",
+ "lang": "fr",
+ "glossLang": "en",
+ "pos": "noun",
+ "gender": "m",
+ "forms": [
+  {
+   "form": "allers",
+   "tags": [
+    "plural"
+   ]
+  },
+  {
+   "form": "vader",
+   "tags": [
+    "alternative"
+   ]
+  }
+ ]
+}

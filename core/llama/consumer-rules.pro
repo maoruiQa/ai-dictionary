@@ -1,0 +1,2 @@
+-keep class dev.aidict.llama.LlamaNative { *; }
+-keep interface dev.aidict.llama.TokenCallback { *; }

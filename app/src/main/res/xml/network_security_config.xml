@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  系统层面允许明文 http，是为了能连局域网里的自建镜像、Ollama / LM Studio（它们通常只有 http）。
+  真正的限制在网络层：OkHttp 拦截器只放行发往本机/局域网地址的 http（见 dev.aidict.model.LocalAddress），
+  公网请求一律要求 https。词库和模型另外有 SHA-256 校验，镜像无法篡改文件。
+-->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="true">
+        <trust-anchors>
+            <certificates src="system" />
+        </trust-anchors>
+    </base-config>
+</network-security-config>

@@ -1,0 +1,217 @@
+{
+ "headword": "Haus",
+ "lang": "de",
+ "glossLang": "en",
+ "pos": "noun",
+ "gender": "n",
+ "tags": [
+  "conj:strong"
+ ],
+ "forms": [
+  {
+   "form": "Hauses",
+   "tags": [
+    "genitive"
+   ]
+  },
+  {
+   "form": "Häuser",
+   "tags": [
+    "plural"
+   ]
+  },
+  {
+   "form": "Häuschen",
+   "tags": [
+    "diminutive",
+    "neuter"
+   ]
+  },
+  {
+   "form": "Häuslein",
+   "tags": [
+    "diminutive",
+    "neuter"
+   ]
+  },
+  {
+   "form": "Häuselein",
+   "tags": [
+    "diminutive",
+    "neuter"
+   ]
+  },
+  {
+   "form": "Häusle",
+   "tags": [
+    "diminutive",
+    "neuter"
+   ]
+  },
+  {
+   "form": "Häusel",
+   "tags": [
+    "diminutive",
+    "neuter"
+   ]
+  },
+  {
+   "form": "Häus'l",
+   "tags": [
+    "diminutive",
+    "neuter"
+   ]
+  },
+  {
+   "form": "Häusl",
+   "tags": [
+    "diminutive",
+    "neuter"
+   ]
+  },
+  {
+   "form": "Häusli",
+   "tags": [
+    "diminutive",
+    "neuter"
+   ]
+  },
+  {
+   "form": "Häuslin",
+   "tags": [
+    "diminutive",
+    "neuter"
+   ]
+  },
+  {
+   "form": "Häuselin",
+   "tags": [
+    "diminutive",
+    "neuter",
+    "rare"
+   ]
+  },
+  {
+   "form": "Häuserl",
+   "tags": [
+    "diminutive",
+    "neuter"
+   ]
+  },
+  {
+   "form": "Hauserl",
+   "tags": [
+    "diminutive",
+    "neuter"
+   ]
+  },
+  {
+   "form": "Häusken",
+   "tags": [
+    "Ruhrdeutsch",
+    "also",
+    "diminutive",
+    "neuter"
+   ]
+  },
+  {
+   "form": "Häuseken",
+   "tags": [
+    "Berlinisch",
+    "also",
+    "diminutive",
+    "neuter"
+   ]
+  },
+  {
+   "form": "Häusgen",
+   "tags": [
+    "18th-ct.",
+    "diminutive",
+    "especially",
+    "neuter"
+   ]
+  },
+  {
+   "form": "Häusche",
+   "tags": [
+    "diminutive",
+    "neuter"
+   ]
+  },
+  {
+   "form": "Haus",
+   "tags": [
+    "nominative",
+    "singular"
+   ]
+  },
+  {
+   "form": "Häuser",
+   "tags": [
+    "definite",
+    "nominative",
+    "plural"
+   ]
+  },
+  {
+   "form": "Hauses",
+   "tags": [
+    "genitive",
+    "singular"
+   ]
+  },
+  {
+   "form": "Häuser",
+   "tags": [
+    "definite",
+    "genitive",
+    "plural"
+   ]
+  },
+  {
+   "form": "Haus",
+   "tags": [
+    "dative",
+    "singular"
+   ]
+  },
+  {
+   "form": "Hause",
+   "tags": [
+    "dative",
+    "singular"
+   ]
+  },
+  {
+   "form": "Häusern",
+   "tags": [
+    "dative",
+    "definite",
+    "plural"
+   ]
+  },
+  {
+   "form": "Haus",
+   "tags": [
+    "accusative",
+    "singular"
+   ]
+  },
+  {
+   "form": "Häuser",
+   "tags": [
+    "accusative",
+    "definite",
+    "plural"
+   ]
+  },
+  {
+   "form": "Hauß",
+   "tags": [
+    "alternative",
+    "obsolete"
+   ]
+  }
+ ]
+}

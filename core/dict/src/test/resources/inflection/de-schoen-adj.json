@@ -1,0 +1,1854 @@
+{
+ "headword": "schön",
+ "lang": "de",
+ "glossLang": "en",
+ "pos": "adj",
+ "forms": [
+  {
+   "form": "schöner",
+   "tags": [
+    "masculine",
+    "nominative",
+    "singular",
+    "strong"
+   ]
+  },
+  {
+   "form": "schöner",
+   "tags": [
+    "comparative"
+   ]
+  },
+  {
+   "form": "am schönsten",
+   "tags": [
+    "superlative"
+   ]
+  },
+  {
+   "form": "schön",
+   "tags": [
+    "masculine",
+    "predicative",
+    "singular"
+   ]
+  },
+  {
+   "form": "schön",
+   "tags": [
+    "feminine",
+    "predicative",
+    "singular"
+   ]
+  },
+  {
+   "form": "schön",
+   "tags": [
+    "neuter",
+    "predicative",
+    "singular"
+   ]
+  },
+  {
+   "form": "schön",
+   "tags": [
+    "plural",
+    "predicative"
+   ]
+  },
+  {
+   "form": "schöner",
+   "tags": [
+    "masculine",
+    "nominative",
+    "singular",
+    "strong",
+    "without-article"
+   ]
+  },
+  {
+   "form": "schöne",
+   "tags": [
+    "feminine",
+    "nominative",
+    "singular",
+    "strong",
+    "without-article"
+   ]
+  },
+  {
+   "form": "schönes",
+   "tags": [
+    "neuter",
+    "nominative",
+    "singular",
+    "strong",
+    "without-article"
+   ]
+  },
+  {
+   "form": "schöne",
+   "tags": [
+    "nominative",
+    "plural",
+    "strong",
+    "without-article"
+   ]
+  },
+  {
+   "form": "schönen",
+   "tags": [
+    "genitive",
+    "masculine",
+    "singular",
+    "strong",
+    "without-article"
+   ]
+  },
+  {
+   "form": "schöner",
+   "tags": [
+    "feminine",
+    "genitive",
+    "singular",
+    "strong",
+    "without-article"
+   ]
+  },
+  {
+   "form": "schönen",
+   "tags": [
+    "genitive",
+    "neuter",
+    "singular",
+    "strong",
+    "without-article"
+   ]
+  },
+  {
+   "form": "schöner",
+   "tags": [
+    "genitive",
+    "plural",
+    "strong",
+    "without-article"
+   ]
+  },
+  {
+   "form": "schönem",
+   "tags": [
+    "dative",
+    "masculine",
+    "singular",
+    "strong",
+    "without-article"
+   ]
+  },
+  {
+   "form": "schöner",
+   "tags": [
+    "dative",
+    "feminine",
+    "singular",
+    "strong",
+    "without-article"
+   ]
+  },
+  {
+   "form": "schönem",
+   "tags": [
+    "dative",
+    "neuter",
+    "singular",
+    "strong",
+    "without-article"
+   ]
+  },
+  {
+   "form": "schönen",
+   "tags": [
+    "dative",
+    "plural",
+    "strong",
+    "without-article"
+   ]
+  },
+  {
+   "form": "schönen",
+   "tags": [
+    "accusative",
+    "masculine",
+    "singular",
+    "strong",
+    "without-article"
+   ]
+  },
+  {
+   "form": "schöne",
+   "tags": [
+    "accusative",
+    "feminine",
+    "singular",
+    "strong",
+    "without-article"
+   ]
+  },
+  {
+   "form": "schönes",
+   "tags": [
+    "accusative",
+    "neuter",
+    "singular",
+    "strong",
+    "without-article"
+   ]
+  },
+  {
+   "form": "schöne",
+   "tags": [
+    "accusative",
+    "plural",
+    "strong",
+    "without-article"
+   ]
+  },
+  {
+   "form": "der schöne",
+   "tags": [
+    "definite",
+    "includes-article",
+    "masculine",
+    "nominative",
+    "singular",
+    "weak"
+   ]
+  },
+  {
+   "form": "die schöne",
+   "tags": [
+    "definite",
+    "feminine",
+    "includes-article",
+    "nominative",
+    "singular",
+    "weak"
+   ]
+  },
+  {
+   "form": "das schöne",
+   "tags": [
+    "definite",
+    "includes-article",
+    "neuter",
+    "nominative",
+    "singular",
+    "weak"
+   ]
+  },
+  {
+   "form": "die schönen",
+   "tags": [
+    "definite",
+    "includes-article",
+    "nominative",
+    "plural",
+    "weak"
+   ]
+  },
+  {
+   "form": "des schönen",
+   "tags": [
+    "definite",
+    "genitive",
+    "includes-article",
+    "masculine",
+    "singular",
+    "weak"
+   ]
+  },
+  {
+   "form": "der schönen",
+   "tags": [
+    "definite",
+    "feminine",
+    "genitive",
+    "includes-article",
+    "singular",
+    "weak"
+   ]
+  },
+  {
+   "form": "des schönen",
+   "tags": [
+    "definite",
+    "genitive",
+    "includes-article",
+    "neuter",
+    "singular",
+    "weak"
+   ]
+  },
+  {
+   "form": "der schönen",
+   "tags": [
+    "definite",
+    "genitive",
+    "includes-article",
+    "plural",
+    "weak"
+   ]
+  },
+  {
+   "form": "dem schönen",
+   "tags": [
+    "dative",
+    "definite",
+    "includes-article",
+    "masculine",
+    "singular",
+    "weak"
+   ]
+  },
+  {
+   "form": "der schönen",
+   "tags": [
+    "dative",
+    "definite",
+    "feminine",
+    "includes-article",
+    "singular",
+    "weak"
+   ]
+  },
+  {
+   "form": "dem schönen",
+   "tags": [
+    "dative",
+    "definite",
+    "includes-article",
+    "neuter",
+    "singular",
+    "weak"
+   ]
+  },
+  {
+   "form": "den schönen",
+   "tags": [
+    "dative",
+    "definite",
+    "includes-article",
+    "plural",
+    "weak"
+   ]
+  },
+  {
+   "form": "den schönen",
+   "tags": [
+    "accusative",
+    "definite",
+    "includes-article",
+    "masculine",
+    "singular",
+    "weak"
+   ]
+  },
+  {
+   "form": "die schöne",
+   "tags": [
+    "accusative",
+    "definite",
+    "feminine",
+    "includes-article",
+    "singular",
+    "weak"
+   ]
+  },
+  {
+   "form": "das schöne",
+   "tags": [
+    "accusative",
+    "definite",
+    "includes-article",
+    "neuter",
+    "singular",
+    "weak"
+   ]
+  },
+  {
+   "form": "die schönen",
+   "tags": [
+    "accusative",
+    "definite",
+    "includes-article",
+    "plural",
+    "weak"
+   ]
+  },
+  {
+   "form": "ein schöner",
+   "tags": [
+    "includes-article",
+    "indefinite",
+    "masculine",
+    "mixed",
+    "nominative",
+    "singular"
+   ]
+  },
+  {
+   "form": "eine schöne",
+   "tags": [
+    "feminine",
+    "includes-article",
+    "indefinite",
+    "mixed",
+    "nominative",
+    "singular"
+   ]
+  },
+  {
+   "form": "ein schönes",
+   "tags": [
+    "includes-article",
+    "indefinite",
+    "mixed",
+    "neuter",
+    "nominative",
+    "singular"
+   ]
+  },
+  {
+   "form": "schönen",
+   "tags": [
+    "indefinite",
+    "mixed",
+    "nominative",
+    "plural"
+   ]
+  },
+  {
+   "form": "keine schönen",
+   "tags": [
+    "includes-article",
+    "indefinite",
+    "mixed",
+    "negative",
+    "nominative",
+    "plural"
+   ]
+  },
+  {
+   "form": "eines schönen",
+   "tags": [
+    "genitive",
+    "includes-article",
+    "indefinite",
+    "masculine",
+    "mixed",
+    "singular"
+   ]
+  },
+  {
+   "form": "einer schönen",
+   "tags": [
+    "feminine",
+    "genitive",
+    "includes-article",
+    "indefinite",
+    "mixed",
+    "singular"
+   ]
+  },
+  {
+   "form": "eines schönen",
+   "tags": [
+    "genitive",
+    "includes-article",
+    "indefinite",
+    "mixed",
+    "neuter",
+    "singular"
+   ]
+  },
+  {
+   "form": "schönen",
+   "tags": [
+    "genitive",
+    "indefinite",
+    "mixed",
+    "plural"
+   ]
+  },
+  {
+   "form": "keiner schönen",
+   "tags": [
+    "genitive",
+    "includes-article",
+    "indefinite",
+    "mixed",
+    "negative",
+    "plural"
+   ]
+  },
+  {
+   "form": "einem schönen",
+   "tags": [
+    "dative",
+    "includes-article",
+    "indefinite",
+    "masculine",
+    "mixed",
+    "singular"
+   ]
+  },
+  {
+   "form": "einer schönen",
+   "tags": [
+    "dative",
+    "feminine",
+    "includes-article",
+    "indefinite",
+    "mixed",
+    "singular"
+   ]
+  },
+  {
+   "form": "einem schönen",
+   "tags": [
+    "dative",
+    "includes-article",
+    "indefinite",
+    "mixed",
+    "neuter",
+    "singular"
+   ]
+  },
+  {
+   "form": "schönen",
+   "tags": [
+    "dative",
+    "indefinite",
+    "mixed",
+    "plural"
+   ]
+  },
+  {
+   "form": "keinen schönen",
+   "tags": [
+    "dative",
+    "includes-article",
+    "indefinite",
+    "mixed",
+    "negative",
+    "plural"
+   ]
+  },
+  {
+   "form": "einen schönen",
+   "tags": [
+    "accusative",
+    "includes-article",
+    "indefinite",
+    "masculine",
+    "mixed",
+    "singular"
+   ]
+  },
+  {
+   "form": "eine schöne",
+   "tags": [
+    "accusative",
+    "feminine",
+    "includes-article",
+    "indefinite",
+    "mixed",
+    "singular"
+   ]
+  },
+  {
+   "form": "ein schönes",
+   "tags": [
+    "accusative",
+    "includes-article",
+    "indefinite",
+    "mixed",
+    "neuter",
+    "singular"
+   ]
+  },
+  {
+   "form": "schönen",
+   "tags": [
+    "accusative",
+    "indefinite",
+    "mixed",
+    "plural"
+   ]
+  },
+  {
+   "form": "keine schönen",
+   "tags": [
+    "accusative",
+    "includes-article",
+    "indefinite",
+    "mixed",
+    "negative",
+    "plural"
+   ]
+  },
+  {
+   "form": "schöner",
+   "tags": [
+    "comparative",
+    "masculine",
+    "predicative",
+    "singular"
+   ]
+  },
+  {
+   "form": "schöner",
+   "tags": [
+    "comparative",
+    "feminine",
+    "predicative",
+    "singular"
+   ]
+  },
+  {
+   "form": "schöner",
+   "tags": [
+    "comparative",
+    "neuter",
+    "predicative",
+    "singular"
+   ]
+  },
+  {
+   "form": "schöner",
+   "tags": [
+    "comparative",
+    "plural",
+    "predicative"
+   ]
+  },
+  {
+   "form": "schönerer",
+   "tags": [
+    "comparative",
+    "masculine",
+    "nominative",
+    "singular",
+    "strong",
+    "without-article"
+   ]
+  },
+  {
+   "form": "schönere",
+   "tags": [
+    "comparative",
+    "feminine",
+    "nominative",
+    "singular",
+    "strong",
+    "without-article"
+   ]
+  },
+  {
+   "form": "schöneres",
+   "tags": [
+    "comparative",
+    "neuter",
+    "nominative",
+    "singular",
+    "strong",
+    "without-article"
+   ]
+  },
+  {
+   "form": "schönere",
+   "tags": [
+    "comparative",
+    "nominative",
+    "plural",
+    "strong",
+    "without-article"
+   ]
+  },
+  {
+   "form": "schöneren",
+   "tags": [
+    "comparative",
+    "genitive",
+    "masculine",
+    "singular",
+    "strong",
+    "without-article"
+   ]
+  },
+  {
+   "form": "schönerer",
+   "tags": [
+    "comparative",
+    "feminine",
+    "genitive",
+    "singular",
+    "strong",
+    "without-article"
+   ]
+  },
+  {
+   "form": "schöneren",
+   "tags": [
+    "comparative",
+    "genitive",
+    "neuter",
+    "singular",
+    "strong",
+    "without-article"
+   ]
+  },
+  {
+   "form": "schönerer",
+   "tags": [
+    "comparative",
+    "genitive",
+    "plural",
+    "strong",
+    "without-article"
+   ]
+  },
+  {
+   "form": "schönerem",
+   "tags": [
+    "comparative",
+    "dative",
+    "masculine",
+    "singular",
+    "strong",
+    "without-article"
+   ]
+  },
+  {
+   "form": "schönerer",
+   "tags": [
+    "comparative",
+    "dative",
+    "feminine",
+    "singular",
+    "strong",
+    "without-article"
+   ]
+  },
+  {
+   "form": "schönerem",
+   "tags": [
+    "comparative",
+    "dative",
+    "neuter",
+    "singular",
+    "strong",
+    "without-article"
+   ]
+  },
+  {
+   "form": "schöneren",
+   "tags": [
+    "comparative",
+    "dative",
+    "plural",
+    "strong",
+    "without-article"
+   ]
+  },
+  {
+   "form": "schöneren",
+   "tags": [
+    "accusative",
+    "comparative",
+    "masculine",
+    "singular",
+    "strong",
+    "without-article"
+   ]
+  },
+  {
+   "form": "schönere",
+   "tags": [
+    "accusative",
+    "comparative",
+    "feminine",
+    "singular",
+    "strong",
+    "without-article"
+   ]
+  },
+  {
+   "form": "schöneres",
+   "tags": [
+    "accusative",
+    "comparative",
+    "neuter",
+    "singular",
+    "strong",
+    "without-article"
+   ]
+  },
+  {
+   "form": "schönere",
+   "tags": [
+    "accusative",
+    "comparative",
+    "plural",
+    "strong",
+    "without-article"
+   ]
+  },
+  {
+   "form": "der schönere",
+   "tags": [
+    "comparative",
+    "definite",
+    "includes-article",
+    "masculine",
+    "nominative",
+    "singular",
+    "weak"
+   ]
+  },
+  {
+   "form": "die schönere",
+   "tags": [
+    "comparative",
+    "definite",
+    "feminine",
+    "includes-article",
+    "nominative",
+    "singular",
+    "weak"
+   ]
+  },
+  {
+   "form": "das schönere",
+   "tags": [
+    "comparative",
+    "definite",
+    "includes-article",
+    "neuter",
+    "nominative",
+    "singular",
+    "weak"
+   ]
+  },
+  {
+   "form": "die schöneren",
+   "tags": [
+    "comparative",
+    "definite",
+    "includes-article",
+    "nominative",
+    "plural",
+    "weak"
+   ]
+  },
+  {
+   "form": "des schöneren",
+   "tags": [
+    "comparative",
+    "definite",
+    "genitive",
+    "includes-article",
+    "masculine",
+    "singular",
+    "weak"
+   ]
+  },
+  {
+   "form": "der schöneren",
+   "tags": [
+    "comparative",
+    "definite",
+    "feminine",
+    "genitive",
+    "includes-article",
+    "singular",
+    "weak"
+   ]
+  },
+  {
+   "form": "des schöneren",
+   "tags": [
+    "comparative",
+    "definite",
+    "genitive",
+    "includes-article",
+    "neuter",
+    "singular",
+    "weak"
+   ]
+  },
+  {
+   "form": "der schöneren",
+   "tags": [
+    "comparative",
+    "definite",
+    "genitive",
+    "includes-article",
+    "plural",
+    "weak"
+   ]
+  },
+  {
+   "form": "dem schöneren",
+   "tags": [
+    "comparative",
+    "dative",
+    "definite",
+    "includes-article",
+    "masculine",
+    "singular",
+    "weak"
+   ]
+  },
+  {
+   "form": "der schöneren",
+   "tags": [
+    "comparative",
+    "dative",
+    "definite",
+    "feminine",
+    "includes-article",
+    "singular",
+    "weak"
+   ]
+  },
+  {
+   "form": "dem schöneren",
+   "tags": [
+    "comparative",
+    "dative",
+    "definite",
+    "includes-article",
+    "neuter",
+    "singular",
+    "weak"
+   ]
+  },
+  {
+   "form": "den schöneren",
+   "tags": [
+    "comparative",
+    "dative",
+    "definite",
+    "includes-article",
+    "plural",
+    "weak"
+   ]
+  },
+  {
+   "form": "den schöneren",
+   "tags": [
+    "accusative",
+    "comparative",
+    "definite",
+    "includes-article",
+    "masculine",
+    "singular",
+    "weak"
+   ]
+  },
+  {
+   "form": "die schönere",
+   "tags": [
+    "accusative",
+    "comparative",
+    "definite",
+    "feminine",
+    "includes-article",
+    "singular",
+    "weak"
+   ]
+  },
+  {
+   "form": "das schönere",
+   "tags": [
+    "accusative",
+    "comparative",
+    "definite",
+    "includes-article",
+    "neuter",
+    "singular",
+    "weak"
+   ]
+  },
+  {
+   "form": "die schöneren",
+   "tags": [
+    "accusative",
+    "comparative",
+    "definite",
+    "includes-article",
+    "plural",
+    "weak"
+   ]
+  },
+  {
+   "form": "ein schönerer",
+   "tags": [
+    "comparative",
+    "includes-article",
+    "indefinite",
+    "masculine",
+    "mixed",
+    "nominative",
+    "singular"
+   ]
+  },
+  {
+   "form": "eine schönere",
+   "tags": [
+    "comparative",
+    "feminine",
+    "includes-article",
+    "indefinite",
+    "mixed",
+    "nominative",
+    "singular"
+   ]
+  },
+  {
+   "form": "ein schöneres",
+   "tags": [
+    "comparative",
+    "includes-article",
+    "indefinite",
+    "mixed",
+    "neuter",
+    "nominative",
+    "singular"
+   ]
+  },
+  {
+   "form": "schöneren",
+   "tags": [
+    "comparative",
+    "indefinite",
+    "mixed",
+    "nominative",
+    "plural"
+   ]
+  },
+  {
+   "form": "keine schöneren",
+   "tags": [
+    "comparative",
+    "includes-article",
+    "indefinite",
+    "mixed",
+    "negative",
+    "nominative",
+    "plural"
+   ]
+  },
+  {
+   "form": "eines schöneren",
+   "tags": [
+    "comparative",
+    "genitive",
+    "includes-article",
+    "indefinite",
+    "masculine",
+    "mixed",
+    "singular"
+   ]
+  },
+  {
+   "form": "einer schöneren",
+   "tags": [
+    "comparative",
+    "feminine",
+    "genitive",
+    "includes-article",
+    "indefinite",
+    "mixed",
+    "singular"
+   ]
+  },
+  {
+   "form": "eines schöneren",
+   "tags": [
+    "comparative",
+    "genitive",
+    "includes-article",
+    "indefinite",
+    "mixed",
+    "neuter",
+    "singular"
+   ]
+  },
+  {
+   "form": "schöneren",
+   "tags": [
+    "comparative",
+    "genitive",
+    "indefinite",
+    "mixed",
+    "plural"
+   ]
+  },
+  {
+   "form": "keiner schöneren",
+   "tags": [
+    "comparative",
+    "genitive",
+    "includes-article",
+    "indefinite",
+    "mixed",
+    "negative",
+    "plural"
+   ]
+  },
+  {
+   "form": "einem schöneren",
+   "tags": [
+    "comparative",
+    "dative",
+    "includes-article",
+    "indefinite",
+    "masculine",
+    "mixed",
+    "singular"
+   ]
+  },
+  {
+   "form": "einer schöneren",
+   "tags": [
+    "comparative",
+    "dative",
+    "feminine",
+    "includes-article",
+    "indefinite",
+    "mixed",
+    "singular"
+   ]
+  },
+  {
+   "form": "einem schöneren",
+   "tags": [
+    "comparative",
+    "dative",
+    "includes-article",
+    "indefinite",
+    "mixed",
+    "neuter",
+    "singular"
+   ]
+  },
+  {
+   "form": "schöneren",
+   "tags": [
+    "comparative",
+    "dative",
+    "indefinite",
+    "mixed",
+    "plural"
+   ]
+  },
+  {
+   "form": "keinen schöneren",
+   "tags": [
+    "comparative",
+    "dative",
+    "includes-article",
+    "indefinite",
+    "mixed",
+    "negative",
+    "plural"
+   ]
+  },
+  {
+   "form": "einen schöneren",
+   "tags": [
+    "accusative",
+    "comparative",
+    "includes-article",
+    "indefinite",
+    "masculine",
+    "mixed",
+    "singular"
+   ]
+  },
+  {
+   "form": "eine schönere",
+   "tags": [
+    "accusative",
+    "comparative",
+    "feminine",
+    "includes-article",
+    "indefinite",
+    "mixed",
+    "singular"
+   ]
+  },
+  {
+   "form": "ein schöneres",
+   "tags": [
+    "accusative",
+    "comparative",
+    "includes-article",
+    "indefinite",
+    "mixed",
+    "neuter",
+    "singular"
+   ]
+  },
+  {
+   "form": "schöneren",
+   "tags": [
+    "accusative",
+    "comparative",
+    "indefinite",
+    "mixed",
+    "plural"
+   ]
+  },
+  {
+   "form": "keine schöneren",
+   "tags": [
+    "accusative",
+    "comparative",
+    "includes-article",
+    "indefinite",
+    "mixed",
+    "negative",
+    "plural"
+   ]
+  },
+  {
+   "form": "am schönsten",
+   "tags": [
+    "masculine",
+    "predicative",
+    "singular",
+    "superlative"
+   ]
+  },
+  {
+   "form": "am schönsten",
+   "tags": [
+    "feminine",
+    "predicative",
+    "singular",
+    "superlative"
+   ]
+  },
+  {
+   "form": "am schönsten",
+   "tags": [
+    "neuter",
+    "predicative",
+    "singular",
+    "superlative"
+   ]
+  },
+  {
+   "form": "am schönsten",
+   "tags": [
+    "plural",
+    "predicative",
+    "superlative"
+   ]
+  },
+  {
+   "form": "schönster",
+   "tags": [
+    "masculine",
+    "nominative",
+    "singular",
+    "strong",
+    "superlative",
+    "without-article"
+   ]
+  },
+  {
+   "form": "schönste",
+   "tags": [
+    "feminine",
+    "nominative",
+    "singular",
+    "strong",
+    "superlative",
+    "without-article"
+   ]
+  },
+  {
+   "form": "schönstes",
+   "tags": [
+    "neuter",
+    "nominative",
+    "singular",
+    "strong",
+    "superlative",
+    "without-article"
+   ]
+  },
+  {
+   "form": "schönste",
+   "tags": [
+    "nominative",
+    "plural",
+    "strong",
+    "superlative",
+    "without-article"
+   ]
+  },
+  {
+   "form": "schönsten",
+   "tags": [
+    "genitive",
+    "masculine",
+    "singular",
+    "strong",
+    "superlative",
+    "without-article"
+   ]
+  },
+  {
+   "form": "schönster",
+   "tags": [
+    "feminine",
+    "genitive",
+    "singular",
+    "strong",
+    "superlative",
+    "without-article"
+   ]
+  },
+  {
+   "form": "schönsten",
+   "tags": [
+    "genitive",
+    "neuter",
+    "singular",
+    "strong",
+    "superlative",
+    "without-article"
+   ]
+  },
+  {
+   "form": "schönster",
+   "tags": [
+    "genitive",
+    "plural",
+    "strong",
+    "superlative",
+    "without-article"
+   ]
+  },
+  {
+   "form": "schönstem",
+   "tags": [
+    "dative",
+    "masculine",
+    "singular",
+    "strong",
+    "superlative",
+    "without-article"
+   ]
+  },
+  {
+   "form": "schönster",
+   "tags": [
+    "dative",
+    "feminine",
+    "singular",
+    "strong",
+    "superlative",
+    "without-article"
+   ]
+  },
+  {
+   "form": "schönstem",
+   "tags": [
+    "dative",
+    "neuter",
+    "singular",
+    "strong",
+    "superlative",
+    "without-article"
+   ]
+  },
+  {
+   "form": "schönsten",
+   "tags": [
+    "dative",
+    "plural",
+    "strong",
+    "superlative",
+    "without-article"
+   ]
+  },
+  {
+   "form": "schönsten",
+   "tags": [
+    "accusative",
+    "masculine",
+    "singular",
+    "strong",
+    "superlative",
+    "without-article"
+   ]
+  },
+  {
+   "form": "schönste",
+   "tags": [
+    "accusative",
+    "feminine",
+    "singular",
+    "strong",
+    "superlative",
+    "without-article"
+   ]
+  },
+  {
+   "form": "schönstes",
+   "tags": [
+    "accusative",
+    "neuter",
+    "singular",
+    "strong",
+    "superlative",
+    "without-article"
+   ]
+  },
+  {
+   "form": "schönste",
+   "tags": [
+    "accusative",
+    "plural",
+    "strong",
+    "superlative",
+    "without-article"
+   ]
+  },
+  {
+   "form": "der schönste",
+   "tags": [
+    "definite",
+    "includes-article",
+    "masculine",
+    "nominative",
+    "singular",
+    "superlative",
+    "weak"
+   ]
+  },
+  {
+   "form": "die schönste",
+   "tags": [
+    "definite",
+    "feminine",
+    "includes-article",
+    "nominative",
+    "singular",
+    "superlative",
+    "weak"
+   ]
+  },
+  {
+   "form": "das schönste",
+   "tags": [
+    "definite",
+    "includes-article",
+    "neuter",
+    "nominative",
+    "singular",
+    "superlative",
+    "weak"
+   ]
+  },
+  {
+   "form": "die schönsten",
+   "tags": [
+    "definite",
+    "includes-article",
+    "nominative",
+    "plural",
+    "superlative",
+    "weak"
+   ]
+  },
+  {
+   "form": "des schönsten",
+   "tags": [
+    "definite",
+    "genitive",
+    "includes-article",
+    "masculine",
+    "singular",
+    "superlative",
+    "weak"
+   ]
+  },
+  {
+   "form": "der schönsten",
+   "tags": [
+    "definite",
+    "feminine",
+    "genitive",
+    "includes-article",
+    "singular",
+    "superlative",
+    "weak"
+   ]
+  },
+  {
+   "form": "des schönsten",
+   "tags": [
+    "definite",
+    "genitive",
+    "includes-article",
+    "neuter",
+    "singular",
+    "superlative",
+    "weak"
+   ]
+  },
+  {
+   "form": "der schönsten",
+   "tags": [
+    "definite",
+    "genitive",
+    "includes-article",
+    "plural",
+    "superlative",
+    "weak"
+   ]
+  },
+  {
+   "form": "dem schönsten",
+   "tags": [
+    "dative",
+    "definite",
+    "includes-article",
+    "masculine",
+    "singular",
+    "superlative",
+    "weak"
+   ]
+  },
+  {
+   "form": "der schönsten",
+   "tags": [
+    "dative",
+    "definite",
+    "feminine",
+    "includes-article",
+    "singular",
+    "superlative",
+    "weak"
+   ]
+  },
+  {
+   "form": "dem schönsten",
+   "tags": [
+    "dative",
+    "definite",
+    "includes-article",
+    "neuter",
+    "singular",
+    "superlative",
+    "weak"
+   ]
+  },
+  {
+   "form": "den schönsten",
+   "tags": [
+    "dative",
+    "definite",
+    "includes-article",
+    "plural",
+    "superlative",
+    "weak"
+   ]
+  },
+  {
+   "form": "den schönsten",
+   "tags": [
+    "accusative",
+    "definite",
+    "includes-article",
+    "masculine",
+    "singular",
+    "superlative",
+    "weak"
+   ]
+  },
+  {
+   "form": "die schönste",
+   "tags": [
+    "accusative",
+    "definite",
+    "feminine",
+    "includes-article",
+    "singular",
+    "superlative",
+    "weak"
+   ]
+  },
+  {
+   "form": "das schönste",
+   "tags": [
+    "accusative",
+    "definite",
+    "includes-article",
+    "neuter",
+    "singular",
+    "superlative",
+    "weak"
+   ]
+  },
+  {
+   "form": "die schönsten",
+   "tags": [
+    "accusative",
+    "definite",
+    "includes-article",
+    "plural",
+    "superlative",
+    "weak"
+   ]
+  },
+  {
+   "form": "ein schönster",
+   "tags": [
+    "includes-article",
+    "indefinite",
+    "masculine",
+    "mixed",
+    "nominative",
+    "singular",
+    "superlative"
+   ]
+  },
+  {
+   "form": "eine schönste",
+   "tags": [
+    "feminine",
+    "includes-article",
+    "indefinite",
+    "mixed",
+    "nominative",
+    "singular",
+    "superlative"
+   ]
+  },
+  {
+   "form": "ein schönstes",
+   "tags": [
+    "includes-article",
+    "indefinite",
+    "mixed",
+    "neuter",
+    "nominative",
+    "singular",
+    "superlative"
+   ]
+  },
+  {
+   "form": "schönsten",
+   "tags": [
+    "indefinite",
+    "mixed",
+    "nominative",
+    "plural",
+    "superlative"
+   ]
+  },
+  {
+   "form": "keine schönsten",
+   "tags": [
+    "includes-article",
+    "indefinite",
+    "mixed",
+    "negative",
+    "nominative",
+    "plural",
+    "superlative"
+   ]
+  },
+  {
+   "form": "eines schönsten",
+   "tags": [
+    "genitive",
+    "includes-article",
+    "indefinite",
+    "masculine",
+    "mixed",
+    "singular",
+    "superlative"
+   ]
+  },
+  {
+   "form": "einer schönsten",
+   "tags": [
+    "feminine",
+    "genitive",
+    "includes-article",
+    "indefinite",
+    "mixed",
+    "singular",
+    "superlative"
+   ]
+  },
+  {
+   "form": "eines schönsten",
+   "tags": [
+    "genitive",
+    "includes-article",
+    "indefinite",
+    "mixed",
+    "neuter",
+    "singular",
+    "superlative"
+   ]
+  },
+  {
+   "form": "schönsten",
+   "tags": [
+    "genitive",
+    "indefinite",
+    "mixed",
+    "plural",
+    "superlative"
+   ]
+  },
+  {
+   "form": "keiner schönsten",
+   "tags": [
+    "genitive",
+    "includes-article",
+    "indefinite",
+    "mixed",
+    "negative",
+    "plural",
+    "superlative"
+   ]
+  },
+  {
+   "form": "einem schönsten",
+   "tags": [
+    "dative",
+    "includes-article",
+    "indefinite",
+    "masculine",
+    "mixed",
+    "singular",
+    "superlative"
+   ]
+  },
+  {
+   "form": "einer schönsten",
+   "tags": [
+    "dative",
+    "feminine",
+    "includes-article",
+    "indefinite",
+    "mixed",
+    "singular",
+    "superlative"
+   ]
+  },
+  {
+   "form": "einem schönsten",
+   "tags": [
+    "dative",
+    "includes-article",
+    "indefinite",
+    "mixed",
+    "neuter",
+    "singular",
+    "superlative"
+   ]
+  },
+  {
+   "form": "schönsten",
+   "tags": [
+    "dative",
+    "indefinite",
+    "mixed",
+    "plural",
+    "superlative"
+   ]
+  },
+  {
+   "form": "keinen schönsten",
+   "tags": [
+    "dative",
+    "includes-article",
+    "indefinite",
+    "mixed",
+    "negative",
+    "plural",
+    "superlative"
+   ]
+  },
+  {
+   "form": "einen schönsten",
+   "tags": [
+    "accusative",
+    "includes-article",
+    "indefinite",
+    "masculine",
+    "mixed",
+    "singular",
+    "superlative"
+   ]
+  },
+  {
+   "form": "eine schönste",
+   "tags": [
+    "accusative",
+    "feminine",
+    "includes-article",
+    "indefinite",
+    "mixed",
+    "singular",
+    "superlative"
+   ]
+  },
+  {
+   "form": "ein schönstes",
+   "tags": [
+    "accusative",
+    "includes-article",
+    "indefinite",
+    "mixed",
+    "neuter",
+    "singular",
+    "superlative"
+   ]
+  },
+  {
+   "form": "schönsten",
+   "tags": [
+    "accusative",
+    "indefinite",
+    "mixed",
+    "plural",
+    "superlative"
+   ]
+  },
+  {
+   "form": "keine schönsten",
+   "tags": [
+    "accusative",
+    "includes-article",
+    "indefinite",
+    "mixed",
+    "negative",
+    "plural",
+    "superlative"
+   ]
+  }
+ ]
+}

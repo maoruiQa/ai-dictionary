@@ -1,0 +1,554 @@
+{
+ "headword": "parler",
+ "lang": "fr",
+ "glossLang": "en",
+ "pos": "verb",
+ "tags": [
+  "aux:avoir"
+ ],
+ "forms": [
+  {
+   "form": "parler",
+   "tags": [
+    "infinitive"
+   ]
+  },
+  {
+   "form": "avoir + past participle",
+   "tags": [
+    "infinitive",
+    "multiword-construction"
+   ]
+  },
+  {
+   "form": "parlant",
+   "tags": [
+    "gerund",
+    "participle",
+    "present"
+   ]
+  },
+  {
+   "form": "ayant + past participle",
+   "tags": [
+    "gerund",
+    "multiword-construction",
+    "participle",
+    "present"
+   ]
+  },
+  {
+   "form": "parlé",
+   "tags": [
+    "participle",
+    "past"
+   ]
+  },
+  {
+   "form": "parle",
+   "tags": [
+    "first-person",
+    "indicative",
+    "present",
+    "singular"
+   ]
+  },
+  {
+   "form": "paʁl",
+   "tags": [
+    "first-person",
+    "indicative",
+    "present",
+    "singular"
+   ]
+  },
+  {
+   "form": "parles",
+   "tags": [
+    "indicative",
+    "present",
+    "second-person",
+    "singular"
+   ]
+  },
+  {
+   "form": "parle",
+   "tags": [
+    "indicative",
+    "present",
+    "singular",
+    "third-person"
+   ]
+  },
+  {
+   "form": "parlons",
+   "tags": [
+    "first-person",
+    "indicative",
+    "plural",
+    "present"
+   ]
+  },
+  {
+   "form": "parlez",
+   "tags": [
+    "indicative",
+    "plural",
+    "present",
+    "second-person"
+   ]
+  },
+  {
+   "form": "parlent",
+   "tags": [
+    "indicative",
+    "plural",
+    "present",
+    "third-person"
+   ]
+  },
+  {
+   "form": "parlais",
+   "tags": [
+    "first-person",
+    "imperfect",
+    "indicative",
+    "singular"
+   ]
+  },
+  {
+   "form": "parlais",
+   "tags": [
+    "imperfect",
+    "indicative",
+    "second-person",
+    "singular"
+   ]
+  },
+  {
+   "form": "parlait",
+   "tags": [
+    "imperfect",
+    "indicative",
+    "singular",
+    "third-person"
+   ]
+  },
+  {
+   "form": "parlions",
+   "tags": [
+    "first-person",
+    "imperfect",
+    "indicative",
+    "plural"
+   ]
+  },
+  {
+   "form": "parliez",
+   "tags": [
+    "imperfect",
+    "indicative",
+    "plural",
+    "second-person"
+   ]
+  },
+  {
+   "form": "parlaient",
+   "tags": [
+    "imperfect",
+    "indicative",
+    "plural",
+    "third-person"
+   ]
+  },
+  {
+   "form": "parlai",
+   "tags": [
+    "first-person",
+    "historic",
+    "indicative",
+    "past",
+    "singular"
+   ]
+  },
+  {
+   "form": "parlas",
+   "tags": [
+    "historic",
+    "indicative",
+    "past",
+    "second-person",
+    "singular"
+   ]
+  },
+  {
+   "form": "parla",
+   "tags": [
+    "historic",
+    "indicative",
+    "past",
+    "singular",
+    "third-person"
+   ]
+  },
+  {
+   "form": "parlâmes",
+   "tags": [
+    "first-person",
+    "historic",
+    "indicative",
+    "past",
+    "plural"
+   ]
+  },
+  {
+   "form": "parlâtes",
+   "tags": [
+    "historic",
+    "indicative",
+    "past",
+    "plural",
+    "second-person"
+   ]
+  },
+  {
+   "form": "parlèrent",
+   "tags": [
+    "historic",
+    "indicative",
+    "past",
+    "plural",
+    "third-person"
+   ]
+  },
+  {
+   "form": "parlerai",
+   "tags": [
+    "first-person",
+    "future",
+    "indicative",
+    "singular"
+   ]
+  },
+  {
+   "form": "parleras",
+   "tags": [
+    "future",
+    "indicative",
+    "second-person",
+    "singular"
+   ]
+  },
+  {
+   "form": "parlera",
+   "tags": [
+    "future",
+    "indicative",
+    "singular",
+    "third-person"
+   ]
+  },
+  {
+   "form": "parlerons",
+   "tags": [
+    "first-person",
+    "future",
+    "indicative",
+    "plural"
+   ]
+  },
+  {
+   "form": "parlerez",
+   "tags": [
+    "future",
+    "indicative",
+    "plural",
+    "second-person"
+   ]
+  },
+  {
+   "form": "parleront",
+   "tags": [
+    "future",
+    "indicative",
+    "plural",
+    "third-person"
+   ]
+  },
+  {
+   "form": "parlerais",
+   "tags": [
+    "conditional",
+    "first-person",
+    "singular"
+   ]
+  },
+  {
+   "form": "parlerais",
+   "tags": [
+    "conditional",
+    "second-person",
+    "singular"
+   ]
+  },
+  {
+   "form": "parlerait",
+   "tags": [
+    "conditional",
+    "singular",
+    "third-person"
+   ]
+  },
+  {
+   "form": "parlerions",
+   "tags": [
+    "conditional",
+    "first-person",
+    "plural"
+   ]
+  },
+  {
+   "form": "parleriez",
+   "tags": [
+    "conditional",
+    "plural",
+    "second-person"
+   ]
+  },
+  {
+   "form": "parleraient",
+   "tags": [
+    "conditional",
+    "plural",
+    "third-person"
+   ]
+  },
+  {
+   "form": "present indicative of avoir + past participle",
+   "tags": [
+    "indicative",
+    "multiword-construction",
+    "perfect",
+    "present"
+   ]
+  },
+  {
+   "form": "imperfect indicative of avoir + past participle",
+   "tags": [
+    "indicative",
+    "multiword-construction",
+    "pluperfect"
+   ]
+  },
+  {
+   "form": "past historic of avoir + past participle",
+   "tags": [
+    "anterior",
+    "indicative",
+    "multiword-construction",
+    "past"
+   ]
+  },
+  {
+   "form": "future of avoir + past participle",
+   "tags": [
+    "future",
+    "indicative",
+    "multiword-construction",
+    "perfect"
+   ]
+  },
+  {
+   "form": "conditional of avoir + past participle",
+   "tags": [
+    "conditional",
+    "multiword-construction",
+    "perfect"
+   ]
+  },
+  {
+   "form": "parle",
+   "tags": [
+    "first-person",
+    "present",
+    "singular",
+    "subjunctive"
+   ]
+  },
+  {
+   "form": "paʁl",
+   "tags": [
+    "first-person",
+    "present",
+    "singular",
+    "subjunctive"
+   ]
+  },
+  {
+   "form": "parles",
+   "tags": [
+    "present",
+    "second-person",
+    "singular",
+    "subjunctive"
+   ]
+  },
+  {
+   "form": "parle",
+   "tags": [
+    "present",
+    "singular",
+    "subjunctive",
+    "third-person"
+   ]
+  },
+  {
+   "form": "parlions",
+   "tags": [
+    "first-person",
+    "plural",
+    "present",
+    "subjunctive"
+   ]
+  },
+  {
+   "form": "parliez",
+   "tags": [
+    "plural",
+    "present",
+    "second-person",
+    "subjunctive"
+   ]
+  },
+  {
+   "form": "parlent",
+   "tags": [
+    "plural",
+    "present",
+    "subjunctive",
+    "third-person"
+   ]
+  },
+  {
+   "form": "parlasse",
+   "tags": [
+    "first-person",
+    "imperfect",
+    "singular",
+    "subjunctive"
+   ]
+  },
+  {
+   "form": "parlasses",
+   "tags": [
+    "imperfect",
+    "second-person",
+    "singular",
+    "subjunctive"
+   ]
+  },
+  {
+   "form": "parlât",
+   "tags": [
+    "imperfect",
+    "singular",
+    "subjunctive",
+    "third-person"
+   ]
+  },
+  {
+   "form": "parlassions",
+   "tags": [
+    "first-person",
+    "imperfect",
+    "plural",
+    "subjunctive"
+   ]
+  },
+  {
+   "form": "parlassiez",
+   "tags": [
+    "imperfect",
+    "plural",
+    "second-person",
+    "subjunctive"
+   ]
+  },
+  {
+   "form": "parlassent",
+   "tags": [
+    "imperfect",
+    "plural",
+    "subjunctive",
+    "third-person"
+   ]
+  },
+  {
+   "form": "present subjunctive of avoir + past participle",
+   "tags": [
+    "multiword-construction",
+    "past",
+    "subjunctive"
+   ]
+  },
+  {
+   "form": "imperfect subjunctive of avoir + past participle",
+   "tags": [
+    "multiword-construction",
+    "pluperfect",
+    "subjunctive"
+   ]
+  },
+  {
+   "form": "parle",
+   "tags": [
+    "imperative",
+    "second-person",
+    "singular"
+   ]
+  },
+  {
+   "form": "parlons",
+   "tags": [
+    "first-person",
+    "imperative",
+    "plural"
+   ]
+  },
+  {
+   "form": "parlez",
+   "tags": [
+    "imperative",
+    "plural",
+    "second-person"
+   ]
+  },
+  {
+   "form": "simple imperative of avoir + past participle",
+   "tags": [
+    "imperative",
+    "multiword-construction",
+    "second-person",
+    "singular"
+   ]
+  },
+  {
+   "form": "simple imperative of avoir + past participle",
+   "tags": [
+    "first-person",
+    "imperative",
+    "multiword-construction",
+    "plural"
+   ]
+  },
+  {
+   "form": "simple imperative of avoir + past participle",
+   "tags": [
+    "imperative",
+    "multiword-construction",
+    "plural",
+    "second-person"
+   ]
+  }
+ ]
+}

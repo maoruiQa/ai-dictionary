@@ -1,0 +1,12 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <!-- open book -->
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M30,38 C38,34 46,34 53,38 L53,74 C46,70 38,70 30,74 Z"/>
+    <path android:fillColor="#DBEAFE"
+        android:pathData="M55,38 C62,34 70,34 78,38 L78,74 C70,70 62,70 55,74 Z"/>
+    <!-- spark (AI) -->
+    <path android:fillColor="#FBBF24"
+        android:pathData="M66,44 L68,50 L74,52 L68,54 L66,60 L64,54 L58,52 L64,50 Z"/>
+</vector>

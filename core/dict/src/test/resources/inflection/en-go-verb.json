@@ -1,0 +1,232 @@
+{
+ "headword": "go",
+ "lang": "en",
+ "glossLang": "en",
+ "pos": "verb",
+ "forms": [
+  {
+   "form": "goes",
+   "tags": [
+    "present",
+    "singular",
+    "third-person"
+   ]
+  },
+  {
+   "form": "going",
+   "tags": [
+    "participle",
+    "present"
+   ]
+  },
+  {
+   "form": "went",
+   "tags": [
+    "past"
+   ]
+  },
+  {
+   "form": "yode",
+   "tags": [
+    "obsolete",
+    "past"
+   ]
+  },
+  {
+   "form": "goed",
+   "tags": [
+    "nonstandard",
+    "past"
+   ]
+  },
+  {
+   "form": "gone",
+   "tags": [
+    "participle",
+    "past"
+   ]
+  },
+  {
+   "form": "went",
+   "tags": [
+    "nonstandard",
+    "participle",
+    "past"
+   ]
+  },
+  {
+   "form": "go",
+   "tags": [
+    "infinitive"
+   ]
+  },
+  {
+   "form": "go",
+   "tags": [
+    "first-person",
+    "present",
+    "singular"
+   ]
+  },
+  {
+   "form": "went",
+   "tags": [
+    "first-person",
+    "past",
+    "singular"
+   ]
+  },
+  {
+   "form": "yode",
+   "tags": [
+    "archaic",
+    "first-person",
+    "past",
+    "singular"
+   ]
+  },
+  {
+   "form": "go",
+   "tags": [
+    "present",
+    "second-person",
+    "singular"
+   ]
+  },
+  {
+   "form": "goest",
+   "tags": [
+    "archaic",
+    "present",
+    "second-person",
+    "singular"
+   ]
+  },
+  {
+   "form": "went",
+   "tags": [
+    "past",
+    "second-person",
+    "singular"
+   ]
+  },
+  {
+   "form": "yode",
+   "tags": [
+    "archaic",
+    "past",
+    "second-person",
+    "singular"
+   ]
+  },
+  {
+   "form": "wentest",
+   "tags": [
+    "archaic",
+    "past",
+    "second-person",
+    "singular"
+   ]
+  },
+  {
+   "form": "goeth",
+   "tags": [
+    "archaic",
+    "present",
+    "singular",
+    "third-person"
+   ]
+  },
+  {
+   "form": "went",
+   "tags": [
+    "past",
+    "singular",
+    "third-person"
+   ]
+  },
+  {
+   "form": "yode",
+   "tags": [
+    "archaic",
+    "past",
+    "singular",
+    "third-person"
+   ]
+  },
+  {
+   "form": "go",
+   "tags": [
+    "plural",
+    "present"
+   ]
+  },
+  {
+   "form": "went",
+   "tags": [
+    "past",
+    "plural"
+   ]
+  },
+  {
+   "form": "yode",
+   "tags": [
+    "archaic",
+    "past",
+    "plural"
+   ]
+  },
+  {
+   "form": "go",
+   "tags": [
+    "present",
+    "subjunctive"
+   ]
+  },
+  {
+   "form": "went",
+   "tags": [
+    "past",
+    "subjunctive"
+   ]
+  },
+  {
+   "form": "yode",
+   "tags": [
+    "archaic",
+    "past",
+    "subjunctive"
+   ]
+  },
+  {
+   "form": "go",
+   "tags": [
+    "imperative",
+    "present"
+   ]
+  },
+  {
+   "form": "goand",
+   "tags": [
+    "archaic",
+    "participle",
+    "present"
+   ]
+  },
+  {
+   "form": "yode",
+   "tags": [
+    "archaic",
+    "participle",
+    "past"
+   ]
+  },
+  {
+   "form": "gan",
+   "tags": [
+    "alternative",
+    "Northumbria"
+   ]
+  }
+ ]
+}

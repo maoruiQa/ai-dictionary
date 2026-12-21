@@ -1,0 +1,69 @@
+package dev.aidict.app
+
+import android.content.Context
+import dev.aidict.app.ai.AiManager
+import dev.aidict.app.data.PackManager
+import dev.aidict.app.data.SecretStore
+import dev.aidict.app.data.SettingsRepository
+import dev.aidict.app.data.SyncStoreImpl
+import dev.aidict.app.data.UserData
+import dev.aidict.app.speech.Speaker
+import dev.aidict.data.AppDatabase
+import dev.aidict.dict.LookupEngine
+import dev.aidict.dict.PackRegistry
+import dev.aidict.online.NetworkProbe
+import dev.aidict.sync.GitHubRepoConfig
+import dev.aidict.sync.GitHubSync
+import kotlinx.coroutines.CoroutineScope
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.SupervisorJob
+import kotlinx.coroutines.launch
+import kotlinx.coroutines.runBlocking
+import java.io.File
+import java.util.UUID
+
+/** 手动依赖注入：整个应用共享的单例。 */
+class AppContainer(val context: Context) {
+    val scope = CoroutineScope(SupervisorJob() + Dispatchers.Default)
+    val settings = SettingsRepository(context, scope)
+    val secrets = SecretStore(context)
+    val probe = NetworkProbe()
+
+    val packDir = File(context.filesDir, "packs")
+    val registry = PackRegistry(packDir)
+    val packs = PackManager(context, settings, registry, packDir).also { it.applySettings() }
+    val lookup = LookupService(LookupEngine(registry), settings)
+
+    val db = AppDatabase.create(context)
+    val user: UserData = UserData(db, runBlocking { deviceId() })
+
+    val ai = AiManager(context, settings, secrets, probe)
+    val speaker = Speaker(context)
+
+    private suspend fun deviceId(): String {
+        val kv = db.kv()
+        kv.get("device_id")?.let { return it }
+        val id = UUID.randomUUID().toString().take(8)
+        kv.put(dev.aidict.data.KvEntity("device_id", id))
+        return id
+    }
+
+    fun syncClient(): GitHubSync? {
+        val s = settings.current
+        val token = secrets.get(SecretStore.GITHUB_TOKEN) ?: return null
+        if (s.syncOwner.isBlank() || s.syncRepo.isBlank()) return null
+        return GitHubSync(GitHubRepoConfig(s.syncOwner, s.syncRepo, token), SyncStoreImpl(user), user.hlc)
+    }
+
+    /** DownloadWorker 完成后回调：刷新词库或模型列表。 */
+    fun onDownloadFinished(kind: String?, file: File) {
+        scope.launch {
+            when (kind) {
+                PackManager.KIND -> packs.reload()
+                AiManager.KIND -> ai.refresh()
+            }
+        }
+    }
+}
+
+val Context.container: AppContainer get() = (applicationContext as AiDictApp).container

@@ -1,0 +1,1498 @@
+{
+ "headword": "ir",
+ "lang": "es",
+ "glossLang": "en",
+ "pos": "verb",
+ "tags": [
+  "conj:irregular"
+ ],
+ "forms": [
+  {
+   "form": "voy",
+   "tags": [
+    "first-person",
+    "present",
+    "singular"
+   ]
+  },
+  {
+   "form": "fui",
+   "tags": [
+    "first-person",
+    "preterite",
+    "singular"
+   ]
+  },
+  {
+   "form": "ido",
+   "tags": [
+    "participle",
+    "past"
+   ]
+  },
+  {
+   "form": "ir",
+   "tags": [
+    "infinitive"
+   ]
+  },
+  {
+   "form": "yendo",
+   "tags": [
+    "gerund"
+   ]
+  },
+  {
+   "form": "ido",
+   "tags": [
+    "masculine",
+    "participle",
+    "past",
+    "singular"
+   ]
+  },
+  {
+   "form": "ida",
+   "tags": [
+    "feminine",
+    "participle",
+    "past",
+    "singular"
+   ]
+  },
+  {
+   "form": "idos",
+   "tags": [
+    "masculine",
+    "participle",
+    "past",
+    "plural"
+   ]
+  },
+  {
+   "form": "idas",
+   "tags": [
+    "feminine",
+    "participle",
+    "past",
+    "plural"
+   ]
+  },
+  {
+   "form": "voy",
+   "tags": [
+    "first-person",
+    "indicative",
+    "present",
+    "singular"
+   ]
+  },
+  {
+   "form": "vas",
+   "tags": [
+    "indicative",
+    "present",
+    "second-person",
+    "singular"
+   ]
+  },
+  {
+   "form": "va",
+   "tags": [
+    "indicative",
+    "present",
+    "singular",
+    "third-person"
+   ]
+  },
+  {
+   "form": "vamos",
+   "tags": [
+    "first-person",
+    "indicative",
+    "plural",
+    "present"
+   ]
+  },
+  {
+   "form": "vais",
+   "tags": [
+    "indicative",
+    "plural",
+    "present",
+    "second-person"
+   ]
+  },
+  {
+   "form": "van",
+   "tags": [
+    "indicative",
+    "plural",
+    "present",
+    "third-person"
+   ]
+  },
+  {
+   "form": "iba",
+   "tags": [
+    "first-person",
+    "imperfect",
+    "indicative",
+    "singular"
+   ]
+  },
+  {
+   "form": "ibas",
+   "tags": [
+    "imperfect",
+    "indicative",
+    "second-person",
+    "singular"
+   ]
+  },
+  {
+   "form": "iba",
+   "tags": [
+    "imperfect",
+    "indicative",
+    "singular",
+    "third-person"
+   ]
+  },
+  {
+   "form": "íbamos",
+   "tags": [
+    "first-person",
+    "imperfect",
+    "indicative",
+    "plural"
+   ]
+  },
+  {
+   "form": "ibais",
+   "tags": [
+    "imperfect",
+    "indicative",
+    "plural",
+    "second-person"
+   ]
+  },
+  {
+   "form": "iban",
+   "tags": [
+    "imperfect",
+    "indicative",
+    "plural",
+    "third-person"
+   ]
+  },
+  {
+   "form": "fui",
+   "tags": [
+    "first-person",
+    "indicative",
+    "preterite",
+    "singular"
+   ]
+  },
+  {
+   "form": "fuiste",
+   "tags": [
+    "indicative",
+    "preterite",
+    "second-person",
+    "singular"
+   ]
+  },
+  {
+   "form": "fue",
+   "tags": [
+    "indicative",
+    "preterite",
+    "singular",
+    "third-person"
+   ]
+  },
+  {
+   "form": "fuimos",
+   "tags": [
+    "first-person",
+    "indicative",
+    "plural",
+    "preterite"
+   ]
+  },
+  {
+   "form": "fuisteis",
+   "tags": [
+    "indicative",
+    "plural",
+    "preterite",
+    "second-person"
+   ]
+  },
+  {
+   "form": "fueron",
+   "tags": [
+    "indicative",
+    "plural",
+    "preterite",
+    "third-person"
+   ]
+  },
+  {
+   "form": "iré",
+   "tags": [
+    "first-person",
+    "future",
+    "indicative",
+    "singular"
+   ]
+  },
+  {
+   "form": "irás",
+   "tags": [
+    "future",
+    "indicative",
+    "second-person",
+    "singular"
+   ]
+  },
+  {
+   "form": "irá",
+   "tags": [
+    "future",
+    "indicative",
+    "singular",
+    "third-person"
+   ]
+  },
+  {
+   "form": "iremos",
+   "tags": [
+    "first-person",
+    "future",
+    "indicative",
+    "plural"
+   ]
+  },
+  {
+   "form": "iréis",
+   "tags": [
+    "future",
+    "indicative",
+    "plural",
+    "second-person"
+   ]
+  },
+  {
+   "form": "irán",
+   "tags": [
+    "future",
+    "indicative",
+    "plural",
+    "third-person"
+   ]
+  },
+  {
+   "form": "iría",
+   "tags": [
+    "conditional",
+    "first-person",
+    "indicative",
+    "singular"
+   ]
+  },
+  {
+   "form": "irías",
+   "tags": [
+    "conditional",
+    "indicative",
+    "second-person",
+    "singular"
+   ]
+  },
+  {
+   "form": "iría",
+   "tags": [
+    "conditional",
+    "indicative",
+    "singular",
+    "third-person"
+   ]
+  },
+  {
+   "form": "iríamos",
+   "tags": [
+    "conditional",
+    "first-person",
+    "indicative",
+    "plural"
+   ]
+  },
+  {
+   "form": "iríais",
+   "tags": [
+    "conditional",
+    "indicative",
+    "plural",
+    "second-person"
+   ]
+  },
+  {
+   "form": "irían",
+   "tags": [
+    "conditional",
+    "indicative",
+    "plural",
+    "third-person"
+   ]
+  },
+  {
+   "form": "vaya",
+   "tags": [
+    "first-person",
+    "present",
+    "singular",
+    "subjunctive"
+   ]
+  },
+  {
+   "form": "vayas",
+   "tags": [
+    "informal",
+    "present",
+    "second-person",
+    "singular",
+    "subjunctive"
+   ]
+  },
+  {
+   "form": "vayás",
+   "tags": [
+    "informal",
+    "present",
+    "second-person",
+    "singular",
+    "subjunctive",
+    "vos-form"
+   ]
+  },
+  {
+   "form": "vaya",
+   "tags": [
+    "present",
+    "singular",
+    "subjunctive",
+    "third-person"
+   ]
+  },
+  {
+   "form": "vayamos",
+   "tags": [
+    "first-person",
+    "plural",
+    "present",
+    "subjunctive"
+   ]
+  },
+  {
+   "form": "vayáis",
+   "tags": [
+    "plural",
+    "present",
+    "second-person",
+    "subjunctive"
+   ]
+  },
+  {
+   "form": "vayan",
+   "tags": [
+    "plural",
+    "present",
+    "subjunctive",
+    "third-person"
+   ]
+  },
+  {
+   "form": "fuera",
+   "tags": [
+    "first-person",
+    "imperfect",
+    "singular",
+    "subjunctive"
+   ]
+  },
+  {
+   "form": "fueras",
+   "tags": [
+    "imperfect",
+    "second-person",
+    "singular",
+    "subjunctive"
+   ]
+  },
+  {
+   "form": "fuera",
+   "tags": [
+    "imperfect",
+    "singular",
+    "subjunctive",
+    "third-person"
+   ]
+  },
+  {
+   "form": "fuéramos",
+   "tags": [
+    "first-person",
+    "imperfect",
+    "plural",
+    "subjunctive"
+   ]
+  },
+  {
+   "form": "fuerais",
+   "tags": [
+    "imperfect",
+    "plural",
+    "second-person",
+    "subjunctive"
+   ]
+  },
+  {
+   "form": "fueran",
+   "tags": [
+    "imperfect",
+    "plural",
+    "subjunctive",
+    "third-person"
+   ]
+  },
+  {
+   "form": "fuese",
+   "tags": [
+    "first-person",
+    "imperfect",
+    "imperfect-se",
+    "singular",
+    "subjunctive"
+   ]
+  },
+  {
+   "form": "fueses",
+   "tags": [
+    "imperfect",
+    "imperfect-se",
+    "second-person",
+    "singular",
+    "subjunctive"
+   ]
+  },
+  {
+   "form": "fuese",
+   "tags": [
+    "imperfect",
+    "imperfect-se",
+    "singular",
+    "subjunctive",
+    "third-person"
+   ]
+  },
+  {
+   "form": "fuésemos",
+   "tags": [
+    "first-person",
+    "imperfect",
+    "imperfect-se",
+    "plural",
+    "subjunctive"
+   ]
+  },
+  {
+   "form": "fueseis",
+   "tags": [
+    "imperfect",
+    "imperfect-se",
+    "plural",
+    "second-person",
+    "subjunctive"
+   ]
+  },
+  {
+   "form": "fuesen",
+   "tags": [
+    "imperfect",
+    "imperfect-se",
+    "plural",
+    "subjunctive",
+    "third-person"
+   ]
+  },
+  {
+   "form": "fuere",
+   "tags": [
+    "first-person",
+    "future",
+    "singular",
+    "subjunctive"
+   ]
+  },
+  {
+   "form": "fueres",
+   "tags": [
+    "future",
+    "second-person",
+    "singular",
+    "subjunctive"
+   ]
+  },
+  {
+   "form": "fuere",
+   "tags": [
+    "future",
+    "singular",
+    "subjunctive",
+    "third-person"
+   ]
+  },
+  {
+   "form": "fuéremos",
+   "tags": [
+    "first-person",
+    "future",
+    "plural",
+    "subjunctive"
+   ]
+  },
+  {
+   "form": "fuereis",
+   "tags": [
+    "future",
+    "plural",
+    "second-person",
+    "subjunctive"
+   ]
+  },
+  {
+   "form": "fueren",
+   "tags": [
+    "future",
+    "plural",
+    "subjunctive",
+    "third-person"
+   ]
+  },
+  {
+   "form": "ve",
+   "tags": [
+    "imperative",
+    "informal",
+    "second-person",
+    "singular"
+   ]
+  },
+  {
+   "form": "andá",
+   "tags": [
+    "imperative",
+    "informal",
+    "second-person",
+    "singular",
+    "vos-form"
+   ]
+  },
+  {
+   "form": "vaya",
+   "tags": [
+    "formal",
+    "imperative",
+    "second-person-semantically",
+    "singular",
+    "third-person"
+   ]
+  },
+  {
+   "form": "vaya",
+   "tags": [
+    "imperative",
+    "singular",
+    "third-person"
+   ]
+  },
+  {
+   "form": "vamos",
+   "tags": [
+    "first-person",
+    "imperative",
+    "plural"
+   ]
+  },
+  {
+   "form": "vayamos",
+   "tags": [
+    "first-person",
+    "imperative",
+    "plural"
+   ]
+  },
+  {
+   "form": "id",
+   "tags": [
+    "imperative",
+    "plural",
+    "second-person"
+   ]
+  },
+  {
+   "form": "vayan",
+   "tags": [
+    "formal",
+    "imperative",
+    "plural",
+    "second-person-semantically",
+    "third-person"
+   ]
+  },
+  {
+   "form": "vayan",
+   "tags": [
+    "imperative",
+    "plural",
+    "third-person"
+   ]
+  },
+  {
+   "form": "vayas",
+   "tags": [
+    "imperative",
+    "negative",
+    "second-person",
+    "singular"
+   ]
+  },
+  {
+   "form": "vaya",
+   "tags": [
+    "formal",
+    "imperative",
+    "negative",
+    "second-person-semantically",
+    "singular",
+    "third-person"
+   ]
+  },
+  {
+   "form": "vaya",
+   "tags": [
+    "imperative",
+    "negative",
+    "singular",
+    "third-person"
+   ]
+  },
+  {
+   "form": "vayamos",
+   "tags": [
+    "first-person",
+    "imperative",
+    "negative",
+    "plural"
+   ]
+  },
+  {
+   "form": "vayáis",
+   "tags": [
+    "imperative",
+    "negative",
+    "plural",
+    "second-person"
+   ]
+  },
+  {
+   "form": "vayan",
+   "tags": [
+    "formal",
+    "imperative",
+    "negative",
+    "plural",
+    "second-person-semantically",
+    "third-person"
+   ]
+  },
+  {
+   "form": "vayan",
+   "tags": [
+    "imperative",
+    "negative",
+    "plural",
+    "third-person"
+   ]
+  },
+  {
+   "form": "irse",
+   "tags": [
+    "infinitive"
+   ]
+  },
+  {
+   "form": "yéndose",
+   "tags": [
+    "gerund"
+   ]
+  },
+  {
+   "form": "irme",
+   "tags": [
+    "first-person",
+    "infinitive",
+    "singular"
+   ]
+  },
+  {
+   "form": "irte",
+   "tags": [
+    "infinitive",
+    "second-person",
+    "singular"
+   ]
+  },
+  {
+   "form": "irse",
+   "tags": [
+    "infinitive",
+    "singular",
+    "third-person"
+   ]
+  },
+  {
+   "form": "irnos",
+   "tags": [
+    "first-person",
+    "infinitive",
+    "plural"
+   ]
+  },
+  {
+   "form": "iros",
+   "tags": [
+    "infinitive",
+    "plural",
+    "second-person"
+   ]
+  },
+  {
+   "form": "irse",
+   "tags": [
+    "infinitive",
+    "plural",
+    "third-person"
+   ]
+  },
+  {
+   "form": "yéndome",
+   "tags": [
+    "first-person",
+    "gerund",
+    "singular"
+   ]
+  },
+  {
+   "form": "yéndote",
+   "tags": [
+    "gerund",
+    "second-person",
+    "singular"
+   ]
+  },
+  {
+   "form": "yéndose",
+   "tags": [
+    "gerund",
+    "singular",
+    "third-person"
+   ]
+  },
+  {
+   "form": "yéndonos",
+   "tags": [
+    "first-person",
+    "gerund",
+    "plural"
+   ]
+  },
+  {
+   "form": "yéndoos",
+   "tags": [
+    "gerund",
+    "plural",
+    "second-person"
+   ]
+  },
+  {
+   "form": "yéndose",
+   "tags": [
+    "gerund",
+    "plural",
+    "third-person"
+   ]
+  },
+  {
+   "form": "me voy",
+   "tags": [
+    "first-person",
+    "indicative",
+    "present",
+    "singular"
+   ]
+  },
+  {
+   "form": "te vas",
+   "tags": [
+    "indicative",
+    "present",
+    "second-person",
+    "singular"
+   ]
+  },
+  {
+   "form": "se va",
+   "tags": [
+    "indicative",
+    "present",
+    "singular",
+    "third-person"
+   ]
+  },
+  {
+   "form": "nos vamos",
+   "tags": [
+    "first-person",
+    "indicative",
+    "plural",
+    "present"
+   ]
+  },
+  {
+   "form": "os vais",
+   "tags": [
+    "indicative",
+    "plural",
+    "present",
+    "second-person"
+   ]
+  },
+  {
+   "form": "se van",
+   "tags": [
+    "indicative",
+    "plural",
+    "present",
+    "third-person"
+   ]
+  },
+  {
+   "form": "me iba",
+   "tags": [
+    "first-person",
+    "imperfect",
+    "indicative",
+    "singular"
+   ]
+  },
+  {
+   "form": "te ibas",
+   "tags": [
+    "imperfect",
+    "indicative",
+    "second-person",
+    "singular"
+   ]
+  },
+  {
+   "form": "se iba",
+   "tags": [
+    "imperfect",
+    "indicative",
+    "singular",
+    "third-person"
+   ]
+  },
+  {
+   "form": "nos íbamos",
+   "tags": [
+    "first-person",
+    "imperfect",
+    "indicative",
+    "plural"
+   ]
+  },
+  {
+   "form": "os ibais",
+   "tags": [
+    "imperfect",
+    "indicative",
+    "plural",
+    "second-person"
+   ]
+  },
+  {
+   "form": "se iban",
+   "tags": [
+    "imperfect",
+    "indicative",
+    "plural",
+    "third-person"
+   ]
+  },
+  {
+   "form": "me fui",
+   "tags": [
+    "first-person",
+    "indicative",
+    "preterite",
+    "singular"
+   ]
+  },
+  {
+   "form": "te fuiste",
+   "tags": [
+    "indicative",
+    "preterite",
+    "second-person",
+    "singular"
+   ]
+  },
+  {
+   "form": "se fue",
+   "tags": [
+    "indicative",
+    "preterite",
+    "singular",
+    "third-person"
+   ]
+  },
+  {
+   "form": "nos fuimos",
+   "tags": [
+    "first-person",
+    "indicative",
+    "plural",
+    "preterite"
+   ]
+  },
+  {
+   "form": "os fuisteis",
+   "tags": [
+    "indicative",
+    "plural",
+    "preterite",
+    "second-person"
+   ]
+  },
+  {
+   "form": "se fueron",
+   "tags": [
+    "indicative",
+    "plural",
+    "preterite",
+    "third-person"
+   ]
+  },
+  {
+   "form": "me iré",
+   "tags": [
+    "first-person",
+    "future",
+    "indicative",
+    "singular"
+   ]
+  },
+  {
+   "form": "te irás",
+   "tags": [
+    "future",
+    "indicative",
+    "second-person",
+    "singular"
+   ]
+  },
+  {
+   "form": "se irá",
+   "tags": [
+    "future",
+    "indicative",
+    "singular",
+    "third-person"
+   ]
+  },
+  {
+   "form": "nos iremos",
+   "tags": [
+    "first-person",
+    "future",
+    "indicative",
+    "plural"
+   ]
+  },
+  {
+   "form": "os iréis",
+   "tags": [
+    "future",
+    "indicative",
+    "plural",
+    "second-person"
+   ]
+  },
+  {
+   "form": "se irán",
+   "tags": [
+    "future",
+    "indicative",
+    "plural",
+    "third-person"
+   ]
+  },
+  {
+   "form": "me iría",
+   "tags": [
+    "conditional",
+    "first-person",
+    "indicative",
+    "singular"
+   ]
+  },
+  {
+   "form": "te irías",
+   "tags": [
+    "conditional",
+    "indicative",
+    "second-person",
+    "singular"
+   ]
+  },
+  {
+   "form": "se iría",
+   "tags": [
+    "conditional",
+    "indicative",
+    "singular",
+    "third-person"
+   ]
+  },
+  {
+   "form": "nos iríamos",
+   "tags": [
+    "conditional",
+    "first-person",
+    "indicative",
+    "plural"
+   ]
+  },
+  {
+   "form": "os iríais",
+   "tags": [
+    "conditional",
+    "indicative",
+    "plural",
+    "second-person"
+   ]
+  },
+  {
+   "form": "se irían",
+   "tags": [
+    "conditional",
+    "indicative",
+    "plural",
+    "third-person"
+   ]
+  },
+  {
+   "form": "me vaya",
+   "tags": [
+    "first-person",
+    "present",
+    "singular",
+    "subjunctive"
+   ]
+  },
+  {
+   "form": "te vayas",
+   "tags": [
+    "informal",
+    "present",
+    "second-person",
+    "singular",
+    "subjunctive"
+   ]
+  },
+  {
+   "form": "te vayás",
+   "tags": [
+    "informal",
+    "present",
+    "second-person",
+    "singular",
+    "subjunctive",
+    "vos-form"
+   ]
+  },
+  {
+   "form": "se vaya",
+   "tags": [
+    "present",
+    "singular",
+    "subjunctive",
+    "third-person"
+   ]
+  },
+  {
+   "form": "nos vayamos",
+   "tags": [
+    "first-person",
+    "plural",
+    "present",
+    "subjunctive"
+   ]
+  },
+  {
+   "form": "os vayáis",
+   "tags": [
+    "plural",
+    "present",
+    "second-person",
+    "subjunctive"
+   ]
+  },
+  {
+   "form": "se vayan",
+   "tags": [
+    "plural",
+    "present",
+    "subjunctive",
+    "third-person"
+   ]
+  },
+  {
+   "form": "me fuera",
+   "tags": [
+    "first-person",
+    "imperfect",
+    "singular",
+    "subjunctive"
+   ]
+  },
+  {
+   "form": "te fueras",
+   "tags": [
+    "imperfect",
+    "second-person",
+    "singular",
+    "subjunctive"
+   ]
+  },
+  {
+   "form": "se fuera",
+   "tags": [
+    "imperfect",
+    "singular",
+    "subjunctive",
+    "third-person"
+   ]
+  },
+  {
+   "form": "nos fuéramos",
+   "tags": [
+    "first-person",
+    "imperfect",
+    "plural",
+    "subjunctive"
+   ]
+  },
+  {
+   "form": "os fuerais",
+   "tags": [
+    "imperfect",
+    "plural",
+    "second-person",
+    "subjunctive"
+   ]
+  },
+  {
+   "form": "se fueran",
+   "tags": [
+    "imperfect",
+    "plural",
+    "subjunctive",
+    "third-person"
+   ]
+  },
+  {
+   "form": "me fuese",
+   "tags": [
+    "first-person",
+    "imperfect",
+    "imperfect-se",
+    "singular",
+    "subjunctive"
+   ]
+  },
+  {
+   "form": "te fueses",
+   "tags": [
+    "imperfect",
+    "imperfect-se",
+    "second-person",
+    "singular",
+    "subjunctive"
+   ]
+  },
+  {
+   "form": "se fuese",
+   "tags": [
+    "imperfect",
+    "imperfect-se",
+    "singular",
+    "subjunctive",
+    "third-person"
+   ]
+  },
+  {
+   "form": "nos fuésemos",
+   "tags": [
+    "first-person",
+    "imperfect",
+    "imperfect-se",
+    "plural",
+    "subjunctive"
+   ]
+  },
+  {
+   "form": "os fueseis",
+   "tags": [
+    "imperfect",
+    "imperfect-se",
+    "plural",
+    "second-person",
+    "subjunctive"
+   ]
+  },
+  {
+   "form": "se fuesen",
+   "tags": [
+    "imperfect",
+    "imperfect-se",
+    "plural",
+    "subjunctive",
+    "third-person"
+   ]
+  },
+  {
+   "form": "me fuere",
+   "tags": [
+    "first-person",
+    "future",
+    "singular",
+    "subjunctive"
+   ]
+  },
+  {
+   "form": "te fueres",
+   "tags": [
+    "future",
+    "second-person",
+    "singular",
+    "subjunctive"
+   ]
+  },
+  {
+   "form": "se fuere",
+   "tags": [
+    "future",
+    "singular",
+    "subjunctive",
+    "third-person"
+   ]
+  },
+  {
+   "form": "nos fuéremos",
+   "tags": [
+    "first-person",
+    "future",
+    "plural",
+    "subjunctive"
+   ]
+  },
+  {
+   "form": "os fuereis",
+   "tags": [
+    "future",
+    "plural",
+    "second-person",
+    "subjunctive"
+   ]
+  },
+  {
+   "form": "se fueren",
+   "tags": [
+    "future",
+    "plural",
+    "subjunctive",
+    "third-person"
+   ]
+  },
+  {
+   "form": "vete",
+   "tags": [
+    "imperative",
+    "informal",
+    "second-person",
+    "singular"
+   ]
+  },
+  {
+   "form": "andate",
+   "tags": [
+    "imperative",
+    "informal",
+    "second-person",
+    "singular",
+    "vos-form"
+   ]
+  },
+  {
+   "form": "váyase",
+   "tags": [
+    "formal",
+    "imperative",
+    "second-person-semantically",
+    "singular",
+    "third-person"
+   ]
+  },
+  {
+   "form": "váyase",
+   "tags": [
+    "imperative",
+    "singular",
+    "third-person"
+   ]
+  },
+  {
+   "form": "vámonos",
+   "tags": [
+    "first-person",
+    "imperative",
+    "plural"
+   ]
+  },
+  {
+   "form": "vayámonos",
+   "tags": [
+    "first-person",
+    "imperative",
+    "plural"
+   ]
+  },
+  {
+   "form": "idos",
+   "tags": [
+    "imperative",
+    "plural",
+    "second-person"
+   ]
+  },
+  {
+   "form": "iros",
+   "tags": [
+    "imperative",
+    "plural",
+    "second-person"
+   ]
+  },
+  {
+   "form": "váyanse",
+   "tags": [
+    "formal",
+    "imperative",
+    "plural",
+    "second-person-semantically",
+    "third-person"
+   ]
+  },
+  {
+   "form": "váyanse",
+   "tags": [
+    "imperative",
+    "plural",
+    "third-person"
+   ]
+  },
+  {
+   "form": "te vayas",
+   "tags": [
+    "imperative",
+    "negative",
+    "second-person",
+    "singular"
+   ]
+  },
+  {
+   "form": "se vaya",
+   "tags": [
+    "formal",
+    "imperative",
+    "negative",
+    "second-person-semantically",
+    "singular",
+    "third-person"
+   ]
+  },
+  {
+   "form": "se vaya",
+   "tags": [
+    "imperative",
+    "negative",
+    "singular",
+    "third-person"
+   ]
+  },
+  {
+   "form": "nos vayamos",
+   "tags": [
+    "first-person",
+    "imperative",
+    "negative",
+    "plural"
+   ]
+  },
+  {
+   "form": "os vayáis",
+   "tags": [
+    "imperative",
+    "negative",
+    "plural",
+    "second-person"
+   ]
+  },
+  {
+   "form": "se vayan",
+   "tags": [
+    "formal",
+    "imperative",
+    "negative",
+    "plural",
+    "second-person-semantically",
+    "third-person"
+   ]
+  },
+  {
+   "form": "se vayan",
+   "tags": [
+    "imperative",
+    "negative",
+    "plural",
+    "third-person"
+   ]
+  }
+ ]
+}

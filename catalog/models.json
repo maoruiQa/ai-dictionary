@@ -1,0 +1,282 @@
+{
+ "schemaVersion": 1,
+ "updated": "2026-12-21",
+ "models": [
+  {
+   "id": "qwen3.5-0.8b-q4_0",
+   "family": "Qwen3.5",
+   "name": "Qwen3.5 0.8B",
+   "paramsB": 0.8,
+   "quant": "Q4_0",
+   "file": "Qwen3.5-0.8B-Q4_0.gguf",
+   "sizeBytes": 563036064,
+   "sha256": "57d1997790d1744fba5b40a7317df71ea5e2acee28c47e78f0cce39c0703f8cf",
+   "license": "Apache-2.0",
+   "contextLength": 4096,
+   "kvCacheMbPer4k": 24,
+   "languageScores": {
+    "zh": 3.5,
+    "en": 3.5,
+    "ja": 3.0,
+    "ko": 3.0,
+    "de": 3.0,
+    "fr": 3.0,
+    "es": 3.0,
+    "ru": 3.0,
+    "it": 3.0,
+    "pt": 3.0,
+    "vi": 3.0,
+    "id": 3.0
+   },
+   "defaultLanguageScore": 2.3,
+   "thinkingToggle": true,
+   "sources": [
+    {
+     "name": "HuggingFace",
+     "url": "https://huggingface.co/ggml-org/Qwen3.5-0.8B-GGUF/resolve/main/Qwen3.5-0.8B-Q4_0.gguf"
+    },
+    {
+     "name": "hf-mirror",
+     "url": "https://hf-mirror.com/ggml-org/Qwen3.5-0.8B-GGUF/resolve/main/Qwen3.5-0.8B-Q4_0.gguf",
+     "cnFriendly": true
+    },
+    {
+     "name": "ModelScope",
+     "url": "https://modelscope.cn/models/ggml-org/Qwen3.5-0.8B-GGUF/resolve/master/Qwen3.5-0.8B-Q4_0.gguf",
+     "cnFriendly": true
+    }
+   ],
+   "notes": "Language scores are rough estimates for ranking only."
+  },
+  {
+   "id": "qwen3.5-2b-q4_0",
+   "family": "Qwen3.5",
+   "name": "Qwen3.5 2B",
+   "paramsB": 2.0,
+   "quant": "Q4_0",
+   "file": "Qwen3.5-2B-Q4_0.gguf",
+   "sizeBytes": 1214873856,
+   "sha256": "cd70221bebaee0503e0f6717e174250cd7825aa88438b3aabec9ad55731d9bb1",
+   "license": "Apache-2.0",
+   "contextLength": 4096,
+   "kvCacheMbPer4k": 48,
+   "languageScores": {
+    "zh": 4.2,
+    "en": 4.2,
+    "ja": 3.7,
+    "ko": 3.7,
+    "de": 3.7,
+    "fr": 3.7,
+    "es": 3.7,
+    "ru": 3.7,
+    "it": 3.7,
+    "pt": 3.7,
+    "vi": 3.7,
+    "id": 3.7
+   },
+   "defaultLanguageScore": 3.0,
+   "thinkingToggle": true,
+   "sources": [
+    {
+     "name": "HuggingFace",
+     "url": "https://huggingface.co/unsloth/Qwen3.5-2B-GGUF/resolve/main/Qwen3.5-2B-Q4_0.gguf"
+    },
+    {
+     "name": "hf-mirror",
+     "url": "https://hf-mirror.com/unsloth/Qwen3.5-2B-GGUF/resolve/main/Qwen3.5-2B-Q4_0.gguf",
+     "cnFriendly": true
+    },
+    {
+     "name": "ModelScope",
+     "url": "https://modelscope.cn/models/unsloth/Qwen3.5-2B-GGUF/resolve/master/Qwen3.5-2B-Q4_0.gguf",
+     "cnFriendly": true
+    }
+   ],
+   "notes": "Language scores are rough estimates for ranking only."
+  },
+  {
+   "id": "qwen3.5-4b-q4_0",
+   "family": "Qwen3.5",
+   "name": "Qwen3.5 4B",
+   "paramsB": 4.0,
+   "quant": "Q4_0",
+   "file": "Qwen3.5-4B-Q4_0.gguf",
+   "sizeBytes": 2583221408,
+   "sha256": "298fcb5fe7a77ccc79745ae24751560c5ac56874caff4bb39b1f2055bd72b8bb",
+   "license": "Apache-2.0",
+   "contextLength": 4096,
+   "kvCacheMbPer4k": 64,
+   "languageScores": {
+    "zh": 4.7,
+    "en": 4.7,
+    "ja": 4.2,
+    "ko": 4.2,
+    "de": 4.2,
+    "fr": 4.2,
+    "es": 4.2,
+    "ru": 4.2,
+    "it": 4.2,
+    "pt": 4.2,
+    "vi": 4.2,
+    "id": 4.2
+   },
+   "defaultLanguageScore": 3.5,
+   "thinkingToggle": true,
+   "sources": [
+    {
+     "name": "HuggingFace",
+     "url": "https://huggingface.co/unsloth/Qwen3.5-4B-GGUF/resolve/main/Qwen3.5-4B-Q4_0.gguf"
+    },
+    {
+     "name": "hf-mirror",
+     "url": "https://hf-mirror.com/unsloth/Qwen3.5-4B-GGUF/resolve/main/Qwen3.5-4B-Q4_0.gguf",
+     "cnFriendly": true
+    },
+    {
+     "name": "ModelScope",
+     "url": "https://modelscope.cn/models/unsloth/Qwen3.5-4B-GGUF/resolve/master/Qwen3.5-4B-Q4_0.gguf",
+     "cnFriendly": true
+    }
+   ],
+   "notes": "Language scores are rough estimates for ranking only."
+  },
+  {
+   "id": "qwen3.5-9b-q4_0",
+   "family": "Qwen3.5",
+   "name": "Qwen3.5 9B",
+   "paramsB": 9.0,
+   "quant": "Q4_0",
+   "file": "Qwen3.5-9B-Q4_0.gguf",
+   "sizeBytes": 5379417312,
+   "sha256": "17670346b4260ddcb0173965145155885024f3c9a4a24389a3370751edbcde24",
+   "license": "Apache-2.0",
+   "contextLength": 4096,
+   "kvCacheMbPer4k": 128,
+   "languageScores": {
+    "zh": 5.0,
+    "en": 5.0,
+    "ja": 4.5,
+    "ko": 4.5,
+    "de": 4.5,
+    "fr": 4.5,
+    "es": 4.5,
+    "ru": 4.5,
+    "it": 4.5,
+    "pt": 4.5,
+    "vi": 4.5,
+    "id": 4.5
+   },
+   "defaultLanguageScore": 3.8,
+   "thinkingToggle": true,
+   "sources": [
+    {
+     "name": "HuggingFace",
+     "url": "https://huggingface.co/unsloth/Qwen3.5-9B-GGUF/resolve/main/Qwen3.5-9B-Q4_0.gguf"
+    },
+    {
+     "name": "hf-mirror",
+     "url": "https://hf-mirror.com/unsloth/Qwen3.5-9B-GGUF/resolve/main/Qwen3.5-9B-Q4_0.gguf",
+     "cnFriendly": true
+    },
+    {
+     "name": "ModelScope",
+     "url": "https://modelscope.cn/models/unsloth/Qwen3.5-9B-GGUF/resolve/master/Qwen3.5-9B-Q4_0.gguf",
+     "cnFriendly": true
+    }
+   ],
+   "notes": "Language scores are rough estimates for ranking only."
+  },
+  {
+   "id": "gemma-4-e2b-q4_0",
+   "family": "Gemma 4",
+   "name": "Gemma 4 E2B",
+   "paramsB": 2.0,
+   "quant": "Q4_0",
+   "file": "gemma-4-E2B-it-Q4_0.gguf",
+   "sizeBytes": 2841481184,
+   "sha256": "8e30dff3ac4c8434c49a7036fa15564bdbb6044e42bf04550bf1a096ad7e6a52",
+   "license": "Apache-2.0",
+   "contextLength": 4096,
+   "kvCacheMbPer4k": 64,
+   "languageScores": {
+    "en": 4.4,
+    "de": 4.2,
+    "fr": 4.2,
+    "es": 4.2,
+    "it": 4.2,
+    "pt": 4.2,
+    "nl": 4.0,
+    "ja": 4.0,
+    "ko": 4.0,
+    "zh": 3.9,
+    "ru": 4.0,
+    "pl": 3.9
+   },
+   "defaultLanguageScore": 3.6,
+   "thinkingToggle": true,
+   "sources": [
+    {
+     "name": "HuggingFace",
+     "url": "https://huggingface.co/ggml-org/gemma-4-E2B-it-GGUF/resolve/main/gemma-4-E2B-it-Q4_0.gguf"
+    },
+    {
+     "name": "hf-mirror",
+     "url": "https://hf-mirror.com/ggml-org/gemma-4-E2B-it-GGUF/resolve/main/gemma-4-E2B-it-Q4_0.gguf",
+     "cnFriendly": true
+    },
+    {
+     "name": "ModelScope",
+     "url": "https://modelscope.cn/models/ggml-org/gemma-4-E2B-it-GGUF/resolve/master/gemma-4-E2B-it-Q4_0.gguf",
+     "cnFriendly": true
+    }
+   ],
+   "notes": "Language scores are rough estimates for ranking only."
+  },
+  {
+   "id": "gemma-4-e4b-q4_0",
+   "family": "Gemma 4",
+   "name": "Gemma 4 E4B",
+   "paramsB": 4.0,
+   "quant": "Q4_0",
+   "file": "gemma-4-E4B-it-Q4_0.gguf",
+   "sizeBytes": 4836002944,
+   "sha256": "4a403d2e4d80281063e4f517b1c061ded8476b4011a4fc2ba7dbff707075547e",
+   "license": "Apache-2.0",
+   "contextLength": 4096,
+   "kvCacheMbPer4k": 100,
+   "languageScores": {
+    "en": 4.8,
+    "de": 4.6,
+    "fr": 4.6,
+    "es": 4.6,
+    "it": 4.6,
+    "pt": 4.6,
+    "nl": 4.4,
+    "ja": 4.4,
+    "ko": 4.4,
+    "zh": 4.3,
+    "ru": 4.4,
+    "pl": 4.3
+   },
+   "defaultLanguageScore": 4.0,
+   "thinkingToggle": true,
+   "sources": [
+    {
+     "name": "HuggingFace",
+     "url": "https://huggingface.co/unsloth/gemma-4-E4B-it-GGUF/resolve/main/gemma-4-E4B-it-Q4_0.gguf"
+    },
+    {
+     "name": "hf-mirror",
+     "url": "https://hf-mirror.com/unsloth/gemma-4-E4B-it-GGUF/resolve/main/gemma-4-E4B-it-Q4_0.gguf",
+     "cnFriendly": true
+    },
+    {
+     "name": "ModelScope",
+     "url": "https://modelscope.cn/models/unsloth/gemma-4-E4B-it-GGUF/resolve/master/gemma-4-E4B-it-Q4_0.gguf",
+     "cnFriendly": true
+    }
+   ],
+   "notes": "Language scores are rough estimates for ranking only."
+  }
+ ]
+}

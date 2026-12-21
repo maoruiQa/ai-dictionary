@@ -1,0 +1,36 @@
+{
+ "headword": "house",
+ "lang": "en",
+ "glossLang": "en",
+ "pos": "verb",
+ "forms": [
+  {
+   "form": "houses",
+   "tags": [
+    "present",
+    "singular",
+    "third-person"
+   ]
+  },
+  {
+   "form": "housing",
+   "tags": [
+    "participle",
+    "present"
+   ]
+  },
+  {
+   "form": "housed",
+   "tags": [
+    "participle",
+    "past"
+   ]
+  },
+  {
+   "form": "housed",
+   "tags": [
+    "past"
+   ]
+  }
+ ]
+}

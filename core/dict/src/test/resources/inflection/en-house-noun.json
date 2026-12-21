@@ -1,0 +1,42 @@
+{
+ "headword": "house",
+ "lang": "en",
+ "glossLang": "en",
+ "pos": "noun",
+ "forms": [
+  {
+   "form": "houses",
+   "tags": [
+    "plural"
+   ]
+  },
+  {
+   "form": "housen",
+   "tags": [
+    "dialectal",
+    "plural"
+   ]
+  },
+  {
+   "form": "hice",
+   "tags": [
+    "humorous",
+    "plural"
+   ]
+  },
+  {
+   "form": "hoose",
+   "tags": [
+    "alternative",
+    "Northumbria"
+   ]
+  },
+  {
+   "form": "houss",
+   "tags": [
+    "alternative",
+    "obsolete"
+   ]
+  }
+ ]
+}
