@@ -1,70 +1,73 @@
-# AI 词典 · AI Dictionary
+# AI Dictionary
 
-一个 Android 多语词典：**任意语言对互译**（德↔英、德↔中、法↔日……），释义来自**公开、免费、权威的开放词典**，AI 只负责讲解和挑选，并且对它补充的每一项内容都做来源校验。
+**English** | [简体中文](README.zh-CN.md)
 
-An Android multilingual dictionary: look up words between **any pair of languages**, with definitions from **open, authoritative dictionaries**. AI only explains and chooses, and everything it adds is checked against the dictionaries.
+An Android multilingual dictionary. Look up words between **any pair of languages** (German↔English, German↔Chinese, French↔Japanese, …). Definitions come from **open, authoritative dictionaries**; AI only explains and chooses, and everything it adds is checked against those sources.
 
-## 核心原则 · Core principle
+## Download
 
-- **事实层**：查词页显示的每一条都直接来自词典数据（维基词典、FreeDict、ECDICT、CC-CEDICT、Tatoeba…），并标注来源和许可证。
-- **AI 层**（按需）：AI 拿到带编号的词条（S1…Sn）和候选译词（T1…Tn），只能引用这些编号。本地模型用 llama.cpp 的 **GBNF 语法**把输出限制在候选集合内；云端模型的输出逐项校验：与词典一致的标 ✓，AI 造的例句标 ✦（并检查确实用到了这个词的某个词形），词典里找不到的译词标 ⚠。
+Get the APK from [Releases](https://github.com/maoruiQa/ai-dictionary/releases/latest) (Android 10 or newer). Dictionaries, AI models and voices are downloaded inside the app.
 
-## 多语言互译 · Any-to-any translation
+## Core principle
 
-查询 (词, 源语言, 目标语言) 时依次聚合：词形还原 → 直接双语词典 → 反查 → 维基词典翻译表 → **经英语中转**（如 `Kind → child → 아이`），每个候选都带完整的来源链路，界面上可以点开查看。
+- **Facts**: everything on the lookup page comes straight from dictionary data (Wiktionary, FreeDict, ECDICT, CC-CEDICT, Tatoeba, …), with source and licence shown.
+- **AI** (on demand): the model receives numbered entries (S1…Sn) and candidate translations (T1…Tn) and may only cite those numbers. Local models are constrained to the candidate set with llama.cpp **GBNF grammars**. Cloud output is checked item by item: ✓ matches the dictionaries, ✦ AI-written example (verified to use a form of the word), ⚠ translation not found in any dictionary.
 
-## AI 模型 · AI models
+## Any-to-any translation
 
-- **本地**（llama.cpp，离线）：根据手机内存、CPU（dotprod / i8mm）、存储自动推荐 Qwen3.5 0.8B–9B 或 Gemma 4 E2B/E4B（均为 Apache-2.0），国内自动走 hf-mirror / ModelScope 下载，sha256 校验。
-- **云端**（自带 Key，可添加任意多个）：每个配置自由选择 **API 协议**（OpenAI Chat Completions 兼容 / Anthropic Messages / Google Gemini）、**API 地址**、**Key**、**模型**（可从接口获取模型列表），以及自定义鉴权头和额外请求头（如 Azure OpenAI）。内置 OpenAI、Anthropic、Gemini、DeepSeek、通义千问、Kimi、智谱、硅基流动、OpenRouter、Mistral、Ollama、LM Studio 等模板，模板只用来预填字段。Anthropic 官方接口上的 Claude 模型自动启用 effort 和服务端回退，兼容接口只发标准 Messages 请求。Key 用 Android Keystore 加密保存在本机，明文 http 只允许发往局域网 / 本机。
+A query (word, source language, target language) is answered in this order: lemmatisation → direct bilingual dictionary → reverse lookup → Wiktionary translation tables → **pivot through English** (e.g. `Kind → child → 아이`). Every candidate carries its full provenance chain, which you can open in the UI.
 
-## 发音与朗读 · Speech
+## AI models
 
-- **真人录音**优先（维基共享资源）。
-- **离线 TTS**（[sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx)，Apache-2.0）：按手机内存、CPU 算力和学习语言推荐并下载音色模型——Supertonic 3（31 种语言，一个模型覆盖英德法西意俄葡荷波土日韩阿越等）、Kokoro（中文 + 英语）、KittenTTS / Piper（小体积英语）、Piper 中文、MMS 泰语。每种语言可选音色和说话人，下载经 sha256 校验，支持镜像前缀。
-- **系统 TTS**，以及**在线 TTS API**（自带 Key）：OpenAI `/audio/speech` 及兼容服务（如硅基流动）、Azure AI Speech、Google Cloud TTS、ElevenLabs，或任意返回音频的自定义 URL 模板（局域网自建服务也可）；结果缓存在本机。
-- 朗读顺序可选：自动（离线 → 系统 → API）/ 优先系统 / 优先 API，某个引擎读不了时自动换下一个。
+- **Local** (llama.cpp, offline): Qwen3.5 0.8B–9B or Gemma 4 E2B/E4B (all Apache-2.0), recommended from your phone's RAM, CPU features (dotprod / i8mm) and storage. Downloads are SHA-256 verified, with mirrors for mainland China.
+- **Cloud** (your own key, any number of profiles): choose the **protocol** (OpenAI Chat Completions compatible, Anthropic Messages, Google Gemini), **base URL**, **key** and **model**, plus optional auth and extra headers. Templates are included for OpenAI, Anthropic, Gemini, DeepSeek, Qwen, Kimi, Zhipu, SiliconFlow, OpenRouter, Mistral, Ollama and LM Studio. Keys are encrypted with the Android Keystore; plain HTTP is allowed only to local addresses.
 
-## 功能 · Features
+## Pronunciation and read-aloud
 
-查词（联想、模糊纠错、通配符、全文反查、词形还原）、词形变化表、例句、发音（真人录音 / 离线 TTS / 系统 TTS / 在线 TTS API）、整句翻译（MyMemory / DeepL / 百度 / AI）+ 逐词查词典、系统划词菜单与分享入口、生词本（星级、导出 CSV）、FSRS-6 背单词（卡片 / 拼写）、复习统计、GitHub 私有仓库同步（HLC + LWW 合并、Git Data API 原子提交）、深色模式、中英文界面。支持 **Android 10–17**（API 29–37），原生库按 16KB 页对齐。
+- **Human recordings** first (Wikimedia Commons).
+- **Offline TTS** ([sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx)): voices are recommended for your phone and languages. Supertonic 3 (31 languages), Kokoro (Chinese + English), KittenTTS / Piper (small English voices), Piper Chinese, MMS Thai. Some voices are non-commercial only and are flagged in the app.
+- **System TTS** and **online TTS APIs** (your own key): OpenAI-compatible `/audio/speech`, Azure AI Speech, Google Cloud TTS, ElevenLabs, or any URL template that returns audio.
+- Engine order is selectable; if one engine cannot read a language, the next is used.
 
-开发进度与计划见下文「状态」。
+## Features
 
-## 构建 · Build
+Lookup with suggestions, fuzzy matching, wildcards, full-text reverse search and lemmatisation; conjugation and declension tables; examples; sentence translation (MyMemory / DeepL / Baidu / AI) with word-by-word lookup; text-selection menu and share target; word books with stars and CSV export; FSRS-6 spaced repetition (cards / spelling) and statistics; sync to your private GitHub repository; dark mode; English and Chinese UI. **Android 10–17** (API 29–37), 16 KB page aligned.
+
+## Build
 
 ```bash
-git clone --recurse-submodules <repo>
+git clone --recurse-submodules https://github.com/maoruiQa/ai-dictionary
 # JDK 21+, Android SDK platform 37.2, NDK 28.2.13676358, CMake 3.31.6
-# sherpa-onnx 的 AAR 从 GitHub Releases 下载；网络慢时可先手动放到 third_party/sherpa-onnx/v2.0.4/
+# The sherpa-onnx AAR is downloaded from GitHub Releases; on a slow network
+# put it in third_party/sherpa-onnx/v2.0.4/ first.
 ./gradlew :app:assembleDebug
 scripts/check_16kb.sh app/build/outputs/apk/debug/app-debug.apk
 ```
 
-词库包构建（需要原始数据，见 `tools/packbuilder/packbuilder/build.py`）：
+Building dictionary packs (needs the raw data, see `tools/packbuilder/packbuilder/build.py`):
 
 ```bash
 cd tools/packbuilder && python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
-.venv/bin/python -m packbuilder.build --out out          # 核心语言 + 扩展语言包
+.venv/bin/python -m packbuilder.build --out out
 .venv/bin/python -m packbuilder.build --index --mirror https://github.com/<you>/<repo>/releases/download/packs-v1/
 ```
 
-## 模块 · Modules
+## Modules
 
-| 模块 | 说明 |
+| Module | Contents |
 |---|---|
-| `core:model` | 统一数据模型（Entry、Sense、Translation、语言表） |
-| `core:dict` | 词库包读取（SQLite + FTS5 trigram）、查词引擎、中转译词 |
-| `core:ai` | 模型目录、设备推荐、云端 API 配置（OpenAI 兼容 / Anthropic / Gemini 引擎）、Grounding、GBNF、输出校验 |
-| `core:speech` | 离线语音模型目录与推荐、模型包解压、在线 TTS API 客户端 |
-| `core:llama` | llama.cpp（子模块）+ JNI 桥接 |
-| `core:online` | 在线词典、例句、翻译、LanguageTool、网络探测 |
-| `core:srs` | FSRS-6 调度 |
-| `core:sync` | GitHub 同步 |
-| `core:database` | Room：历史、生词本、卡片、复习记录、笔记 |
-| `app` | Jetpack Compose 界面 |
-| `tools/packbuilder` | Python：把开放数据构建成词库包 |
+| `core:model` | Shared data model (Entry, Sense, Translation, languages) |
+| `core:dict` | Pack reader (SQLite + FTS5 trigram), lookup engine, pivot translation |
+| `core:ai` | Model catalog, device recommendation, cloud engines, grounding, GBNF, output validation |
+| `core:speech` | Offline voice catalog and recommendation, extraction, online TTS client |
+| `core:llama` | llama.cpp (submodule) + JNI bridge |
+| `core:online` | Online dictionaries, examples, translation, LanguageTool, network probing |
+| `core:srs` | FSRS-6 scheduling |
+| `core:sync` | GitHub sync |
+| `core:database` | Room: history, word books, cards, reviews, notes |
+| `app` | Jetpack Compose UI |
+| `tools/packbuilder` | Python: builds dictionary packs from open data |
 
-## 许可证 · Licence
+## Licence
 
-代码：GPL-3.0（见 `LICENSE`）。数据各自的许可证见 [`docs/DATA_SOURCES.md`](docs/DATA_SOURCES.md)。
+Code: GPL-3.0 (see `LICENSE`). Data and model licences: [`docs/DATA_SOURCES.md`](docs/DATA_SOURCES.md).

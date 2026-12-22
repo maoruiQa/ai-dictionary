@@ -64,8 +64,8 @@ data class AppSettings(
     val ttsApi: TtsApiConfig? = null,
 ) {
     companion object {
-        /** 词库目录 packs.json 的地址（项目仓库建好后填入 Releases 地址；用户可在设置里改）。 */
-        val DEFAULT_CATALOG_URLS = listOf<String>()
+        /** 词库目录 packs.json 的默认地址（项目仓库的 packs-v1 Release；用户可在设置里改）。包文件从同一目录下载。 */
+        val DEFAULT_CATALOG_URLS = listOf("https://github.com/maoruiQa/ai-dictionary/releases/download/packs-v1/packs.json")
         val DEFAULT_MIRRORS = listOf<String>()
     }
 }

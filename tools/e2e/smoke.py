@@ -15,7 +15,7 @@ import time
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from adbui import adb, find, nodes  # noqa: E402
 
-PKG = "dev.aidict.app.debug"
+PKG = os.environ.get("AIDICT_PKG", "dev.aidict.app.debug")
 CATALOG = "http://10.0.2.2:8765/packs.json"
 results = []
 

@@ -18,3 +18,7 @@
 -keep class dev.aidict.llama.** { *; }
 # sherpa-onnx JNI reads Kotlin config classes/fields by name
 -keep class com.k2fsa.sherpa.onnx.** { *; }
+# Compile-only annotations / JDK-only reflection types referenced by the Anthropic SDK's dependencies
+-dontwarn com.google.auto.value.AutoValue
+-dontwarn java.lang.reflect.AnnotatedParameterizedType
+-dontwarn java.lang.reflect.AnnotatedType
